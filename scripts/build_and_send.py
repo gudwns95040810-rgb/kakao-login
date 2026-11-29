@@ -26,12 +26,14 @@ TIMEOUT = 25
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "DailyBriefing/1.0 (personal digest)"})
 
+TARGET_PER_CATEGORY = 10
+MAX_PER_CATEGORY = 15
 FEEDS = [
-    ("정치", "대한민국 정치 주요 뉴스", 2),
-    ("경제", "한국 경제 주요 뉴스", 2),
-    ("사회", "한국 사회 주요 뉴스", 1),
-    ("미국·세계", "미국 국제 주요 뉴스", 1),
-    ("주식·기업", "한국 미국 증시 기업 주식", 2),
+    ("정치", ["대한민국 정치 국회 정부 대통령 오늘 주요 뉴스", "한국 정당 국회 정책 정치 오늘 뉴스"]),
+    ("경제", ["한국 경제 물가 금리 환율 금융 오늘 주요 뉴스", "한국 산업 기업 수출 부동산 경제 오늘 뉴스"]),
+    ("사회", ["한국 사회 사건 사고 교육 복지 오늘 주요 뉴스", "한국 노동 의료 주거 사회문제 오늘 뉴스"]),
+    ("미국·세계", ["미국 세계 국제 외교 안보 오늘 주요 뉴스", "글로벌 경제 정책 분쟁 오늘 주요 뉴스"]),
+    ("주식·기업", ["한국 미국 주식 증시 기업 실적 공시 오늘 뉴스", "코스피 나스닥 반도체 AI 기업 주가 이슈 뉴스"]),
 ]
 COMPANIES = {
     "삼성전자": "005930.KS", "SK하이닉스": "000660.KS", "현대차": "005380.KS",
@@ -65,7 +67,7 @@ def get_feed(category: str, query: str) -> list[dict]:
             pass
         summary = re.sub(r"<[^>]+>", " ", desc)
         summary = html.unescape(re.sub(r"\s+", " ", summary)).strip()
-        summary = re.sub(r"\s*<[^>]*$", "", summary)[:360]
+        summary = re.sub(r"\s*<[^>]*$", "", summary)[:900]
         articles.append({
             "category": category, "title": html.unescape(title), "url": link,
             "summary": summary or "원문에서 세부 내용과 발표 시점을 확인하세요.",
@@ -76,53 +78,46 @@ def get_feed(category: str, query: str) -> list[dict]:
 
 
 def collect_news() -> list[dict]:
-    selected, seen = [], set()
-    for category, query, limit in FEEDS:
-        try:
-            articles = get_feed(category, query)
-        except (requests.RequestException, ET.ParseError) as exc:
-            print(f"RSS 수집 실패 ({category}): {type(exc).__name__}")
-            continue
-        count = 0
-        for item in articles:
-            normalized = re.sub(r"[^가-힣a-z0-9]", "", item["title"].lower())
-            if normalized in seen:
-                continue
-            seen.add(normalized)
-            selected.append(item)
-            count += 1
-            if count >= limit:
+    selected, seen_urls = [], set()
+    selected_by_category = {category: [] for category, _ in FEEDS}
+    all_titles = []
+
+    def is_duplicate(title: str) -> bool:
+        normalized = re.sub(r"[^가-힣a-z0-9]", "", title.lower())
+        if not normalized:
+            return True
+        for previous in all_titles:
+            previous_normalized = re.sub(r"[^가-힣a-z0-9]", "", previous.lower())
+            if normalized == previous_normalized or (
+                min(len(normalized), len(previous_normalized)) >= 12
+                and (normalized in previous_normalized or previous_normalized in normalized)
+            ):
+                return True
+        return False
+
+    # Search several angles for every topic. Fill each section to ten stories
+    # when recent coverage allows, and include up to fifteen for busy news days.
+    for category, queries in FEEDS:
+        for query in queries:
+            if len(selected_by_category[category]) >= MAX_PER_CATEGORY:
                 break
-    # A narrow query can return too few recent articles on quiet days. Try
-    # broader category queries before deciding how many stories to publish.
-    if len(selected) < 5:
-        fallback_feeds = [
-            ("정치", "한국 정치 국회 정부 오늘 뉴스", 2),
-            ("경제", "한국 경제 금융 산업 오늘 뉴스", 2),
-            ("사회", "한국 사회 사건 정책 오늘 뉴스", 2),
-            ("미국·세계", "미국 세계 국제 오늘 주요 뉴스", 2),
-            ("주식·기업", "한국 미국 주식 기업 실적 공시 뉴스", 2),
-        ]
-        for category, query, limit in fallback_feeds:
             try:
                 articles = get_feed(category, query)
             except (requests.RequestException, ET.ParseError) as exc:
-                print(f"추가 RSS 수집 실패 ({category}): {type(exc).__name__}")
+                print(f"RSS 수집 실패 ({category}): {type(exc).__name__}")
                 continue
-            count = 0
             for item in articles:
-                normalized = re.sub(r"[^가-힣a-z0-9]", "", item["title"].lower())
-                if normalized in seen:
+                if item["url"] in seen_urls or is_duplicate(item["title"]):
                     continue
-                seen.add(normalized)
-                selected.append(item)
-                count += 1
-                if count >= limit or len(selected) >= 7:
+                seen_urls.add(item["url"])
+                all_titles.append(item["title"])
+                selected_by_category[category].append(item)
+                if len(selected_by_category[category]) >= MAX_PER_CATEGORY:
                     break
-            if len(selected) >= 7:
-                break
-    # The maximum is seven; this keeps the daily read short and categories distinct.
-    return selected[:7]
+        selected.extend(selected_by_category[category])
+        print(f"{category}: {len(selected_by_category[category])}건 수집")
+
+    return selected
 
 
 def market_snapshot() -> list[dict]:
@@ -161,9 +156,9 @@ def render(report: dict, public_url: str) -> None:
         sections.setdefault(item["category"], []).append(item)
     cards = []
     for category, items in sections.items():
-        cards.append(f"<section><h2>{html.escape(category)}</h2>")
-        for item in items:
-            cards.append("<article><h3>" + html.escape(item["title"]) + "</h3>")
+        cards.append(f"<section><h2>{html.escape(category)} · {len(items)}건</h2>")
+        for index, item in enumerate(items, start=1):
+            cards.append(f"<article><h3>{index}. " + html.escape(item["title"]) + "</h3>")
             cards.append("<p>" + html.escape(item["summary"]) + "</p>")
             cards.append(f'<p class="source">출처: {html.escape(item["source"])} · <a href="{html.escape(item["url"], quote=True)}">원문 보기</a></p></article>')
         cards.append("</section>")
@@ -233,14 +228,17 @@ def build_report() -> tuple[dict, str]:
     news = collect_news()
     if len(news) < 3:
         raise RuntimeError(f"최신 뉴스가 3건 미만이라 발송을 중단합니다: {len(news)}건")
-    description = "정치·경제·사회·세계 주요 뉴스와 한국·미국 시장, 기사 기반 관심 기업을 10분 안에 확인하세요."
-    if len(news) < 5:
-        description = f"오늘 RSS에서 확인 가능한 이슈 {len(news)}건과 한국·미국 시장을 정리했습니다. 수집 가능한 기사가 적은 날은 5건 미만으로 제공될 수 있습니다."
+    category_counts = {category: sum(item["category"] == category for item in news) for category, _ in FEEDS}
+    description = "정치·경제·사회·미국·세계·주식·기업 분야별 이슈를 각 10건 이상, 기사 많은 날 최대 15건까지 정리합니다."
+    short_sections = [f"{category} {count}건" for category, count in category_counts.items() if count < TARGET_PER_CATEGORY]
+    if short_sections:
+        description += " 오늘 수집량: " + " · ".join(short_sections) + " (최근 공개 기사 부족 시 줄어들 수 있음)."
     report = {
         "date": now.strftime("%Y년 %m월 %d일"),
         "title": f"오늘의 뉴스·시장 브리핑 | {now:%m월 %d일}",
         "description": description,
         "markets": market_snapshot(), "news": news,
+        "category_counts": category_counts,
         "watch_candidates": watch_candidates(news),
     }
     public_url = os.environ["PUBLIC_URL"].rstrip("/")
