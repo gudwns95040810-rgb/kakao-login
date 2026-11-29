@@ -206,6 +206,16 @@ def send_kakao(report_url: str) -> None:
     if client_secret:
         token_data["client_secret"] = client_secret
     response = SESSION.post("https://kauth.kakao.com/oauth/token", data=token_data, timeout=TIMEOUT)
+    if not response.ok:
+        # Kakao's response explains whether the refresh token, REST key, or
+        # client secret was rejected. Print only the OAuth error fields; never
+        # print request data, which contains credentials.
+        try:
+            error = response.json()
+            safe_error = {key: error.get(key) for key in ("error", "error_description", "error_code") if error.get(key)}
+        except ValueError:
+            safe_error = {"error": "invalid_response", "error_description": "Kakao returned a non-JSON error response."}
+        raise RuntimeError(f"Kakao token refresh failed (HTTP {response.status_code}): {json.dumps(safe_error, ensure_ascii=False)}")
     response.raise_for_status()
     tokens = response.json()
     if tokens.get("refresh_token"):
