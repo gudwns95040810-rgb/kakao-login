@@ -93,6 +93,34 @@ def collect_news() -> list[dict]:
             count += 1
             if count >= limit:
                 break
+    # A narrow query can return too few recent articles on quiet days. Try
+    # broader category queries before deciding how many stories to publish.
+    if len(selected) < 5:
+        fallback_feeds = [
+            ("정치", "한국 정치 국회 정부 오늘 뉴스", 2),
+            ("경제", "한국 경제 금융 산업 오늘 뉴스", 2),
+            ("사회", "한국 사회 사건 정책 오늘 뉴스", 2),
+            ("미국·세계", "미국 세계 국제 오늘 주요 뉴스", 2),
+            ("주식·기업", "한국 미국 주식 기업 실적 공시 뉴스", 2),
+        ]
+        for category, query, limit in fallback_feeds:
+            try:
+                articles = get_feed(category, query)
+            except (requests.RequestException, ET.ParseError) as exc:
+                print(f"추가 RSS 수집 실패 ({category}): {type(exc).__name__}")
+                continue
+            count = 0
+            for item in articles:
+                normalized = re.sub(r"[^가-힣a-z0-9]", "", item["title"].lower())
+                if normalized in seen:
+                    continue
+                seen.add(normalized)
+                selected.append(item)
+                count += 1
+                if count >= limit or len(selected) >= 7:
+                    break
+            if len(selected) >= 7:
+                break
     # The maximum is seven; this keeps the daily read short and categories distinct.
     return selected[:7]
 
@@ -193,12 +221,15 @@ def send_kakao(report_url: str) -> None:
 def build_report() -> tuple[dict, str]:
     now = datetime.now(KST)
     news = collect_news()
+    if len(news) < 3:
+        raise RuntimeError(f"최신 뉴스가 3건 미만이라 발송을 중단합니다: {len(news)}건")
+    description = "정치·경제·사회·세계 주요 뉴스와 한국·미국 시장, 기사 기반 관심 기업을 10분 안에 확인하세요."
     if len(news) < 5:
-        raise RuntimeError(f"최신 뉴스가 5건 미만이라 발송을 중단합니다: {len(news)}건")
+        description = f"오늘 RSS에서 확인 가능한 이슈 {len(news)}건과 한국·미국 시장을 정리했습니다. 수집 가능한 기사가 적은 날은 5건 미만으로 제공될 수 있습니다."
     report = {
         "date": now.strftime("%Y년 %m월 %d일"),
         "title": f"오늘의 뉴스·시장 브리핑 | {now:%m월 %d일}",
-        "description": "정치·경제·사회·세계 주요 뉴스와 한국·미국 시장, 기사 기반 관심 기업을 10분 안에 확인하세요.",
+        "description": description,
         "markets": market_snapshot(), "news": news,
         "watch_candidates": watch_candidates(news),
     }
