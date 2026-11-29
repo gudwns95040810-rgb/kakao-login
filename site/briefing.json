@@ -1,7 +1,7 @@
 {
   "date": "2026년 11월 29일",
   "title": "오늘의 뉴스·시장 브리핑 | 11월 29일",
-  "description": "정치·경제·사회·세계 주요 뉴스와 한국·미국 시장, 기사 기반 관심 기업을 10분 안에 확인하세요.",
+  "description": "정치·경제·사회·미국·세계·주식·기업 분야별 이슈를 각 10건 이상, 기사 많은 날 최대 15건까지 정리합니다. 오늘 수집량: 정치 4건 · 경제 1건 · 사회 2건 · 미국·세계 1건 · 주식·기업 2건 (최근 공개 기사 부족 시 줄어들 수 있음).",
   "markets": [
     {
       "label": "코스피",
@@ -22,45 +22,98 @@
   ],
   "news": [
     {
-      "category": "경제",
-      "title": "반도체는 호황, 서민은 한숨…두 얼굴의 대한민국 경제 - 용인신문",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTUdWUHVGZGdPZ0xIZGN6QkFQYTNkZ3pHZmFsbkZGZVRaRnY4bG9pc0M5UDdabko1SkZWX3RoZllSRzF2LTM0dTNBRGlzaXA4YVdpMjJtNFZmeTctZDNHYlFCdFg?oc=5",
-      "summary": "반도체는 호황, 서민은 한숨…두 얼굴의 대한민국 경제    용인신문",
-      "source": "용인신문",
-      "published": "Sun, 29 Nov 2026 11:33:41 GMT"
+      "category": "정치",
+      "title": "이 대통령 \"강원, AI 산업 선도하는 핵심 거점으로 도약할 것\" - 코리아타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXcmlaWTk4NWFoY0ZWcTFVTEFLbC1uVlIxRzlNc05OTnRKOGlRWm9vdXRIS081OTZUMlhwYml4bXNlekhZcUhMR0I1TEl0d3d0UWxsS1JZSUItMkR3RnNJZTc0QUVsV01JMUE?oc=5",
+      "summary": "이 대통령 \"강원, AI 산업 선도하는 핵심 거점으로 도약할 것\"    코리아타임뉴스",
+      "source": "코리아타임뉴스",
+      "published": "Sun, 29 Nov 2026 05:32:54 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "영양군의회 제안, 전국 시․군․구의회 정부․국회 전달 - 세명일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VaUppTE1tNUFHSnVabTlDRHd1RVZvVmVCeTc2M2NzeWJkbGUzb0I1WEt3V0ljZEpGZHFCM202S3l1eWFNQnFseWNxenktLS1JQnBXMWItZ3dqb0FqR1Q4d1J1dU9xc2FCTmNCd1hQMkc?oc=5",
+      "summary": "영양군의회 제안, 전국 시․군․구의회 정부․국회 전달    세명일보",
+      "source": "세명일보",
+      "published": "Sun, 29 Nov 2026 02:09:00 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "이주희 의원, AI 서비스 이용자 보호 정책토론회 개최 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nRnFrakFSOFZGYmRlRnh3blNuUVpMOFFtTGhBbV8zQi13VE41QW5TY01PTmdVU3J1SVh2VGw2QzhGZW5TazQ3RmZuTnpYSVJpbXhpZXhCNTNlR3M4R0hMRUN4OEJNWTc1Wkxj?oc=5",
+      "summary": "이주희 의원, AI 서비스 이용자 보호 정책토론회 개최    일간투데이",
+      "source": "일간투데이",
+      "published": "Sun, 29 Nov 2026 04:05:00 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "조국 \"민생복지대연합 제안…혁신당이 중심 정당 돼야\" - 정치 | 기사 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wbEtWdmlSeWxqN0dROUk2Uzd4YTdPUGZJOWlWeTFtT0gtYXM3bWNKX3JkQW1BMi1Qc2szTGRPUnFIb0VlRGxWMzJNZk02RHFIakdiTGxyc2E?oc=5",
+      "summary": "조국 \"민생복지대연합 제안…혁신당이 중심 정당 돼야\" - 정치 | 기사    더팩트",
+      "source": "더팩트",
+      "published": "Sun, 29 Nov 2026 08:47:17 GMT"
     },
     {
       "category": "경제",
-      "title": "\"증안펀드, 할 수 있는 건 다 해봐야\" - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mSXFjVzA5eXo1TGRMSkhSWm9ZQ3NUN3Z0SkJCUWNiUHNSeldmU2xHUzVnWjhudmtSYzIwMV9WUmhNWFlGWUNSQVczd2RsRVBXLUN2c0dPQndGdw?oc=5",
-      "summary": "\"증안펀드, 할 수 있는 건 다 해봐야\"    한국경제",
-      "source": "한국경제",
-      "published": "Sun, 29 Nov 2026 08:48:49 GMT"
+      "title": "오늘의 용어: 통화정책방향 결정문 — 금통위가 남기는 문서의 문단 순서 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXA1UDBabWFqX0c4b2U1R1lXUVg0SU5yUEZUMEtDSndYamlSZXFrTXFaUTlOS0lycGRYSlVMWFFhUTNkaGdpT3YtVEg2Q01tS2NIOGQ0azQ5WUxEX1R5Q19rck0yTlB1YzEtckxXRERXSU9WS1lLbENTUUlOY0I0ekxYUnlabGl3OU5ibG95UmlXTWJVQ2pjMktUSQ?oc=5",
+      "summary": "오늘의 용어: 통화정책방향 결정문 — 금통위가 남기는 문서의 문단 순서    네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "Sun, 29 Nov 2026 00:46:35 GMT"
     },
     {
       "category": "사회",
-      "title": "고양시, ‘제8회 대한민국 사회연대경제박람회’ 개막… 사회연대경제의 미래를 한자리에 - 청년투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zQjNTb3FyX0FkV3YzS2gzbTJBTFlnMzg3RUo0djFkS1QxM2IzRFlRakoxU0R1SkI3ZWdwNTl1X0Zub1VtZWRwNFlrc1JJYmVsM282eklVZC1kM0ktUk5jcDlCNkJXOXJjckE?oc=5",
-      "summary": "고양시, ‘제8회 대한민국 사회연대경제박람회’ 개막… 사회연대경제의 미래를 한자리에    청년투데이",
-      "source": "청년투데이",
-      "published": "Sat, 28 Nov 2026 10:45:00 GMT"
+      "title": "파주서 묘지 돌보던 60대 2명, 멧돼지 습격에 부상 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rSkpsTkRaUFVLZFZZdzFNbkxMdGZuQ19hTXlJcnBiUUZnVWQ1bWpZbVhZczhMZXpSeVhMTzl5UTJxSlh0T0hWQTJsaUp4cnJDTktWSkc0Rjc3ZGo1eTY0NXB2bmF1TzA2Tzk2OERR0gFzQVVfeXFMUDhEVUlsbjROcThKeW10MHN2VVNuMjNHbEJSYmRKY2Q2OEZXUnl2Q19hUWtvLTh3WUpyUHF1b0Q4d0xKWlJSd1dQa25DNlV6dEdHbUpzVlhyRjVyN2tBVVFHazFOWGZvWGFacWVDZHkyTlY4WQ?oc=5",
+      "summary": "파주서 묘지 돌보던 60대 2명, 멧돼지 습격에 부상    한국일보",
+      "source": "한국일보",
+      "published": "Sun, 29 Nov 2026 01:03:00 GMT"
     },
     {
-      "category": "정치",
-      "title": "[오늘의 주요일정] 정치·정부 (29일, 일) - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kV3lXa0lReEFtYm9seXA5LUstNm40aHp1UDlvVHNBRms5NldBa2syYjQ4Zk1odE9abWtiVlZ3NlJMazJiNmVsUnE0RnRha21wNnJvSF83dEFDdw?oc=5",
-      "summary": "[오늘의 주요일정] 정치·정부 (29일, 일)    뉴스1",
-      "source": "뉴스1",
-      "published": "Sat, 28 Nov 2026 20:00:00 GMT"
+      "category": "사회",
+      "title": "\"오늘 결혼합니다\"… 진달래 아나운서, 당일 깜짝 발표 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VUGpPTXo3RXQxUjdkNDhmcDdhRmlKMWxhYjZuRGI2MlZSVVppdlJFVHlEenVqLWloOUFfOFl5U0xleXFGY3loSm15OXF5QjVXb1AwQ2Rlam05RHRhNWpTQlFLM1BpVmM3c3lZM3ZR?oc=5",
+      "summary": "\"오늘 결혼합니다\"… 진달래 아나운서, 당일 깜짝 발표    한국일보",
+      "source": "한국일보",
+      "published": "Sun, 29 Nov 2026 04:30:00 GMT"
     },
     {
-      "category": "정치",
-      "title": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcnRZeTVXaWxIeGNvSkNWNjNyREdDa240S3FBVEpwb0JLckFLSm8tcTZGRjBpRlRUeGt4UmRjbVdCSkRxOU9oejlZTU9DUl9KZWxpUWUzY2ZpQVE3WkthNmNkNHVxV2dQSm9Z?oc=5",
-      "summary": "이재명 대통령, 마약범죄 전면전 선언…범정부 대응 강화    일간투데이",
-      "source": "일간투데이",
-      "published": "Sun, 29 Nov 2026 04:06:46 GMT"
+      "category": "미국·세계",
+      "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRHVXdUhfTWJDTUNoMzR2NzYwa1hhUDk3WDBqUFZmYlp2TUhNNGE3dDd4dW9sdl9vMGNFNEhGdVFOSW1JLS1objVoSWR3OWVfYnF5X3N5LWo5bnFuTHNhS9IBYEFVX3lxTE5uRHVXdUhfTWJDTUNoMzR2NzYwa1hhUDk3WDBqUFZmYlp2TUhNNGE3dDd4dW9sdl9vMGNFNEhGdVFOSW1JLS1objVoSWR3OWVfYnF5X3N5LWo5bnFuTHNhSw?oc=5",
+      "summary": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰    연합뉴스",
+      "source": "연합뉴스",
+      "published": "Sat, 28 Nov 2026 10:38:12 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "[오프로]11월 29일 상한가 및 상승종목 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDV0Q21tOWNHNGpJRnFpd3k2b0JSYl9Ob01MQU5EN3V4d3JBNHJfakJXVTRkZkF5ZnhaZ1ZZZHZ2OHZ6X0xYemR1cUJlV1dyam9ITFZxYkVXazlfRExBbGVPRm9ZWDltd0tNVklvRzh2RUFrcklpSEVSdDF0M2tFRGJ5MWw?oc=5",
+      "summary": "[오프로]11월 29일 상한가 및 상승종목    네이버 프리미엄콘텐츠",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "Sun, 29 Nov 2026 11:14:00 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "[친절한 경제] 12월 증시, 10일 미국 금리·물가부터 챙기세요 - https://www.standingout.kr/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmeGdEVDBHQTBRU21IUnk5YWd2VTF3bzQyN3lvSlB3dkJILUc3UlVGRXhVak91UExWZkJDS2Jvd1czUzN1bHlJWVFENUZHZkE5Vkx2Nkh5bVZNM1hYc3VlaTdwb1E4aWNiOGZR?oc=5",
+      "summary": "[친절한 경제] 12월 증시, 10일 미국 금리·물가부터 챙기세요    https://www.standingout.kr/",
+      "source": "https://www.standingout.kr/",
+      "published": "Sun, 29 Nov 2026 09:15:46 GMT"
     }
   ],
-  "watch_candidates": []
+  "category_counts": {
+    "정치": 4,
+    "경제": 1,
+    "사회": 2,
+    "미국·세계": 1,
+    "주식·기업": 2
+  },
+  "watch_candidates": [
+    {
+      "company": "네이버",
+      "symbol": "035420.KS",
+      "reason": "오늘 수집된 기사 제목에 기업명이 포함됐습니다. 기사 내용과 실적·공시를 추가 확인하세요."
+    }
+  ]
 }
