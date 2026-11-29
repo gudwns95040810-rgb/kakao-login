@@ -1,0 +1,66 @@
+{
+  "date": "2026년 11월 29일",
+  "title": "오늘의 뉴스·시장 브리핑 | 11월 29일",
+  "description": "정치·경제·사회·세계 주요 뉴스와 한국·미국 시장, 기사 기반 관심 기업을 10분 안에 확인하세요.",
+  "markets": [
+    {
+      "label": "코스피",
+      "value": "최근 종가 4,915.68 (+4.34%)"
+    },
+    {
+      "label": "코스닥",
+      "value": "최근 종가 708.99 (+8.13%)"
+    },
+    {
+      "label": "S&P 500",
+      "value": "최근 종가 7,297.49 (+1.60%)"
+    },
+    {
+      "label": "나스닥 종합",
+      "value": "최근 종가 24,129.50 (+2.31%)"
+    }
+  ],
+  "news": [
+    {
+      "category": "정치",
+      "title": "민주당, 북한 핵 위협에 정부 탓만 하는 국민의힘 비판…\"대한민국 정당 맞느냐\" - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12ck5lQTlVc3dpOFFYcWZYZWRrbmVKcDEwS09BaW9MMVBaSjZ5NzdsdTZoenpBczYtUW8xQ2xXdFdQamNwck5sYlk3VDRjTWN0NGJRN3dPS1ctNTdQLUw2Y2FQOGFjTGZmbVpEd0Jn?oc=5",
+      "summary": "민주당, 북한 핵 위협에 정부 탓만 하는 국민의힘 비판…\"대한민국 정당 맞느냐\"    국제뉴스",
+      "source": "국제뉴스",
+      "published": "Sun, 29 Nov 2026 01:12:47 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "충북 과수농가 2곳 '대한민국 대표과일' 최우수상 - 충청일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NNW1TUm42enZlSWRwVzZPTTFnZUNCQXBDYXFTZUZ5WGJOVy1uYmlJbFR6amxEYTJaVGk1REhhLV9rUWJfVmNsbkJ2UkZfRVpoZUhNM01KaFlvVFI0VXZKNG15SlVfVVZELVBvTkZkNlI?oc=5",
+      "summary": "충북 과수농가 2곳 '대한민국 대표과일' 최우수상    충청일보",
+      "source": "충청일보",
+      "published": "Sun, 29 Nov 2026 07:33:33 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "코스피 42% 떨어졌는데…두 자릿수 수익률 낸 ETF는 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByRzgtN0JuYWg4dnplWEpaUFNHTDc1VVM2NkR1dWM5YVdxa3NaVUdBWGRZeEtrdWhhaHQ0MXoyclptZkw3cTRWdXJveGhrcmxWN0VZVUVpZUgtQQ?oc=5",
+      "summary": "코스피 42% 떨어졌는데…두 자릿수 수익률 낸 ETF는    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 29 Nov 2026 03:57:20 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "AMRO, 30일부터 연례협의…한국 경제동향 점검 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzOTlfN2VuZ1VkU2YwUV80OTA4Z2I3R0NVanF2NUpVM3ZqUlJwVmJ6bURYd1Q5MEZIWUNUXy1WNjZMOS1yczZtSlVtc0ZvUHEySU01SjBsb0dpR3owRU1JUQ?oc=5",
+      "summary": "AMRO, 30일부터 연례협의…한국 경제동향 점검    아시아경제",
+      "source": "아시아경제",
+      "published": "Sun, 29 Nov 2026 04:05:31 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "고양시, ‘제8회 대한민국 사회연대경제박람회’ 개막… 사회연대경제의 미래를 한자리에 - 청년투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zQjNTb3FyX0FkV3YzS2gzbTJBTFlnMzg3RUo0djFkS1QxM2IzRFlRakoxU0R1SkI3ZWdwNTl1X0Zub1VtZWRwNFlrc1JJYmVsM282eklVZC1kM0ktUk5jcDlCNkJXOXJjckE?oc=5",
+      "summary": "고양시, ‘제8회 대한민국 사회연대경제박람회’ 개막… 사회연대경제의 미래를 한자리에    청년투데이",
+      "source": "청년투데이",
+      "published": "Sat, 28 Nov 2026 10:45:00 GMT"
+    }
+  ],
+  "watch_candidates": []
+}
