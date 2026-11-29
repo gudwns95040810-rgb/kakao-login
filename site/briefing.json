@@ -1,7 +1,7 @@
 {
   "date": "2026년 11월 29일",
   "title": "오늘의 뉴스·시장 브리핑 | 11월 29일",
-  "description": "정치·경제·사회·미국·세계·주식·기업 분야별 이슈를 각 10건 이상, 기사 많은 날 최대 15건까지 정리합니다.",
+  "description": "정치·경제·사회·미국·세계·주식·기업 분야별 이슈를 각 10건 이상, 기사 많은 날 최대 15건까지 정리합니다. 오늘 수집량: 사회 6건 (최근 공개 기사 부족 시 줄어들 수 있음).",
   "markets": [
     {
       "label": "코스피",
@@ -119,27 +119,27 @@
     },
     {
       "category": "정치",
-      "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRHVXdUhfTWJDTUNoMzR2NzYwa1hhUDk3WDBqUFZmYlp2TUhNNGE3dDd4dW9sdl9vMGNFNEhGdVFOSW1JLS1objVoSWR3OWVfYnF5X3N5LWo5bnFuTHNhS9IBYEFVX3lxTE5uRHVXdUhfTWJDTUNoMzR2NzYwa1hhUDk3WDBqUFZmYlp2TUhNNGE3dDd4dW9sdl9vMGNFNEhGdVFOSW1JLS1objVoSWR3OWVfYnF5X3N5LWo5bnFuTHNhSw?oc=5",
-      "summary": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰    연합뉴스",
-      "source": "연합뉴스",
-      "published": "Sat, 28 Nov 2026 10:38:12 GMT"
+      "title": "대만 지방선거…국민당 11곳·민진당 10곳 승리(종합) - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PVU9rU1ZEVDFudjhfUUhvam9kSFNRcTVscjlITF8wVDRkMjlBMS1VMk5JaVdBUWU1MlhNdzVkZl9SRXYyUmxGd0s5STg1LXlPaFNhRDhObHlVazBmZlRIWNIBeEFVX3lxTE5udkdvNjRSR1I5Zlhzc01VVHNwbW1lSlJXcWRaODBqVV9XSnJHYVBPUE1YSGthS0JtaDlMMUk4UGxqaW9obXY2cEp5WVRYSnU4dXU0RXNoSThXb2w2eTZBSHNLclc4VVd2VTduTHZwWWZQdU84Y245OA?oc=5",
+      "summary": "대만 지방선거…국민당 11곳·민진당 10곳 승리(종합)    뉴시스",
+      "source": "뉴시스",
+      "published": "Sat, 28 Nov 2026 16:26:32 GMT"
     },
     {
-      "category": "경제",
-      "title": "\"5만원짜리보다 낫다\"…다이소 또 '초대박' 터트렸다 [트렌드+] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mZ254UTU4MFBBMUpiSkpEX1A4WXlkQlA5TEh2c1UweDN4alZrLVZMaVJzbzQtNDNhY0hCR2x6NkljNEJ4WkZvWXg4QkJLSlhfdkN5dVpzT0xhQQ?oc=5",
-      "summary": "\"5만원짜리보다 낫다\"…다이소 또 '초대박' 터트렸다 [트렌드+]    한국경제",
-      "source": "한국경제",
-      "published": "Sun, 29 Nov 2026 05:19:02 GMT"
+      "category": "정치",
+      "title": "[6·3 지방선거 6개월 부울경 변화] 국힘 지지도, 민주 역전… 현직 광역단체장 희비 - 부산일보",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mUVJtU1pwdTZ5TEt2akc4VFl4c3NYY3d4VmpYYkpyYVB3WGVNQUZCTXdrbHF5cE5OQlhkREd0bU1ub3dQeHJQaHIzUElVTzU0TEJlQVdvU2NERl9TU19oSlFLQ0hpWmdPZ2V3MC1EN3FuVTRVMXJ3OUhxRQ?oc=5",
+      "summary": "[6·3 지방선거 6개월 부울경 변화] 국힘 지지도, 민주 역전… 현직 광역단체장 희비    부산일보",
+      "source": "부산일보",
+      "published": "Sun, 29 Nov 2026 09:34:01 GMT"
     },
     {
-      "category": "경제",
-      "title": "\"한국은 공짜라면서요?\"…외국인 많이 보이더니 이유 있었다 [프라이스&] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzRlZpS0ZnMUtTdkhJNS1fT2M2RU9rT0w0Sm1rYXl2U3BGRGdCS1ZLeDdwejRrWjczYUZ6b3g5R1R2b2M5T09EUUFwRVZzWURFTmpDYUh6R2hBdw?oc=5",
-      "summary": "\"한국은 공짜라면서요?\"…외국인 많이 보이더니 이유 있었다 [프라이스&]    한국경제",
-      "source": "한국경제",
-      "published": "Sun, 29 Nov 2026 02:22:29 GMT"
+      "category": "정치",
+      "title": "혁신당 황현선 최고 \"흡수 통합은 민주당 꿈…호남은 무조건 경쟁\" - 노컷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Rm4xUF9kOTUwZHpLQ0pQZ2pxTG85Zm1tZ0hJM3FHNTQ5ZnR6ZmVUU3B1VVV4M2NjaGZSUEZsZHFpZjVkSlhGRDg3TFRtc3JxTHc?oc=5",
+      "summary": "혁신당 황현선 최고 \"흡수 통합은 민주당 꿈…호남은 무조건 경쟁\"    노컷뉴스",
+      "source": "노컷뉴스",
+      "published": "Fri, 27 Nov 2026 07:21:59 GMT"
     },
     {
       "category": "경제",
@@ -148,6 +148,14 @@
       "summary": "이재명 대통령 \"증안펀드 효과 의문\"…증액 힘실려    한국경제",
       "source": "한국경제",
       "published": "Sun, 29 Nov 2026 08:51:05 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "\"한국은 공짜라면서요?\"…외국인 많이 보이더니 이유 있었다 [프라이스&] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzRlZpS0ZnMUtTdkhJNS1fT2M2RU9rT0w0Sm1rYXl2U3BGRGdCS1ZLeDdwejRrWjczYUZ6b3g5R1R2b2M5T09EUUFwRVZzWURFTmpDYUh6R2hBdw?oc=5",
+      "summary": "\"한국은 공짜라면서요?\"…외국인 많이 보이더니 이유 있었다 [프라이스&]    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 29 Nov 2026 02:22:29 GMT"
     },
     {
       "category": "경제",
@@ -172,6 +180,14 @@
       "summary": "李대통령, 금융위 공동위원장안에 '노'…\"김용범 원톱 지시\"    한국경제",
       "source": "한국경제",
       "published": "Sun, 29 Nov 2026 01:20:01 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "삼성, CES서 '사람 같은 손' 단 로봇 공개한다 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HV1RlaHp4QjR1SnY1OW5BVzdZUk5xZTMydmpteEZ0dlJ0WERaZndRMUxRaXJHeFgzNFZGaldSSVNTRGNqWGg0cm95OVlyNGYtbUxCc080bTZGZw?oc=5",
+      "summary": "삼성, CES서 '사람 같은 손' 단 로봇 공개한다    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 29 Nov 2026 09:10:53 GMT"
     },
     {
       "category": "경제",
@@ -247,78 +263,6 @@
     },
     {
       "category": "사회",
-      "title": "한국보건복지인재원, ‘2026 사회정책연합 공동학술대회’ 공동주최 - 국민기자뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uRXNZclJOOG5iX0lEYjVOZTNtUmJtUjJ3bFBxYlhqblpmMUFrZU9oT3RKdFhvTUlvUzRYdC1UaVRRSWhwb010T1o0QmhPTkk4dW9GNkdCQkV5R2g4TVdMcUU3MErSAWdBVV95cUxQX2trU2o3b0Fzb1dYcDY1akFKaHlSUEwzOWNzSXdQVjNCWEsxVV92VUtUaTJ1c214S3JhTkt5cTk5ZFpxQVRCX19ZaU1vTkhuOEt2UmZqUUxiV1F5bkYxNkV4eEJVQVBj?oc=5",
-      "summary": "한국보건복지인재원, ‘2026 사회정책연합 공동학술대회’ 공동주최    국민기자뉴스",
-      "source": "국민기자뉴스",
-      "published": "Sun, 29 Nov 2026 12:00:00 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "안성시, 사회연대경제 발전 이끈다‥“초협력 거버넌스 구축 앞장” > 뉴스 - 더코리아",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LZVhlU1hvSkJaNW9hcGJKeGlhdUJGTGNyMmUzbkpNeW5NUFVEemh4SmhURzk0WXRKNHo3Mi1KeE1sOEM1SGQzaGs2MA?oc=5",
-      "summary": "안성시, 사회연대경제 발전 이끈다‥“초협력 거버넌스 구축 앞장” > 뉴스    더코리아",
-      "source": "더코리아",
-      "published": "Sun, 29 Nov 2026 08:44:22 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "KH한국건강관리협회 인천광역시지부, ‘지역사회공헌 인정제’ 5년 연속 선정 - 대한투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CLXIzZHVleGRmbzl0eGpYZVQwcEJlaG5ZU3k2YmVkQTNGSjZIUWdlQm9wTDdsdzIzVUJpN1M1N2JlZXk3SmQ1OGtaYm5jbXFpdUJNcktBUFBZU0NhSFFubi1LVlRNZ3ZkeVE?oc=5",
-      "summary": "KH한국건강관리협회 인천광역시지부, ‘지역사회공헌 인정제’ 5년 연속 선정    대한투데이",
-      "source": "대한투데이",
-      "published": "Sun, 29 Nov 2026 05:32:39 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회공헌협회, 유기동물 보호소 '천사들의 보금자리'서 제7회 유나야 캠페인 진행 - 퍼블릭뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkYzl6aTVzdTY4elRqb2RwbmFtNGRNYy0zS0ZYMWY5SmZSLVFBR1h2VHVDZDRscGdlei0zeTFLWmtoOWMzNi1yRTlIY3lFSDVFM25ySzRWa2g0ZkNrYzNwdHNydDRRSjlHeXlZ?oc=5",
-      "summary": "한국사회공헌협회, 유기동물 보호소 '천사들의 보금자리'서 제7회 유나야 캠페인 진행    퍼블릭뉴스통신",
-      "source": "퍼블릭뉴스통신",
-      "published": "Sun, 29 Nov 2026 05:58:42 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "'법만으로는 부족'…사회연대경제 \"지역 조례부터 바꿔야\" - 한국NGO신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WGgyTWhfS3pReERnaUhfMEFTUmdlbHE4c0Q4VldaaFFqVEI3ZmtmelJia25ubmZjT3ZHS3h6WTRXclFVX01DMEZkemhENThFUE5IRkh6dUNNcU5tUll0TlFmTkJ3UnR1?oc=5",
-      "summary": "'법만으로는 부족'…사회연대경제 \"지역 조례부터 바꿔야\"    한국NGO신문",
-      "source": "한국NGO신문",
-      "published": "Sat, 28 Nov 2026 09:46:10 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "aT·사회보장정보원, '찾아가는 농식품 바우처' 시동 - 충청뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12aWM1QWVRR2NWcENla3FpbnNHSm9wWGZOWUlyZno1eHpNclkxLU14Njh0WDcxc1ROVkIwdGxNTmdYclMybEN5T2dJazFjSDB2TF9VVXJQTWVEY3hPY1ZCSmpaWllOV1hINkFJdw?oc=5",
-      "summary": "aT·사회보장정보원, '찾아가는 농식품 바우처' 시동    충청뉴스",
-      "source": "충청뉴스",
-      "published": "Fri, 27 Nov 2026 15:37:40 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "“사회연대경제가 일상으로” 제8회 대한민국 사회연대경제박람회 개막 - 한국글로벌뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BdkN5SjFpSy1JczVFbnBCckJwU2hOTzZndTFPMjItbmhiaDRXc0Jic29rUl9tS081TDhCZmFaMDkwU2JzeFVwQ0wtMDlsb3JGWEdzR3FOQ2dJSTQtay03eg?oc=5",
-      "summary": "“사회연대경제가 일상으로” 제8회 대한민국 사회연대경제박람회 개막    한국글로벌뉴스",
-      "source": "한국글로벌뉴스",
-      "published": "Fri, 27 Nov 2026 08:10:40 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "[포토] 제8회 대한민국 사회연대경제박람회 개막 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13X3ltamVYNEJVSnJzU0lBX0xqNnMwelJ3V3RVWXctLW1ZenhaWHZ2allYY3o3MWVjTXFuN242SUgyRjVfRnNHekdUZVJwZWloaFRKb2xZSUk5QQ?oc=5",
-      "summary": "[포토] 제8회 대한민국 사회연대경제박람회 개막    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 27 Nov 2026 06:36:12 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "[뉴스후] “심겨진 곳에서 꽃 피우라”…60여 년 한국 땅 적신 ‘낮은 선교사’의 영면이 던진 메세지 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XM2d4NzBudXBmeUV2WExsVVdNV25VQlczTlVKZElQQng3SGpVTnB1aC04UV9jSlhyYjl4dF92dnk0YmhFYklYTjFYblNISl80Uk9LX1UzQUVKZFE?oc=5",
-      "summary": "[뉴스후] “심겨진 곳에서 꽃 피우라”…60여 년 한국 땅 적신 ‘낮은 선교사’의 영면이 던진 메세지    데일리연합",
-      "source": "데일리연합",
-      "published": "Sat, 28 Nov 2026 05:10:05 GMT"
-    },
-    {
-      "category": "사회",
       "title": "[오늘(27일)의 사건·사고] 서해안고속도로 5중 추돌 1명 사망.. 서울·영월 화재로 2명 숨져 - 한국재난안전뉴스",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzOU9fdU9EeC1mVjFGdWFmMlF3cjhzMlBYQ0JuV1FKc0dHRmVDUVl6a0Q5T1FmQm9YVWpWc2poZGlhb29kakN0NWN6MVUxY0NUQThHT2IzYnpiejNjVnc?oc=5",
       "summary": "[오늘(27일)의 사건·사고] 서해안고속도로 5중 추돌 1명 사망.. 서울·영월 화재로 2명 숨져    한국재난안전뉴스",
@@ -335,22 +279,6 @@
     },
     {
       "category": "사회",
-      "title": "[월드뉴스] 폭풍우 상처 아물기도 전에.. 美LA 인근 규모 5.0 지진에 여진 40여차례 - 한국재난안전뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xMHVmb2dJOFptOUlNTGtrVGJiQmlMVmJMZWg4d1hDd3ZuejdmUWZKQ1pYa3YzclFJUGZ1ejM1TkYtOHRJNmRDZExTcVV5ak1DcGM1QjFOcXNhQmVNSnc?oc=5",
-      "summary": "[월드뉴스] 폭풍우 상처 아물기도 전에.. 美LA 인근 규모 5.0 지진에 여진 40여차례    한국재난안전뉴스",
-      "source": "한국재난안전뉴스",
-      "published": "Sun, 29 Nov 2026 01:43:53 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "수원특례시, 한국교통안전공단과 함께 교통안전 해법 찾는다…‘교통안전 특별실태조사’ 최종 보고회 개최 - 뉴스Q",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UZVA2N3ZYQlZzYjEyN2VjcUhSV3NJZGZVSTZ5ZDR1OEhBR2dkSVdDRmtJVjV0NmkwR1FFSXVaRThleEdlN1NVSjdNb3RJNEhpcXBlMVJ3azBWVFdPdEZQZWdaRkg?oc=5",
-      "summary": "수원특례시, 한국교통안전공단과 함께 교통안전 해법 찾는다…‘교통안전 특별실태조사’ 최종 보고회 개최    뉴스Q",
-      "source": "뉴스Q",
-      "published": "Sun, 29 Nov 2026 01:07:15 GMT"
-    },
-    {
-      "category": "사회",
       "title": "AI시대 학교 교육 어떻게 바꿀까… APEC 교육 정책가 서울서 논의 - 파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uWTkxS08xT3FqcVVkSDVmS2RyWHM3Y2tCRDZHQU5JMUhkUWd0enJUcmJYWHF4ZGRPOWRUV284eHNKSDUtN0hpSjNkT0hFZWtlbVFpMDJvblRXdw?oc=5",
       "summary": "AI시대 학교 교육 어떻게 바꿀까… APEC 교육 정책가 서울서 논의    파이낸셜뉴스",
@@ -364,6 +292,22 @@
       "summary": "담양교육지원청, 학교∙대학∙지역이 함께 여는 네 가지 빛 담양교육 > 뉴스    더코리아",
       "source": "더코리아",
       "published": "Sat, 28 Nov 2026 14:37:26 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "교육부, 고교학점제 2년 차 운영 사례 공유…현장 과제 점검 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DT29mcjRpZTctY2ZUMDM1cFU5TGNIdm1seko1LTZodUU4dGdCX082MXNISFdKR2lnR1JkS2RYWHJTMEJ3WEF6QzZ4Sl9nWklFX2hoM3lrX01LQ0FTNVBtTWFXOWR4MTBrQTRN?oc=5",
+      "summary": "교육부, 고교학점제 2년 차 운영 사례 공유…현장 과제 점검    라이센스뉴스",
+      "source": "라이센스뉴스",
+      "published": "Fri, 27 Nov 2026 04:40:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국보건복지인재원, 공동학술대회서 지역 일차의료·마을복지 논의 - 메디포뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96LThWZE93OHNEdGpGWmo4Z1h2RGpPLS00clMtZUx4eDBEMEJDRVBuME1mRFFwY3dWUG43TEd3VGJ0SVFiZmpBZ0JYZlk1c3JZSEg2eXBaN2xVSlBPdlg4dG5wQVM?oc=5",
+      "summary": "한국보건복지인재원, 공동학술대회서 지역 일차의료·마을복지 논의    메디포뉴스",
+      "source": "메디포뉴스",
+      "published": "Fri, 27 Nov 2026 06:44:50 GMT"
     },
     {
       "category": "미국·세계",
@@ -487,30 +431,6 @@
     },
     {
       "category": "주식·기업",
-      "title": "엔비디아발 'AI 조정' 잦아드나…코스피·코스닥, 급등 마감(종합) - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUI5eUJaOWYzLTV3UlR6TkVxbXVTZzJuV2N3cXN4VXBjMkVsUTFJRmZZZnY0Q1BmdW5mWS1OY0kzd0IzRHAzeEhoREpzQ2o1SlZDNE9PdHhweFHSAWBBVV95cUxNcFlWOFJMSkpDWWJ5aTV1SFpHYVU4aDlUOTl1VGZFR0VscHdBZVhSb1V3X2hTVjBGLTlFc1RWUmJ2V25Jc0VabWplT3hHNHlKMTJvckVTbGxMZDE4RVlnQWg?oc=5",
-      "summary": "엔비디아발 'AI 조정' 잦아드나…코스피·코스닥, 급등 마감(종합)    연합뉴스",
-      "source": "연합뉴스",
-      "published": "Fri, 27 Nov 2026 07:35:56 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
-      "summary": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목    연합뉴스",
-      "source": "연합뉴스",
-      "published": "Sat, 28 Nov 2026 21:00:03 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "증안펀드 20조원대로 커지나… 5대 금융, 그룹별 약정액 최대 2조원 검토 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzRVNnNNMEFYellPdlBjbUl5SUtPNTd1WEVYczJiOVgtLTExRGhRa1RadUU3YmdZbmRyWHF1TmV1RnY0dF9pbWQ1Z3Z0eFVEeG4wM0ZySmR3SDdOMmJ5YkdrU3pualkySXJjeXhXN2d1SXhxM3Y1emVJQ3U1QWM2b2F6N3JrUmdFWG44?oc=5",
-      "summary": "증안펀드 20조원대로 커지나… 5대 금융, 그룹별 약정액 최대 2조원 검토    조선일보",
-      "source": "조선일보",
-      "published": "Sun, 29 Nov 2026 00:57:50 GMT"
-    },
-    {
-      "category": "주식·기업",
       "title": "뉴욕증시, AI 투자 불안 완화에 일제히 상승…나스닥 2.31%↑ - 산경투데이",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZandTX191RUx6NGl6SnFHeGxmSEF2NXNuY25tRGV1bXdSMVJDdC1UOFQ3M09rNFJVelV1ejB6TXRoeVJEam13MXRtVlExRWNtZzQxc21lc3NVbUtvWEZUMEpXV1VfcTg3YzB4VGtsdFjSAXRBVV95cUxQYjZZU0pObllrNVRhMDdZaEFhS21LZ09jQ3h1dTlHb1R5eWRReXJYRFN0eEl6cmJGWWVYR3ZTcHM3U0stWTRfTlJhSl9reElCbFZ0QkNFTm1odDFmRllfS1JBR2t5Z1pPVlNxNm9HVTQxTVJwSg?oc=5",
       "summary": "뉴욕증시, AI 투자 불안 완화에 일제히 상승…나스닥 2.31%↑    산경투데이",
@@ -551,10 +471,10 @@
     },
     {
       "category": "주식·기업",
-      "title": "[글로벌 마켓뷰] 한중일 증시 급등에 뉴욕증시도 화답했다…나스닥 2.31% 급반등 - https://www.moneystorm.kr/",
+      "title": "[글로벌 마켓뷰] 한중일 증시 급등에 뉴욕증시도 화답했다…나스닥 2.31% 급반등 - moneystorm.kr",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JMjdPNmI2a1N0MDQ3eTJqSWpoQXczMzhNTnNDc21xdDE1Rlh0dEduVU9BUHJiVEowM0toNm1LUGpkYnF6SmZiRC0zTm03SFMyS1JzbjVZVVdmYnI3eXZidEwxZlJIV3BsYmc?oc=5",
-      "summary": "[글로벌 마켓뷰] 한중일 증시 급등에 뉴욕증시도 화답했다…나스닥 2.31% 급반등    https://www.moneystorm.kr/",
-      "source": "https://www.moneystorm.kr/",
+      "summary": "[글로벌 마켓뷰] 한중일 증시 급등에 뉴욕증시도 화답했다…나스닥 2.31% 급반등    moneystorm.kr",
+      "source": "moneystorm.kr",
       "published": "Fri, 27 Nov 2026 21:38:43 GMT"
     },
     {
@@ -583,14 +503,6 @@
     },
     {
       "category": "주식·기업",
-      "title": "\"주식 더 담고 현금 줄여라\"… 자산배분 키워드는 '한국·미국·인프라'[2027년 대전망] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4TUd2OFFvZXk3RUNYa1NRN1dGLXcxTXZjWmlvNFdZNlN1cVNiMTdaMFVTbml5ZkxqT2F0cS1Fd3d0YnFzdl8yZU9EdEFjV2tRVGhhX215cjlKUQ?oc=5",
-      "summary": "\"주식 더 담고 현금 줄여라\"… 자산배분 키워드는 '한국·미국·인프라'[2027년 대전망]    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 28 Nov 2026 00:00:12 GMT"
-    },
-    {
-      "category": "주식·기업",
       "title": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회 - 이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVZLRWtkcV9mcGxaemV1RFV4OWZJTEFmUTktUXJieGwzX3ZONmZUdHpmRmVfZ1cyQy1NSlFNTDZucGpLV2RfeUczbjQzWjc2THMzanpDZFNrNExkUDhUUlVFLXVWcmprY09mUkN4Ym5vakJWZHlYLTlmLVZORy1CWQ?oc=5",
       "summary": "[마켓엑세스] 시장지수 아래에 숨어있는 미국 증시의 새로운 기회    이데일리",
@@ -599,19 +511,19 @@
     },
     {
       "category": "주식·기업",
-      "title": "[포럼] 주식시장 폭락 막으려면 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZVhUUmlLVVMySGYtQzBpXzJXeWRrRm82VWtvaFNtRFBYUEY2YnQwS0I4dlQ3Zkxuc0Z1Mm52MFUxdk0zZlo3eDlLaWROWTBSTmNLaHdqTWtHZw?oc=5",
-      "summary": "[포럼] 주식시장 폭락 막으려면    파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "published": "Sun, 29 Nov 2026 09:32:27 GMT"
+      "title": "추경호 대구시장, 주한 체코대사 면담…첨단산업·문화교류 확대 논의 - 공뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQUUYtV0ZIbTdzU2MyUzFFeURMTkR1VzVrdUI1Qk53eFZUS2lMRVpIaDR5TWp5ZElybVJzQmNLRWdRZ1pnNTNDQkpWSjhPZ0gxRVl5dmo4Q1A1Z3o2b09KMll0ekhLQUJCZUlqWA?oc=5",
+      "summary": "추경호 대구시장, 주한 체코대사 면담…첨단산업·문화교류 확대 논의    공뉴스",
+      "source": "공뉴스",
+      "published": "Fri, 27 Nov 2026 08:46:58 GMT"
     }
   ],
   "category_counts": {
-    "정치": 13,
+    "정치": 15,
     "경제": 15,
-    "사회": 15,
+    "사회": 6,
     "미국·세계": 15,
-    "주식·기업": 15
+    "주식·기업": 11
   },
   "watch_candidates": [
     {
