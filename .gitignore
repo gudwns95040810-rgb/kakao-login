@@ -4,3 +4,4 @@ __pycache__/
 *.py[cod]
 /briefing.json
 /kakao_token.json
+/.env.example
