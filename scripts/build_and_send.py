@@ -12,16 +12,14 @@ import re
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 import requests
-from nacl.public import PublicKey, SealedBox
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "site"
-KST = ZoneInfo("Asia/Seoul")
+KST = timezone(timedelta(hours=9))
 TIMEOUT = 25
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "DailyBriefing/1.0 (personal digest)"})
@@ -29,11 +27,11 @@ SESSION.headers.update({"User-Agent": "DailyBriefing/1.0 (personal digest)"})
 TARGET_PER_CATEGORY = 10
 MAX_PER_CATEGORY = 15
 FEEDS = [
-    ("정치", ["대한민국 정치 국회 정부 대통령 오늘 주요 뉴스", "한국 정당 국회 정책 정치 오늘 뉴스"]),
-    ("경제", ["한국 경제 물가 금리 환율 금융 오늘 주요 뉴스", "한국 산업 기업 수출 부동산 경제 오늘 뉴스"]),
-    ("사회", ["한국 사회 사건 사고 교육 복지 오늘 주요 뉴스", "한국 노동 의료 주거 사회문제 오늘 뉴스"]),
-    ("미국·세계", ["미국 세계 국제 외교 안보 오늘 주요 뉴스", "글로벌 경제 정책 분쟁 오늘 주요 뉴스"]),
-    ("주식·기업", ["한국 미국 주식 증시 기업 실적 공시 오늘 뉴스", "코스피 나스닥 반도체 AI 기업 주가 이슈 뉴스"]),
+    ("정치", ["한국 정치 뉴스", "국회 정당 여야 정치 뉴스", "한국 정부 대통령 정책 뉴스", "한국 지방정치 선거 정당 뉴스", "한국 외교 안보 국방 정책 뉴스"]),
+    ("경제", ["한국 경제 뉴스", "한국 금리 물가 환율 금융 뉴스", "한국 부동산 건설 경제 뉴스", "한국 산업 수출 무역 공급망 뉴스", "한국 고용 소비 재정 경제정책 뉴스"]),
+    ("사회", ["한국 사회 뉴스", "한국 사건 사고 안전 재난 뉴스", "한국 교육 학교 대학 뉴스", "한국 의료 보건 복지 뉴스", "한국 노동 주거 환경 사회문제 뉴스"]),
+    ("미국·세계", ["국제 세계 뉴스", "미국 정치 경제 뉴스", "중국 일본 유럽 국제 뉴스", "국제 외교 안보 분쟁 뉴스", "세계 기후 에너지 과학 기술 뉴스"]),
+    ("주식·기업", ["한국 증시 코스피 코스닥 주식 뉴스", "미국 증시 나스닥 뉴욕증시 주식 뉴스", "한국 기업 실적 공시 투자 뉴스", "미국 기업 실적 주가 뉴스", "반도체 AI 배터리 자동차 기업 뉴스"]),
 ]
 COMPANIES = {
     "삼성전자": "005930.KS", "SK하이닉스": "000660.KS", "현대차": "005380.KS",
@@ -61,7 +59,8 @@ def get_feed(category: str, query: str) -> list[dict]:
             continue
         try:
             age = time.time() - email.utils.parsedate_to_datetime(published).timestamp()
-            if age > 36 * 3600:
+            # Wider window helps cover weekends and slower news cycles.
+            if age > 60 * 3600:
                 continue
         except (TypeError, ValueError, OverflowError):
             pass
@@ -180,6 +179,8 @@ def render(report: dict, public_url: str) -> None:
 
 
 def github_update_secret(name: str, value: str) -> None:
+    from nacl.public import PublicKey, SealedBox
+
     repo = os.environ["GITHUB_REPOSITORY"]
     token = os.environ["GH_SECRETS_TOKEN"]
     headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
