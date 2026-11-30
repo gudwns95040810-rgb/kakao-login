@@ -9,7 +9,6 @@ import html
 import json
 import os
 import re
-import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -41,7 +40,7 @@ COMPANIES = {
 }
 
 
-def get_feed(category: str, query: str) -> list[dict]:
+def get_feed(category: str, query: str, window_start: datetime, window_end: datetime) -> list[dict]:
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
     )
@@ -58,12 +57,15 @@ def get_feed(category: str, query: str) -> list[dict]:
         if not title or not link:
             continue
         try:
-            age = time.time() - email.utils.parsedate_to_datetime(published).timestamp()
-            # Wider window helps cover weekends and slower news cycles.
-            if age > 60 * 3600:
-                continue
+            published_at = email.utils.parsedate_to_datetime(published)
+            if published_at.tzinfo is None:
+                published_at = published_at.replace(tzinfo=timezone.utc)
+            published_at = published_at.astimezone(KST)
         except (TypeError, ValueError, OverflowError):
-            pass
+            # Only include articles whose publication time can be verified.
+            continue
+        if not window_start <= published_at <= window_end:
+            continue
         summary = re.sub(r"<[^>]+>", " ", desc)
         summary = html.unescape(re.sub(r"\s+", " ", summary)).strip()
         summary = re.sub(r"\s*<[^>]*$", "", summary)[:900]
@@ -76,7 +78,7 @@ def get_feed(category: str, query: str) -> list[dict]:
     return articles
 
 
-def collect_news() -> list[dict]:
+def collect_news(window_start: datetime, window_end: datetime) -> list[dict]:
     selected, seen_urls = [], set()
     selected_by_category = {category: [] for category, _ in FEEDS}
     all_titles = []
@@ -101,7 +103,7 @@ def collect_news() -> list[dict]:
             if len(selected_by_category[category]) >= MAX_PER_CATEGORY:
                 break
             try:
-                articles = get_feed(category, query)
+                articles = get_feed(category, query, window_start, window_end)
             except (requests.RequestException, ET.ParseError) as exc:
                 print(f"RSS 수집 실패 ({category}): {type(exc).__name__}")
                 continue
@@ -170,7 +172,7 @@ def render(report: dict, public_url: str) -> None:
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc, quote=True)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:description" content="{html.escape(desc, quote=True)}"><meta property="og:site_name" content="오늘의 뉴스·시장 브리핑"><meta property="og:url" content="{html.escape(public_url, quote=True)}">
 <style>body{{max-width:820px;margin:24px auto;padding:0 16px 60px;font:16px/1.7 system-ui,sans-serif;color:#202124}}header{{border-bottom:1px solid #ddd}}section{{margin:22px 0;padding:18px;border:1px solid #e5e5e5;border-radius:12px}}h1{{line-height:1.3}}h2{{font-size:1.2rem;margin-top:0}}h3{{font-size:1.05rem}}.meta,.source{{color:#666;font-size:.9rem}}a{{color:#1558b0}}</style></head><body>
-<header><p class="meta">{html.escape(report['date'])} · 한국·미국</p><h1>{html.escape(title)}</h1><p>{html.escape(desc)}</p></header>
+<header><p class="meta">기사 기준: {html.escape(report['coverage_start'])} ~ {html.escape(report['coverage_end'])} KST · 한국·미국</p><h1>{html.escape(title)}</h1><p>{html.escape(desc)}</p></header>
 <section><h2>시장 한눈에 보기</h2><ul>{markets}</ul><p class="meta">무료 공개 시세 제공처 기준 참고값이며, 장 마감 데이터는 최신 실시간 시세와 다를 수 있습니다.</p></section>
 {''.join(cards)}{stock_section}<p class="meta">뉴스 원문 링크와 공개된 제목·요약을 바탕으로 만든 참고 자료입니다. 주식 관련 내용은 투자 권유가 아닙니다. 정확한 사실, 시각, 공시를 원문에서 확인하세요.</p></body></html>'''
     OUT.mkdir(exist_ok=True)
@@ -226,16 +228,19 @@ def send_kakao(report_url: str) -> None:
 
 def build_report() -> tuple[dict, str]:
     now = datetime.now(KST)
-    news = collect_news()
+    window_start = now - timedelta(hours=24)
+    news = collect_news(window_start, now)
     if len(news) < 3:
         raise RuntimeError(f"최신 뉴스가 3건 미만이라 발송을 중단합니다: {len(news)}건")
     category_counts = {category: sum(item["category"] == category for item in news) for category, _ in FEEDS}
-    description = "정치·경제·사회·미국·세계·주식·기업 분야별 이슈를 각 10건 이상, 기사 많은 날 최대 15건까지 정리합니다."
+    description = "전날 오전 6시 30분부터 오늘 오전 6시 30분까지 공개된 정치·경제·사회·미국·세계·주식·기업 이슈를 분야별 10건 이상, 기사 많은 날 최대 15건까지 정리합니다."
     short_sections = [f"{category} {count}건" for category, count in category_counts.items() if count < TARGET_PER_CATEGORY]
     if short_sections:
         description += " 오늘 수집량: " + " · ".join(short_sections) + " (최근 공개 기사 부족 시 줄어들 수 있음)."
     report = {
         "date": now.strftime("%Y년 %m월 %d일"),
+        "coverage_start": window_start.strftime("%Y-%m-%d %H:%M"),
+        "coverage_end": now.strftime("%Y-%m-%d %H:%M"),
         "title": f"오늘의 뉴스·시장 브리핑 | {now:%m월 %d일}",
         "description": description,
         "markets": market_snapshot(), "news": news,
