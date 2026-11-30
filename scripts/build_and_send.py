@@ -228,8 +228,11 @@ def send_kakao(report_url: str) -> None:
 
 def build_report() -> tuple[dict, str]:
     now = datetime.now(KST)
-    window_start = now - timedelta(hours=24)
-    news = collect_news(window_start, now)
+    window_end = now.replace(hour=6, minute=30, second=0, microsecond=0)
+    if now < window_end:
+        window_end -= timedelta(days=1)
+    window_start = window_end - timedelta(hours=24)
+    news = collect_news(window_start, window_end)
     if len(news) < 3:
         raise RuntimeError(f"최신 뉴스가 3건 미만이라 발송을 중단합니다: {len(news)}건")
     category_counts = {category: sum(item["category"] == category for item in news) for category, _ in FEEDS}
@@ -240,7 +243,7 @@ def build_report() -> tuple[dict, str]:
     report = {
         "date": now.strftime("%Y년 %m월 %d일"),
         "coverage_start": window_start.strftime("%Y-%m-%d %H:%M"),
-        "coverage_end": now.strftime("%Y-%m-%d %H:%M"),
+        "coverage_end": window_end.strftime("%Y-%m-%d %H:%M"),
         "title": f"오늘의 뉴스·시장 브리핑 | {now:%m월 %d일}",
         "description": description,
         "markets": market_snapshot(), "news": news,
