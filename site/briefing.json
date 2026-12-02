@@ -1,627 +1,627 @@
 {
-  "date": "2026년 12월 02일",
-  "coverage_start": "2026-12-01 06:30",
-  "coverage_end": "2026-12-02 06:30",
-  "title": "오늘의 뉴스·시장 브리핑 | 12월 02일",
+  "date": "2026년 12월 03일",
+  "coverage_start": "2026-12-02 06:30",
+  "coverage_end": "2026-12-03 06:30",
+  "title": "오늘의 뉴스·시장 브리핑 | 12월 03일",
   "description": "전날 오전 6시 30분부터 오늘 오전 6시 30분까지 공개된 정치·경제·사회·미국·세계·주식·기업 이슈를 분야별 10건 이상, 기사 많은 날 최대 15건까지 정리합니다.",
   "markets": [
     {
       "label": "코스피",
-      "value": "최근 종가 5,221.17 (+6.21%)"
+      "value": "최근 종가 5,284.58 (+1.21%)"
     },
     {
       "label": "코스닥",
-      "value": "최근 종가 736.55 (+3.89%)"
+      "value": "최근 종가 731.72 (-0.66%)"
     },
     {
       "label": "S&P 500",
-      "value": "최근 종가 7,404.20 (+0.81%)"
+      "value": "최근 종가 7,401.26 (-0.04%)"
     },
     {
       "label": "나스닥 종합",
-      "value": "최근 종가 24,800.05 (+1.31%)"
+      "value": "최근 종가 24,689.01 (-0.45%)"
     }
   ],
   "news": [
     {
       "category": "정치",
-      "title": "[부고·인물] 고령 출신 김병준 전 자유한국당 비대위원장 별세… 한국 정치·사회에 발자취 남겨 - 코리아투데이뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tQ3VQSkZ5ejRiQzl5VnpNaFp1LXlyd2hjdXZMNmxxdG1Ud2dLNmt2SUV0WDRuRktnVTBuakpwNUhYVE1FMDc4?oc=5",
-      "summary": "[부고·인물] 고령 출신 김병준 전 자유한국당 비대위원장 별세… 한국 정치·사회에 발자취 남겨    코리아투데이뉴스",
-      "source": "코리아투데이뉴스",
-      "published": "Mon, 30 Nov 2026 22:27:52 GMT"
+      "title": "조선대 정치외교학과, 설립 80주년 기념식 성황리 개최 > 뉴스 - 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00dTJBc1VzZkZ4ZllzQnBCX19OdHYzUElkRG02TldSNlQ3MEZ0WVFwMGFRNG5mU0s4V25uVHBZaE5TMGd6eE5wQzkzTQ?oc=5",
+      "summary": "조선대 정치외교학과, 설립 80주년 기념식 성황리 개최 > 뉴스    더코리아",
+      "source": "더코리아",
+      "published": "Wed, 02 Dec 2026 02:23:24 GMT"
     },
     {
       "category": "정치",
-      "title": "여야, 내년도 예산안 막판 협상…미래대응기금 놓고 평행선 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYdWVMM1dKVWloaGVWeW1hMVNuRl95cDFBbndyaFVIanlleVdiSmEzMGJlWUhSNW5vR19lX3FZUzJZQW5tU0ZiSGFTWUJHRzNYcGNhcnZpYmFEOTBJcWFUYTFPWDBzLWpudjhj?oc=5",
-      "summary": "여야, 내년도 예산안 막판 협상…미래대응기금 놓고 평행선    일간투데이",
+      "title": "여야, 내년도 예산안 합의…오후 6시 본회의 상정 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNjMwSy1mQU1idEl1ZGRJYWtEaV9BZ3JnN1oyYVZRc1J0ZzM4M0lwbnZiVmY2ZlVMR1QwRUgxMEhIenZTTngtRmJqSXg4bEhIOUItd0JiSXkweWpYTmR3SjZud2I?oc=5",
+      "summary": "여야, 내년도 예산안 합의…오후 6시 본회의 상정    매일일보",
+      "source": "매일일보",
+      "published": "Wed, 02 Dec 2026 00:46:19 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "충청권 잇단 흉기 참극…여야 재발방지 해법 온도차 - 대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GeFpYa1RxZjNRSnpTblo3SHNDWDF3OGxVM0xYcHRFQUE0TmNFNEhJZF9QQ1RQUkthRUNvbzcxQU5wNjNHYmJuOGw2dU9NSUxmSUNiWm9oLXlBRW1EcUV5UmNjVmlDQWE2dngzQ0llRdIBc0FVX3lxTFBNUzhuaHpxWHJDYm81VDRDbEc1a0VPVlN4UFdtb3BSdmE5NkdLN3dRU3JqSU1teVMyUDY1aUJFZDBDZ1UzUEkyTkJSS25yTVYzeDBSSkNmRXQtb25SRkN3N1UyblZjZm9hNWxneTlEWkJhY3c?oc=5",
+      "summary": "충청권 잇단 흉기 참극…여야 재발방지 해법 온도차    대전일보",
+      "source": "대전일보",
+      "published": "Wed, 02 Dec 2026 09:47:00 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, 내년도 예산안 합의…오후 본회의서 처리 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LNVdLaERhZkVwT0RVMkdmeVd0YWRldUVGelJuM0tRc2h0b00yclh5QlcwV0UzZmJtRXhGSGlvZkFweGpGc3UxempxVm9KWlpGU21Idl9QX1pQUG5sYUhPLXh1aFAwdHc0eENOcFZjaVY?oc=5",
+      "summary": "여야, 내년도 예산안 합의…오후 본회의서 처리    신아일보",
+      "source": "신아일보",
+      "published": "Wed, 02 Dec 2026 01:07:05 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "이재명 대통령 “집값 띄우기 제재 강화해야”…여야 예산안 합의엔 감사 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SLWRyWGdGMHZkU0NGc1c3OGlFRTFKVC13d3JMRVZITTBjdFh5ZlRITXRGNEdEMVAwX09QSkVPQWo5QnVOb3UzN0pYZmUzN2R4eVB6SlpQZGFvN1F4aHFKRTdMbkthNUtlc2JZ?oc=5",
+      "summary": "이재명 대통령 “집값 띄우기 제재 강화해야”…여야 예산안 합의엔 감사    일간투데이",
       "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 05:08:46 GMT"
+      "published": "Wed, 02 Dec 2026 06:35:42 GMT"
     },
     {
       "category": "정치",
-      "title": "법관회의 결론에 여야 엇갈린 해석 - 금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtVXFFcWV1d2s0NVFCSzJyTFpuOGtkb0h2andpWVo5YnBJemcyQUJBNmpfZlkyRm0yeUF6QTFoanZyZHN3blVMQjd5SzBzaWhHZ092V0hPVE9tbDlNOUo2NFg1U1dSRkI2VUE?oc=5",
-      "summary": "법관회의 결론에 여야 엇갈린 해석    금강일보",
-      "source": "금강일보",
-      "published": "Tue, 01 Dec 2026 09:57:19 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "대법원장 탄핵 논란 확산…여야, 사법부 독립 놓고 공방 - 뉴스후플러스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoNzhEVC14MTlTTGZjWTZLNjdNSUlpeGcwUWVTUHcwQ2xEZlJBU2lkcUNYclBWZ3BVVHd1dXl0eTVWQWZMZVB0ZFFFTUlPM0pUdmY5djU3V2VVSWNsUnpVUGVfQTNtQUw3c2IyOXFn?oc=5",
-      "summary": "대법원장 탄핵 논란 확산…여야, 사법부 독립 놓고 공방    뉴스후플러스",
-      "source": "뉴스후플러스",
-      "published": "Tue, 01 Dec 2026 01:54:45 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "한병도 “예산안 법정 시한 내 처리”…여야 협상 막판 압박 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94bHVwbndCU1dwSkVlVEpYWjlwN1FPeEgyMENvUklzM3YzRmFtOXJtMGF0Y0MyVkhhTXBFbEk4cHI2c3oxX0M4Q280V0xpTWEtSW9wZDRMZW9QdFdDbFhoNWQ4YThGNUpuRTkw?oc=5",
-      "summary": "한병도 “예산안 법정 시한 내 처리”…여야 협상 막판 압박    일간투데이",
-      "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 04:34:31 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "조희대 대법원장 탄핵 추진 놓고 여야 대립…사법부 독립 공방 확산 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybGVQdkpFQVBBckNwMUdQeW9SbkNzbDhuemdxSHpoQ0xXWUx1V0ZxSF9xQ3ZaNmRCakFnYzdzY0pkVG4xdHNHbWJfSW8xRkVmdG1NMnA4OUplelVfeHlBQ3pwcnZxMFN5TjA4?oc=5",
-      "summary": "조희대 대법원장 탄핵 추진 놓고 여야 대립…사법부 독립 공방 확산    일간투데이",
-      "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 01:37:12 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "여야, 강릉 산불 진화·주민 안전 한목소리…초당적 협력 약속 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lOHA3REpGeFRoc2czRW9NQU1laEZkTmFIQjRVSTQ3alhYVUpoRHZJdnhZeXdJcG95TDZySWN4dXNHZ011bXAwdnc3bklmQjRNMklLSUczcmdFR1FXdFV2aXNNWWwzYXBMeVZJ?oc=5",
-      "summary": "여야, 강릉 산불 진화·주민 안전 한목소리…초당적 협력 약속    일간투데이",
-      "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 01:26:03 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "김우영 의원, 특화 공공임대 활성화 방안 모색 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NczdOQlB5NEQzZ2JFUU03TnRNa0xSRlRBaHloSEpTN2xoMVZtTzF3NGVwZGFsMTI3QUFOTmlTTkp3YkFTRkg4QmpWaEJ6WmJjd3lyTk5EdlowamQ2a0R4eTFtQnlSZjE3QXlB?oc=5",
-      "summary": "김우영 의원, 특화 공공임대 활성화 방안 모색    일간투데이",
-      "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 04:30:57 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "오늘 예산안 처리 법정 시한, 여야 절충안 마련 막판 협상 - 경상일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fcGczSzlVSXYxLVpQeHB1X1FpUzdFYzlSU0tsSjMzeUZJeGNLY0hSSnVieDdrUEQyR1czS0VwUmRtZG4yZnlNX1JiRHB4ZF9EUHVJTmZWU1hPbEtwTlBzTzdrWUpBQXB6VDlZNw?oc=5",
-      "summary": "오늘 예산안 처리 법정 시한, 여야 절충안 마련 막판 협상    경상일보",
-      "source": "경상일보",
-      "published": "Tue, 01 Dec 2026 15:00:02 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "권영진 의원, 대구 복합 돔구장 유치 논의 본격화 - 일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYblVRcnlxb0VCNzJzU3d4Z1pzSWptNHAtbVFQMEtuYklvMWNJWHk4YUxPejNCdzBWSmh3TjVWVXQ2TDFKMWZGZXRhWF9yRkNlZzRvX1NIdzVjWHFrRlBLbXJUTDJvTjVUT0Rr?oc=5",
-      "summary": "권영진 의원, 대구 복합 돔구장 유치 논의 본격화    일간투데이",
-      "source": "일간투데이",
-      "published": "Tue, 01 Dec 2026 01:29:30 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "與 \"여야 합의 불발돼도 법정 시한 내 예산안 처리\" - 더팩트",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41amFjMVJLX3g1NFEwY29SSTNsUHRsR3pyREh3ZFl1X2Q3MXFUMV81Vmc4SHJRZ0pSMDJEeVptVUxJNUR5ZTBnaUl4THZqNVJ3NWpMWjRYQ2jSAVNBVV95cUxORjZCLTVoeUlicHdPQUlhZkdRLS16U0psT2c0UFJNV21RRFp2ZmRGYkp2c2dhNXNaRU52c2Y3ZWpnN1F0MS1GVkJkUWZoSl8tX2t4aw?oc=5",
-      "summary": "與 \"여야 합의 불발돼도 법정 시한 내 예산안 처리\"    더팩트",
-      "source": "더팩트",
-      "published": "Tue, 01 Dec 2026 06:29:54 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "용혜인, 공직선거법 위반 혐의 송치…\"납득 어렵다\" - 폴리뉴스 Polinews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01NmJTRElwY1hIVWh3NFlCeWJXVGNHd0VrWnRYeFRWbFhENWxfZXZaNFRxdmFpWnJKbG03R3Z4a3l4d1NKMmRNRjhfS3p1aGRCdjBVU3Iwb3BtbWhhM0I3ZlNZMjE5bWdId1J5THFB?oc=5",
-      "summary": "용혜인, 공직선거법 위반 혐의 송치…\"납득 어렵다\"    폴리뉴스 Polinews",
-      "source": "폴리뉴스 Polinews",
-      "published": "Tue, 01 Dec 2026 07:16:20 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "교육감 후보 지지 피켓 든 전문학 서구청장…선거법 위반 기소 - 동양일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5obUtFNFVJRzAtajMzS1ZwUDczTHhRb1puZW1JLXgzb1gxTktMdThHbmtlMExiRkY5eHdTM3ZnSERBT1BfZ2M5Y3hUX09VMXBmVHJrOWZYNmVBMXp4QTV0MmpqbUVTLTZpM2lF?oc=5",
-      "summary": "교육감 후보 지지 피켓 든 전문학 서구청장…선거법 위반 기소    동양일보",
-      "source": "동양일보",
-      "published": "Tue, 01 Dec 2026 06:15:27 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "경찰, 용혜인 의원 선거법 위반 혐의 송치…당명 새겨진 의류 착용 논란 - https://www.ppss.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oOEdub3d0eW5rQjQxSmhkRTMxUVV5b0dUS1RUN1U2LVJCZjhyN3JFeFR1R3o1c3NIM01wVndmcVNITU1MYU8tcmlpeF9oVHFrNEdmQ0ZIb1RkNFFYbmZpYjg5anc?oc=5",
-      "summary": "경찰, 용혜인 의원 선거법 위반 혐의 송치…당명 새겨진 의류 착용 논란    https://www.ppss.kr/",
-      "source": "https://www.ppss.kr/",
-      "published": "Tue, 01 Dec 2026 05:56:54 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "[Who Is ?] 이종석 국가정보원장 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pWkIwdnpIVFpEWk9fYy1ua0xrZEpNNl9fVkFCSE52WmpVbkdpaTNSanhqSTdpT2FMOVJFeDB4a09LcWlwMDJzY3Yzd3VPMXNzUXMxWmNLb1dnV0l5bFhBd1gycTVkS3NQTjUza3ZzTTRfWE0?oc=5",
-      "summary": "[Who Is ?] 이종석 국가정보원장    비즈니스포스트",
-      "source": "비즈니스포스트",
-      "published": "Mon, 30 Nov 2026 22:00:00 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "스페이스X발 깜짝 소식에…하루 만에 24% 뛴 한국 기업 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xU3lDdllIdWNQRG5kS3FhNW9tNWpOanlNSjFPdzIyUE43LTBNU2F4MFc0VzhWNkxCeWU0Ui1oakJ4dGVBeGN3ckxIU29oTjVqN1c0QlFIdWdsZw?oc=5",
-      "summary": "스페이스X발 깜짝 소식에…하루 만에 24% 뛴 한국 기업    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 08:53:15 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "\"외국인 들어오는데 왜 이래\"…코스피 '불변의 공식' 깨졌다 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9STHFSck54TUdSU1dyV05Tbzh5RkdOdFpmTXhBZXlBaXJtNnJRY2N5cTMxa0J3T0NVUlNIRURZYzlmNng0VGltdlFyVDJLTjR1MHFtYTEyd2tHZw?oc=5",
-      "summary": "\"외국인 들어오는데 왜 이래\"…코스피 '불변의 공식' 깨졌다    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 08:57:07 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "투썸에 밀렸던 스타벅스…'탱크데이' 논란 딛고 회복세 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41UXBlNlQ5eUEwS2Etb3lyT3ZyVUdJVTFkdUpCMmU0OHQxRXNzTExEQlZPMThEbUIzX3A5RDhMNVN2MFJUMnRkTDFfTHVwVmh0bVI1RVU5RTNnZw?oc=5",
-      "summary": "투썸에 밀렸던 스타벅스…'탱크데이' 논란 딛고 회복세    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 01:51:42 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "트럼프 행정부, 엔비디아도 품나....산타랠리 외치는 월가[박신영의 개장전 요것만] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3d2I2NWRJaC14c2I2VVd5Vm9sZnozQVJNeXR4RUgwb0g2RW1vMEcyQkc3bnRhVnQxSkV6QVdXRFJEeTdTblZWZHZqenFyYXFmUDdrTS1TeVJDUQ?oc=5",
-      "summary": "트럼프 행정부, 엔비디아도 품나....산타랠리 외치는 월가[박신영의 개장전 요것만]    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 15:28:08 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zQkgwalpPWlAwZ0xhY2RKZmhEYkVBanRmb0tqODVJVm13dUFfWUZYbk9weWxla280NE12RTR5M1JiSmRXT2VVM2FDczhPQ3h5cU1WR21jY0Q5Zw?oc=5",
-      "summary": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 06:43:06 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "통상 전략이 곧 국가안보…한국, CPTPP 가입 결단 내려야 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWnEzdGxibzlKaWJkX3pJQmdRR0Eza2pJNHVwb0lDZG9ld2czM1NianRZaURIbUM5bnBENnVBQjR3U0dLTER2YkRWSk1MMHBQNmV2WGZVQUwxdw?oc=5",
-      "summary": "통상 전략이 곧 국가안보…한국, CPTPP 가입 결단 내려야    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 08:30:09 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "젠슨 황, 의회 출석…\"앨리스 황이 스파이라고 믿지 않았다\" - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSURlamRWOWZFYVFwYnl3eWhNTzZJTU9LTGRsSnRDM1FOUXo5UEpPVmtrVEF1YXo1MVFmaTVScXdmY1JSRXJuSTRHNDJhbnNrdUljNHBOdmVvUQ?oc=5",
-      "summary": "젠슨 황, 의회 출석…\"앨리스 황이 스파이라고 믿지 않았다\"    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 14:22:23 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "삼성중공업, 美 텍사스서 '바다 위 AI센터' 띄운다 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xOGk2TE5BMVRVcXY4U3czcXdoYzdyNmhYTE9Zc01iOFZsejJneFFHcVVkQzBOaVg0NHp4LXlFWHRGVXZDS0toUFF1d1pfeUx5MEIxZjE3WjlHUQ?oc=5",
-      "summary": "삼성중공업, 美 텍사스서 '바다 위 AI센터' 띄운다    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 09:01:04 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "반도체·AI·우주…'한경 프리미엄9 투자스쿨' 오픈 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UEFvX2Q3SW45MnFOa0dod1VKUVRNMmVHd1k1bjU5MnVuOENiTk9zcFItbzJ0em84ak5SbHYyZ0FBaklZRm9ZMVFGeTJBOER5WFlfRkZxbnVCUQ?oc=5",
-      "summary": "반도체·AI·우주…'한경 프리미엄9 투자스쿨' 오픈    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 08:48:20 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "굿모닝 한경 글로벌마켓 - 한국경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcTlDMWVtS1VqN2dVTTh3aTZ1dEZBVnF0UVozM3BIbnlFTlpCMG0tMjFndjl2UThsNGZaNWhJVVdLUEp5ZGQtdC1sQ3lhTWdleFAyS0xRZXBlWlBQbm1Xa1dsdUItay0wT2c1WTU1emU3U0g0UUtVOXNDWUQ4RkV1UnFDRWJtZUZLUlgtdVI0c3NlUFdsWXU2V2ZMRGtvWXl4UHlF?oc=5",
-      "summary": "굿모닝 한경 글로벌마켓    한국경제TV",
-      "source": "한국경제TV",
-      "published": "Tue, 01 Dec 2026 19:59:56 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "반도체로 버틴 한국경제…나머진 '이중 압박' - 뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTTNOa1NySnJqQld2YjUyVG00amZKTG1uOXFHMVNtX0VsdGRzTXdzUG5qNUl1SU5zSE9iUGRDRks1SjlJV241Zk1PQWRXSHhtdmF5YlREajZVaEFTWXdaWA?oc=5",
-      "summary": "반도체로 버틴 한국경제…나머진 '이중 압박'    뉴스토마토",
-      "source": "뉴스토마토",
-      "published": "Tue, 01 Dec 2026 08:17:38 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "[단독] 삼성생명, 글로벌사업본부 신설…해외 투자 '속도' - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FTFg0RjJWTERxRWpGX2pQMWNyYUx4Y0s3X0NHQkg2bmxjU0pPXzlJTGpWeTMxSGtHVllHRGFNYkxzUXdsTFE0bWxYeUU1d05ab3I0OWpVbFpTZw?oc=5",
-      "summary": "[단독] 삼성생명, 글로벌사업본부 신설…해외 투자 '속도'    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 08:39:43 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\" - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TXhGdjZlVzEyaTFhOVd1dWMwMU92b0tGT3lUWDFHaS1QeF9aWEhhaV93N1htVTNRdEpiWkNWY1FNSEJqVWRxYTV5cXJVcTB1eGJEbWVMT2tvQQ?oc=5",
-      "summary": "李대통령 \"금리 조정 불가피…국민 생활비 부담 덜어야\"    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 01:47:29 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "코스피, 4거래일 연속 오르자…개미들 \"국장 손절 했어요\" - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvZ2ptZGItN19tbnFDbUFxZkJub2ppbnB6SFhBeDYzWUdmVWhDdnRpYmtaOVNpRWNvbXVlU2hzX05BbmVmU25zVW00LVlsaDB1TTNsT1lmazk2Zw?oc=5",
-      "summary": "코스피, 4거래일 연속 오르자…개미들 \"국장 손절 했어요\"    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 06:59:30 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "엔비디아 주가, 상승 출발…트럼프 '지분인수' 거론에 영향 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94QmRZaURKVTNhME82Tk4yYlFXbFpMM1Z3c0trOUlSTDliVHd3YnQ1bXMwM1R2UEhHdUZUWG1MMWt5Wk1LQ0R3RG9FSm5nWUgycUM5UVoyaVlmZw?oc=5",
-      "summary": "엔비디아 주가, 상승 출발…트럼프 '지분인수' 거론에 영향    한국경제",
-      "source": "한국경제",
-      "published": "Tue, 01 Dec 2026 15:19:01 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "[복지뉴스] 복지멤버십으로 취약계층 먹거리 정책 지원… 한국사회보장정보원, 복지-농식품 분야 협력 강화 外 - 베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtVTJHV3phR2NvNTlIVUJ0ZUM5dWg5SFdFckoybEwyU3dkcy1yenZneGZkdEEtOUtPYlAwLWRzblUxc3FFdlVNSzl6QlllMzVkMDBjN3o1YncwWmxHaWlQUVhjZXRMaGw2T1NHQQ?oc=5",
-      "summary": "[복지뉴스] 복지멤버십으로 취약계층 먹거리 정책 지원… 한국사회보장정보원, 복지-농식품 분야 협력 강화 外    베이비뉴스",
-      "source": "베이비뉴스",
-      "published": "Tue, 01 Dec 2026 05:23:12 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "신청 기다리지 않고 먼저 찾는 복지…한국사회보장정보원, 혁신리더십 대상 - 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yUUdRU01QSlN3d2NjSnR0UEVBRmRpVUdmMHpVNlkyYWc0cUdBbVIzY0swd0wxMWlOdWdqNmdtdXE1N2FIQzBXcW5ySmptcXlVZGExNDdRUThraHNyNVVmZG1FVFlWUQ?oc=5",
-      "summary": "신청 기다리지 않고 먼저 찾는 복지…한국사회보장정보원, 혁신리더십 대상    이로운넷",
-      "source": "이로운넷",
-      "published": "Tue, 01 Dec 2026 03:05:41 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국소비자원, 지역사회공헌 인정제 3년 연속 S등급 - 라이센스뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBobEwteVZ1NGZEX0o2RGFkX28tdG9WYng1UFhWY21POTlmRzRSbENJZnQyTzhHR01VQVB5VVpHMUNSbnRMQXV4Zzh4LVV0aWdKMDhjbTBjd2g3NmVwUHFza1AwckpCVzVadm5n?oc=5",
-      "summary": "한국소비자원, 지역사회공헌 인정제 3년 연속 S등급    라이센스뉴스",
-      "source": "라이센스뉴스",
-      "published": "Tue, 01 Dec 2026 05:40:00 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "[포토뉴스] 한국세무사회, ‘2026 사랑의 김장 나눔’ 개최 - 조세금융신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIOWozT21nX3BuVTZqVmx4MEJMcDlXdk1fMml6MC10R1dMeEY4aUtfamd2cWQ5U2Iwa1lUQlBqTUxJOTVobmhjaWZEUnRqZVpTZ2ExMlpsZDZvUGRRUGVsV1lyTQ?oc=5",
-      "summary": "[포토뉴스] 한국세무사회, ‘2026 사랑의 김장 나눔’ 개최    조세금융신문",
-      "source": "조세금융신문",
-      "published": "Tue, 01 Dec 2026 09:10:26 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회보장정보원, 자립준비청년 취업 문 넓힌다 - 뉴스미터",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XdDNUTHQ2ZUJ5RUhPNTIyQy1KTmNfQTZMa1FPOWl2MVpQMnN5Ykx6SmdUY19LWjVmTElVVlhrR2c4UHdfbldHTWdsLVRmODVv?oc=5",
-      "summary": "한국사회보장정보원, 자립준비청년 취업 문 넓힌다    뉴스미터",
-      "source": "뉴스미터",
-      "published": "Tue, 01 Dec 2026 08:31:31 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회보장정보원-국가아동권리보장원, 자립준비청년 일자리 연계 MOU 체결 - 헬스경향",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jRFluN2NPZk9Od3lFWWJRTFF1VFk5SzVoRVJQbXBjQVNQNnUtTmhIR2VLbUJIMWhkYjdFeTYtLVNnMGFuNWhKT2VaaHhITlNXSmhDb2VfUG0wcGhqMWFYWkdrZ1pkQWUzdk0w?oc=5",
-      "summary": "한국사회보장정보원-국가아동권리보장원, 자립준비청년 일자리 연계 MOU 체결    헬스경향",
-      "source": "헬스경향",
-      "published": "Tue, 01 Dec 2026 00:28:37 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "소비자원, 3년 연속 지역사회공헌 최고등급…역대 최고점 기록 - 연합뉴스 한민족센터",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOVkFMWXh0cm41ZXN6VDljTkpQTHE4My1SR2hJc0xLTzVGZUIxTkJ0REdmWmI5OFRhSEQxbEZUU2VvUjlLbEdZUzZrLVhtT0J3bU5VMjhBY2hwRDlRc01sOURRTVNUUVlld0lreVNDQ0JMbFdx?oc=5",
-      "summary": "소비자원, 3년 연속 지역사회공헌 최고등급…역대 최고점 기록    연합뉴스 한민족센터",
-      "source": "연합뉴스 한민족센터",
-      "published": "Tue, 01 Dec 2026 00:55:38 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회보장정보원 ‘국민 중심 복지서비스 혁신’ 인정 - 정보통신신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FMzliblpiY0IxT3Z5YXQ0bjVpRGhVM29lRUp4akNPWmFLdnExeDV5aXEwcE1QT1ZZS2dSRFZNN1hjQ1ZsaGZiWU5IT2hsUVRqWFFCLWlybFFkbVZJc3FxNXhQa3AzaGhi0gFsQVVfeXFMUHRJekcwMHFua1ZlaXRBYldUUVBhV2RMeVJicWMxU2hrWWc1dTVISVVjQk5xRDlvakNQdzdyWmtrRjZscWpvUGg3QXhvZThvWkNfNExzclVwYk1zR3lUSmhkOWJGT2RhQUVnQ3Vq?oc=5",
-      "summary": "한국사회보장정보원 ‘국민 중심 복지서비스 혁신’ 인정    정보통신신문",
-      "source": "정보통신신문",
-      "published": "Mon, 30 Nov 2026 23:58:46 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회보장정보원, 자립준비청년 일자리 지원 확대 - 1코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50N1ZCRU1USVlQemJVMVRDV0RSS0hpcFBzTFpULUoyLVNBdFdNSG9Ub0JKUF9NYVpZT29lWjktcXdMVmItcmtSek5xcWZEZ3dFQThMYjNNV01jODBYR2JYTkVNNG04THNMZlhrM0dVY08?oc=5",
-      "summary": "한국사회보장정보원, 자립준비청년 일자리 지원 확대    1코노미뉴스",
-      "source": "1코노미뉴스",
-      "published": "Tue, 01 Dec 2026 01:38:18 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "음악 들으면 아이들 잠자리 따뜻해진다…스트레스솔루션·한국사회공헌협회 '루돌프 소집' - 퍼블릭뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BQkhLdG9LM1l5VnlUZC1xNnliVlFYblA2RmQ4WWY5OXFOTWY5TFJMZHE5a1JmWmdES1VRV2pGdWZ0NFhqaU5ZdkZ4aG56Mk9xT2V2S291d0JZdVBYclhWTE84TmJNY1EweHBv?oc=5",
-      "summary": "음악 들으면 아이들 잠자리 따뜻해진다…스트레스솔루션·한국사회공헌협회 '루돌프 소집'    퍼블릭뉴스통신",
-      "source": "퍼블릭뉴스통신",
-      "published": "Tue, 01 Dec 2026 10:27:53 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "청소년들이 만든 특별한 이야기, 작은영화제 한국사회보장정보원 특별상 수상! - 신경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53Y1gweHZCdDdBZnUwSlpJQ3dBOWY1TE9nZWloSGFSeTFEV2ZQYjhpV2hOVVVBR01yZnMwWFFqTDlwaU1jN1dOY1I4TzUyMERGUzFHZjNacWk?oc=5",
-      "summary": "청소년들이 만든 특별한 이야기, 작은영화제 한국사회보장정보원 특별상 수상!    신경북뉴스",
-      "source": "신경북뉴스",
-      "published": "Tue, 01 Dec 2026 04:10:20 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "청소년들이 만든 특별한 이야기, 작은영화제 한국사회보장정보원 특별상 수상 - 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zTmVFXzA5MUtSZmVXbEs5SzF6T0NJR181N0Y4SUpfbHhvWWJTdDc0N0FNa0JLYUppRi1aUzhScW9IWG1XajI4MHdYSzFXc3Z2WUdTN3h1RE0wSUtyMmQtb0t4dnhrZWVTM1ctcnRfaUtFQQ?oc=5",
-      "summary": "청소년들이 만든 특별한 이야기, 작은영화제 한국사회보장정보원 특별상 수상    웹이코노미",
-      "source": "웹이코노미",
-      "published": "Tue, 01 Dec 2026 10:09:35 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "‘제8회 대한민국 사회연대경제박람회’ 폐막…지역상생·가치소비 확산 - 사회적경제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1Pd2RHekZtUGtyX1B0R281ZDJqZ05TclNaak4zQ1djeVhMOWJJbUZYeXRiRUVuaXQwMGVLWENhSQ?oc=5",
-      "summary": "‘제8회 대한민국 사회연대경제박람회’ 폐막…지역상생·가치소비 확산    사회적경제뉴스",
-      "source": "사회적경제뉴스",
-      "published": "Tue, 01 Dec 2026 01:09:00 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국사회보장정보원, 자립준비청년 채용 우대…서류전형 3% 가점 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1JkTG9rNGVwaGk3bW01NWsyeGprS3B4OHlYZXBKc2g5cTBZdWJTU3VLbS1yVmZhcTlWX2NNdTM2b3VRc1FSeE1yQ2djNWgtLXNCcnhyNFM5RXF4Wk1BMFhhNFJDUG1xQmw3b3pOZTFNbTBGMXYtaTYyQ2dxQWkxNThVMjJ4VmJxMkE?oc=5",
-      "summary": "한국사회보장정보원, 자립준비청년 채용 우대…서류전형 3% 가점    글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "published": "Tue, 01 Dec 2026 02:42:12 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "KB금융지주·손보·운용, '지역사회공헌 인정제' 최고 등급 - 연합뉴스 한민족센터",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VUjNVZi1FSkxnWTAyT3J5LWItQ3VtZlVoZjFDZWNyeGRnWVFROFphdlZjSTlxVjJ4UjFUVGZhNE5FaVBFVDhael9WbkZIM1AzcHN0NXNzVHc1dElheUFsTzFFWVI3OGRDcGpyU2YxZ3lyamVX?oc=5",
-      "summary": "KB금융지주·손보·운용, '지역사회공헌 인정제' 최고 등급    연합뉴스 한민족센터",
-      "source": "연합뉴스 한민족센터",
-      "published": "Tue, 01 Dec 2026 01:05:35 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "서울, 12년 연속 '세계 최고 마이스 도시'…국제회의 개최 아시아 1위 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sM0I5ODVGMkZzWkJONzA0T0RBV0ZDRXBzZ1RZMFNRUlRJcXpUbEZta1ZNZXFfX2hoZ0RLOEpxRHJGX0tFSXZBWWI0dWlFUVJHSUN6SHRrckJjMlFOcktmdlFMd0lHRThWa0HSAW9BVV95cUxObE9QVGZsSi1KRHktY2JvNHhfbndfRFQ4ek5DdmZYRVRxYVd4bDM0VzR5V0FLQzcwQkFUX1ZySGpoU3RxLWtWNURsRndfR3NXam1qSGttMnAzbDRoa3lNX0lXdjRFLUpCQjVSWUJOOVU?oc=5",
-      "summary": "서울, 12년 연속 '세계 최고 마이스 도시'…국제회의 개최 아시아 1위    머니투데이",
-      "source": "머니투데이",
-      "published": "Tue, 01 Dec 2026 12:38:41 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "\"캐나다·우크라 등 9개국, 세계 최초 '국제 방위은행' 설립 합의\" - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aVEw2S3A4UnNSLU1USngzbmVJOFU0aTZiWUt3UjRiVDZSeHlWNHJwZzZWUG5lX2JLYVZRamZiaXdyODJHek5RODJFSEEtSFJGVmYw?oc=5",
-      "summary": "\"캐나다·우크라 등 9개국, 세계 최초 '국제 방위은행' 설립 합의\"    뉴스1",
-      "source": "뉴스1",
-      "published": "Tue, 01 Dec 2026 13:38:18 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "국제앰네스티, 세계 인권 위한 편지 3천명 모집…'5개국 6명 구명 나선다' - 한국NGO신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02c3VndGhac3NHQV9CUlR5Skw2SUxsLVJXNmMzWFcydTNieGhqc1ZselplOV8zMmFHOFRxWGFDckFCdnJieXgyYTJBOUlHTmVmS0d6Ri1yajBQdTVfUGlsMENPdDYyTGhH?oc=5",
-      "summary": "국제앰네스티, 세계 인권 위한 편지 3천명 모집…'5개국 6명 구명 나선다'    한국NGO신문",
-      "source": "한국NGO신문",
-      "published": "Tue, 01 Dec 2026 06:53:12 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "서울시, 12년 연속 ‘세계 최고의 마이스 도시’…국제회의 개최 아시아 1위 - 국민뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zY2dkeF9GdERfYlFzb2xva3dadFdpZmVFLWZJaGpyczVDdDd6V291bnhmYzhWSmJ6MUpLUEtfLXQxUXJoa2duVWdn?oc=5",
-      "summary": "서울시, 12년 연속 ‘세계 최고의 마이스 도시’…국제회의 개최 아시아 1위    국민뉴스",
-      "source": "국민뉴스",
-      "published": "Tue, 01 Dec 2026 15:02:00 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "서울시, ‘글로벌 트래블러’ 마이스 도시 12년 연속 1위… UIA 국제회의 개최 세계 3위·아시아 1위 - 디스커버리뉴스(DISCOVERYNEWS)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzOU5VMDl5eEhmUVNsdXlfM2JERDM0SnB4V2c5bUNKOHM3TU5jTG5IMG9TOWIxWGIxVldPLVpKQ0ZfMmRPTklkODFnUk9lN3VXb2lGOGtNdXp3OXVSOUwyV1BqbHlxUjBHTHhyQk9JS0NIQQ?oc=5",
-      "summary": "서울시, ‘글로벌 트래블러’ 마이스 도시 12년 연속 1위… UIA 국제회의 개최 세계 3위·아시아 1위    디스커버리뉴스(DISCOVERYNEWS)",
-      "source": "디스커버리뉴스(DISCOVERYNEWS)",
-      "published": "Tue, 01 Dec 2026 02:48:33 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "법무부, 세계은행·APEC 등 국제 사회에 상법 개정 성과 공유 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nM3VYV09hTmxUWnhRT01TRkdyOG5CNkwtdGNUU0poY2l1eUw4M1c4ZE50aUNWWXF2R0ltdmZpY1Jjek9mMWl4X1ZpNWFlLXJRRzRNWTgwRTNJMVgwOEZtRWtpZG0?oc=5",
-      "summary": "법무부, 세계은행·APEC 등 국제 사회에 상법 개정 성과 공유    뉴스1",
-      "source": "뉴스1",
-      "published": "Tue, 01 Dec 2026 05:41:26 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "뉴욕｜AI주 반등에도 미 국채금리 5%…월가의 불안한 12월 - OBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DU1h0M2tuZVVUOW1PVVk3N2U3dkY4c0VJMGZDR2Z1NGJSM1U0UzN2ZjJwUXFQcy0ySmlYcHFmQ183bTJUU0ZkOXh2VHFkUGRETG1keFZLUzNmR0cya2NYdEZEZ2xFZS1lTXc?oc=5",
-      "summary": "뉴욕｜AI주 반등에도 미 국채금리 5%…월가의 불안한 12월    OBC 뉴스",
-      "source": "OBC 뉴스",
-      "published": "Tue, 01 Dec 2026 15:56:10 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\" - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WZjh4VTdpRlk4Z3RPUzdvTXR0T2c1OFlLaWdNUS1PTWRwS2F4TjZNQWUyTjJkTmpHUnVxbVVWMnNxb2dpcjdvbmtVSE9oaGJUblBJS2RDUXlsWG5rYXBBRGJidkhBZ3VPdTVIcHRPd9IBc0FVX3lxTFBOZkZQZTlHQlBKOFdpR1JDa2NVYmlrSURHOGFkSTFIR05DUW9jbV9iU0M4QUYwNTQ2MmtBVVZ1cU1EZUF1VEt3YVRZYTBYd1g4WXJzUUdsdFI1dzhJYjdUSUtPNUtJbGI2VW0wUjFBRzhMemM?oc=5",
-      "summary": "마크롱, 르펜 지지한 트럼프에 \"프랑스 대선에 개입 말라\"    뉴스웍스",
-      "source": "뉴스웍스",
-      "published": "Tue, 01 Dec 2026 06:20:20 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "美 \"동맹국도 中 첨단 반도체 수출 막아야\"…EU \"주권 침해\" 반발 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqRW84RnBoSnJtMXo2bzc4Y0ZZMjJxQ1k3dnY0ZWZuOS02S1N3SzhrTnlQTmpQTXNGTjJDclE2MXNETmwzMURfeWJ4X3VzT0dpMGF2c01fVXRjdTcyZG1aNk15VTRzNW5MYnJXYm1B0gFzQVVfeXFMT002bFQ1X1VuYmxGcTN3RHh4dVZlb2lybi1NOUtlT3ZqUnJMVXJDaDVORGttc3ZXQm5nSUEyR01tOWFCcm9BQl9ST1RsUVl4VzFOWjNsa3E2VE9GajljZmZwbjFjZWdLdFE1TE15aGp6SWY1UQ?oc=5",
-      "summary": "美 \"동맹국도 中 첨단 반도체 수출 막아야\"…EU \"주권 침해\" 반발    한국일보",
+      "title": "여야 예산안 합의 \"4조1000억원 순증\" - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fTFdKVmI1MzUxNzJwY0NHNlpSUFg3TXZjSVZXVUgtVVhZbG9kaGhvc3hNdng5RHFaUHN1QWZZam9uYTNzbnZCLUQ3S1dBSU01T2VFbmdCUm5RZS1VdXgtaFNEaHZTc1N3NUE2VDY4OENaVzdEcHFr0gFzQVVfeXFMUGRWczdVdy1tVzJIYWN6UU9EeUVmMFl2dlI4OEg1SEM1LV9aU3hnbWhKNkYySTdBYVF2bW1EUUltbFBtd1VocWV5Z0RBX1JYUVpJV0tRWjUyZ3NQSTRuRlZOQ1ZFQ3lCMm9rcWRLTjd4cy04Yw?oc=5",
+      "summary": "여야 예산안 합의 \"4조1000억원 순증\"    한국일보",
       "source": "한국일보",
-      "published": "Tue, 01 Dec 2026 06:33:00 GMT"
+      "published": "Wed, 02 Dec 2026 00:24:00 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, 예산안 합의…정부안 比 4.1조 순증 - 동방일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zNjliZ0p5SUJ6M2tPcFFMV2xZNkhMTHNBTmNtTlFJeVNiMEt1cXdyT3liTXlKelpuWEpfMjcwY3M0ME9iMldtTm9nYzBrcWJQRkFDS3h1eUJHYlFlQmZBOEk2WnhLMlQxakcyd2Y1amQ0ME0?oc=5",
+      "summary": "여야, 예산안 합의…정부안 比 4.1조 순증    동방일보",
+      "source": "동방일보",
+      "published": "Wed, 02 Dec 2026 03:11:09 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, 2027년 예산 825조원 합의…4조1000억원 증액 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrYVUyTGZkZXJVNGExUEh3dVJJWE9reVpfcV84WFd1V0UtdER5eUdDbXFnUjVfV1J4YmpGWHZYdzFZSG1TVDd1QzJnZGhvVy1jUkFBcWJTRFVyaGd0bk0ycHktTUN2bTVLSklN?oc=5",
+      "summary": "여야, 2027년 예산 825조원 합의…4조1000억원 증액    일간투데이",
+      "source": "일간투데이",
+      "published": "Wed, 02 Dec 2026 02:25:34 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "[속보] 여야, 내년도 예산안 합의…오후 본회의 처리 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ST0xwdjZFM0NfazBPbGludGFmaFJzSmNrbHFGWGljcmdza1hFa1dEQlk2VVJ2bEhldnJ5UlFhUGtvaV9sOHAwOFNLa1gxZXFpWHB2czVXbTU5eFY4OHh0YTVWLW5OY0dUQlpVd285Z2M?oc=5",
+      "summary": "[속보] 여야, 내년도 예산안 합의…오후 본회의 처리    신아일보",
+      "source": "신아일보",
+      "published": "Wed, 02 Dec 2026 00:31:53 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "尹계엄 2년…여야 ‘강대강’ 대치 더 심해져 - 동방일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JOUtESFNqRFM5ekRwVWJVdC0zSWt4Sm5URE9OMUZvdDc4WHA4Q3Q1YTRrQ1lfVm1qVWhneDhwTEl5ZHFKUXhnR2dTSXIwS0V5ak9icC1aZ3k5YzF5SDJOcDJXaHRta3N3WGYyVmdXTGE5aG8?oc=5",
+      "summary": "尹계엄 2년…여야 ‘강대강’ 대치 더 심해져    동방일보",
+      "source": "동방일보",
+      "published": "Tue, 01 Dec 2026 22:57:44 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야 825조 예산 합의…미래기금 살리고 국채 17.5조 줄여 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52S2lrSEpqRWxmSlBCZGRPLXZCY1k1YW5rbENlRFFOZHR0dG9fRGEyQW50cFVETEFHSmhsSjFxZkJ6a3NyVGlqNFVqSU1aRWc3V2xMUktyNHhUVHlwbUhIakdpUW1IbXRKdHRJ?oc=5",
+      "summary": "여야 825조 예산 합의…미래기금 살리고 국채 17.5조 줄여    일간투데이",
+      "source": "일간투데이",
+      "published": "Wed, 02 Dec 2026 01:13:51 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, 825조원 내년 예산안 전격 합의…2년 연속 법정 시한 내 처리 전망 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpQlVXRVByUG95bmozQ3Z1WkRmSjFpc3dzN3JibE5ibEF1UXpQaVB0YnBKS0I5QzllTlFrUGlzeFI1cVZ0MmxFem13Rzc5Mm9KYjYxckZ3Q29lVUNOXzA2WnQ5Z1phVk1KTm9KRWdzWTMweG_SAXdBVV95cUxPR1JJN0hTY3BYYnV0Wk5MV1VXMHFVYTIzVkF1Wlg0WGdvbkJ6UURtWTdYak14RzF1bGxGcDdUbmFJNlptelZtNFoyY3FLTFQ3ekJiTjJVOHlnV3AwbEI3X3pLU2U5Z0U3OWZuQV9nY2RLbTRLempOVQ?oc=5",
+      "summary": "여야, 825조원 내년 예산안 전격 합의…2년 연속 법정 시한 내 처리 전망    스트레이트뉴스",
+      "source": "스트레이트뉴스",
+      "published": "Wed, 02 Dec 2026 00:59:42 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, '825조' 내년도 예산안 합의…오후 6시 본회의 처리 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VcHJfOUlEMjNWTDRWRWEzazhEbFNwSkl2S1N5SDBzd0tINVRjbzhJVkRURjFaR3JxdGstTjFQQm9wNTNGbk5zTTd1NTBORU5kaktVYTN6QUJFUGtfMkJyczRfSXhrbUl1SVlxbnFiUdIBc0FVX3lxTE5jalRTR0RKc3RRQUVEeS1xNGl0eDJBSkRXbDRaWW9wUG9qOUdiTC1TS2FDUG5FTFVBUTEtdmVhZVpVVjZwLTlkdk0xSFVmSjdVS0hjQzN2UWJrWDZfNFRid0RCUU9WOXQxcVhrMW9OYVZ4VDg?oc=5",
+      "summary": "여야, '825조' 내년도 예산안 합의…오후 6시 본회의 처리    뉴스웍스",
+      "source": "뉴스웍스",
+      "published": "Wed, 02 Dec 2026 01:08:31 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "여야, '세종 중학교 피습'에 한목소리로 \"재발 방지\" - OBS경인TV",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OcTlBT05CWGFTeXNKTVZXV2tqTm5VQlVVRUVSTGhZZHdXbVBqa2JqakhiSjAzS0dwYV9HU0RmX1dxNDFTZVVqWV9uUWI4QW5obmxtNkZyVFNjSmc4MUJRNUFrbFNWZWVodXVYblpn?oc=5",
+      "summary": "여야, '세종 중학교 피습'에 한목소리로 \"재발 방지\"    OBS경인TV",
+      "source": "OBS경인TV",
+      "published": "Wed, 02 Dec 2026 07:25:21 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "정당은 누구를 위해 존재하는가 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jSkRpd0IyMU1CelBkVkpKbGdBbFN4bDEwNHBBeE9KZ2pmaU5aNzNtVWFNLVhPaXhuQWJRUlZtOXgwRWVUNDNNd2RSYXFCNlNUS1V3cXlkX2hZdw?oc=5",
+      "summary": "정당은 누구를 위해 존재하는가    경북매일",
+      "source": "경북매일",
+      "published": "Wed, 02 Dec 2026 09:25:00 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "'60년 가치투자의 전설' 워런 버핏 96세로 별세 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83UXJnU3BRdmVHSDJUWG9iNC1lb3EtazZvaUJVZEhTMloxb2JsNzJSUWVYbFhtX1ZjdzVWNC1NS1B3ZUZSSm9ZUk9fUklmc0h3V3lmTVE0TWdZQQ?oc=5",
+      "summary": "'60년 가치투자의 전설' 워런 버핏 96세로 별세    한국경제",
+      "source": "한국경제",
+      "published": "Tue, 01 Dec 2026 23:21:08 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "\"왜 한국처럼 안될까\"…4500억 날린 일본 결국 백기 [도쿄나우] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HNm11amFRdno4NlZrelhYZkFDM1JBX2tnZGE2S21sanZTU04tMm9oLUw4RE9NNTVsLWJhNkZoaTFkY2NMbW9iQm03T3dXbG5PRlZfajFQTkhHUQ?oc=5",
+      "summary": "\"왜 한국처럼 안될까\"…4500억 날린 일본 결국 백기 [도쿄나우]    한국경제",
+      "source": "한국경제",
+      "published": "Tue, 01 Dec 2026 23:42:09 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucHhYdzZ4Zms0c2x1TnVyc0djY3NpWlA1ZEVMWVpXSzNFRGgwWVljbHU5YW9ENzhtTTFObDdjUTNVRzVfeVFRdXRBcUFWVEFOQWFfM2thT3BLZw?oc=5",
+      "summary": "[윤성민 칼럼] \"중국에 가장 밀리는 건 시간\"이라는 절규    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 08:56:24 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "이례적이었던 코스피 '반토막' 조정…\"12월은 반등 본격화\" - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zd1Q4V0k2YUhEM3VEdFZvVEtSYWtKa3VuQ1lEdW1IYlVfVW1BQ3BlOVBVMzdvb3BaWkRDdkVwalNzWGZCVG5rVTFCSkkzd1NIVGV0Qzd5N3lFZw?oc=5",
+      "summary": "이례적이었던 코스피 '반토막' 조정…\"12월은 반등 본격화\"    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 05:59:59 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "금융위기급 저평가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUkFTdHRTYUxBQVM0Yy1jR0xhUmtkaTJNOHB1ejNRTzFLNzI4TThiN1h1VzFEeEhlSzhVWEM5Vms0LVlOelhwckFZNDRncVNKRmg1RkRiMW5Ldw?oc=5",
+      "summary": "금융위기급 저평가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨]    한국경제",
+      "source": "한국경제",
+      "published": "Tue, 01 Dec 2026 23:00:03 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[속보] '오마하의 현인' 워런 버핏 별세…향년 96세 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MOTNlODVURE5CRl9lRnRuY25MdFViYTBSZC01TExud295enQ5Uld6U2hETk9YcVBMVlQzdXhVWG0zQkFLandWeHVTUHp0TkpBcDZmbndIV3V6UQ?oc=5",
+      "summary": "[속보] '오마하의 현인' 워런 버핏 별세…향년 96세    한국경제",
+      "source": "한국경제",
+      "published": "Tue, 01 Dec 2026 23:10:27 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "등록임대주택, LH에 팔면 양도세 2억 감면 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ibmdXMklYcWJzUV9UeTJwck5mcjdINHhUQk1mM1BZSU9JLVYwMEFCcE8xRFc4cmVTZGF2eDBndmpodnlENDRrcVE2anFTNktFOTVsUDgxaXhvdw?oc=5",
+      "summary": "등록임대주택, LH에 팔면 양도세 2억 감면    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 08:58:02 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "\"다들 버스에서 이렇게 앉아?\"…'민폐' 논란에 와글와글 [이러쿵저러쿵] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxd2dEVUZXRlh0Tm5yb0Y5Nm5TQ0YzZDdpaDRvNWIxOGJjZTdOZ0FVWk0tUDFEUDdldU5XQkswRzhDeE11ZEJHOHlwTU1YWTdQVkMyQkhNcFVOUQ?oc=5",
+      "summary": "\"다들 버스에서 이렇게 앉아?\"…'민폐' 논란에 와글와글 [이러쿵저러쿵]    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 08:30:04 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "삼전닉스 올해 역대급 '돈벼락' 맞았는데…또 날아든 희소식 [테크로그] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WeVBVS09VNklUSHdoMUlOWi12cDdnSU1IamdzWkp6XzM0VHh0WGRvckRVMGR0eWtWMWNsazJsZ2x2Q2RzMTMtTlgwVnNWXzMxSmpTWkFrVmFHdw?oc=5",
+      "summary": "삼전닉스 올해 역대급 '돈벼락' 맞았는데…또 날아든 희소식 [테크로그]    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 02:24:05 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "뉴스플러스 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEd4ZnUxWkVJSWZsbXpVNmlmejJudjFxVDVnampndmR0S0UyZFZTdjExNlJoZDR5Qkl3U3lnbVc1Z3Q1OTBXQTNQMmgyZ0hRbThBdDJWQk82TENlY1BoM0tHZ1lZZ2JPdlJsa1F2bHBpYmI4NDUybkZmSU5wdGRxaDdaZ0hfUlRSN2o1ajNWM3VGNkZIYzUzVU43ZUZtY1lZLUk0?oc=5",
+      "summary": "뉴스플러스    한국경제TV",
+      "source": "한국경제TV",
+      "published": "Wed, 02 Dec 2026 08:34:27 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "글로벌 ESG 뉴스 브리핑 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lRlBCREU2TUF6VzlpOFItQmluMHloOHpDSVBDM211UzBvejRuWm5LMTF3TEZyZzg3M2FRNHpUcEdtRXVDakF0eVNNeWFNUzUtWjl1X2ZFUTVFZw?oc=5",
+      "summary": "글로벌 ESG 뉴스 브리핑    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 21:01:35 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "한국 경제 '기초체력' 잠재성장률 26년 만에 반등…\"반도체 효과\" - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wU3RYdGxGV1liTkpYLWdLeVRTRm93amlVSUJ3Y2NDWGhDS3BvajhJV1BYSUFNMGQ5ZmlaR1NGUXdTTGNmN05NQlhuSHJCdjVSckE?oc=5",
+      "summary": "한국 경제 '기초체력' 잠재성장률 26년 만에 반등…\"반도체 효과\"    매일경제 마켓",
+      "source": "매일경제 마켓",
+      "published": "Wed, 02 Dec 2026 08:01:28 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "투자자가 ESG 공시에서 찾는 5가지 핵심 정보 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OR3FELXNtZUZtQkduUS1EVHhaRVJUSnlWdVAwUFprc2pFVXJyXzB4cENFMFVHWUY5UjJSRllqU0RTT003czktTzY1bWg2UDh0czY3a1l4cWtlUQ?oc=5",
+      "summary": "투자자가 ESG 공시에서 찾는 5가지 핵심 정보    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 21:01:40 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[단독] K패션 마르디, 중국 시장 정조준 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sV2V2SXl0WThYeUNNOGxRdzZhVEowcEZfWTR2eHRiQ0xHa1pMR3hpWEFHVm1XZmMxTFVjVV9IQXo3VjdXQ3hEMlp6TUItNVFlLTZhNTAyWmNpZw?oc=5",
+      "summary": "[단독] K패션 마르디, 중국 시장 정조준    한국경제",
+      "source": "한국경제",
+      "published": "Wed, 02 Dec 2026 09:52:46 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "판도라 (판을 읽는 도파민 라이브) - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkdQTC1qMHVSMzBiVlcwU0tzZ0hKYWFwQXZsY0lRRVFSSHlaRTgwcUFXcjJCQ29YVHl2c1FCbGRXOUszejdFTHlYckUyd1FMb1UtVE1hbEpsd1pVMVJuaHFtbTg1V01oSUl0UkgyaFkxQUxFVmp2alo0Vm5pT2czbGJrazZLRWJCSjYzMnB2dDVuaWVqTTZDZUZpMVAzYTFIVzkw?oc=5",
+      "summary": "판도라 (판을 읽는 도파민 라이브)    한국경제TV",
+      "source": "한국경제TV",
+      "published": "Wed, 02 Dec 2026 13:58:37 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "충남대병원, 한국사회복지협의회장 표창 받아 - 병원신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oS2RTbl9EaDd1UGdOdWh5ZTBNaXRoQm9KN25VeWRoTlBkMDhsQmltLVRBRWdZeDYycFlnMVZjNGtIanNZdGNJTXpqNmJZZVhmejdrR0RQZjhYUnJMYUNDRmFwTk5UZkZBcWc?oc=5",
+      "summary": "충남대병원, 한국사회복지협의회장 표창 받아    병원신문",
+      "source": "병원신문",
+      "published": "Wed, 02 Dec 2026 09:00:37 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "“사회연대경제를 주류로” 제8회 대한민국 사회연대경제박람회 - 경기도뉴스포털",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTDByOVN2Y3JiUl9hUVN5VnZYZmJYYWdsc1VQLUZ1WUR6U0RBUVV2V3psanZrcVRRcUxlQVFZQVNGb1BRNWJ5cjBQM2FvcGthSHktWmFpX3hOOW1FSVVEQVAwTUZvM2xUS1pwOTJPSEd5YUtlSDRJOE5uUHpwOHp1V2JQekhaUGs3cUlQRXVB?oc=5",
+      "summary": "“사회연대경제를 주류로” 제8회 대한민국 사회연대경제박람회    경기도뉴스포털",
+      "source": "경기도뉴스포털",
+      "published": "Wed, 02 Dec 2026 05:13:08 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한전,「지역사회공헌 인정제」4년 연속 인정기관 선정 > 뉴스 - 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BRUlvNnZ3VU5NWG1oZmhCdXUwRDFwWjRqR1NhXzVzVGJWTzRaeGxpVDF6eWgzSEJaZFBlRUJQYkljX0pPbU9qVlNNMA?oc=5",
+      "summary": "한전,「지역사회공헌 인정제」4년 연속 인정기관 선정 > 뉴스    더코리아",
+      "source": "더코리아",
+      "published": "Wed, 02 Dec 2026 17:11:27 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "광주문화재단, ‘한국사회복지협의회장 표창’ 수상 - 뉴스줌",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sNWpvdWk5OVB5Nm1fR2ZZdEEweEdKdE5udV9FRlFQSzhvYUJlZnc4M0NGdHZHZDBLeFBWWUVXTWg1Q2Fp?oc=5",
+      "summary": "광주문화재단, ‘한국사회복지협의회장 표창’ 수상    뉴스줌",
+      "source": "뉴스줌",
+      "published": "Wed, 02 Dec 2026 05:35:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "함께 농사를 짓는 사람들 [똑똑! 한국사회] - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TUVVTcVpDVjU4RVhJXzlzZWlKbnMtdTA0bV8yV3JwODYwM2pVaFdYRGx6dzMzVEtYODY4bnhxV3pZSHRrWHNhdDkwTWR4b01ISlY5WVNDc00yWTI2S0lIUG1WMFVsdw?oc=5",
+      "summary": "함께 농사를 짓는 사람들 [똑똑! 한국사회]    한겨레",
+      "source": "한겨레",
+      "published": "Wed, 02 Dec 2026 10:03:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "\"음악 10분이 아이들의 따뜻한 겨울로\"…스트레스솔루션·한국사회공헌협회, '전국 루돌프 긴급소집' - 복지TV부울경방송",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWNHNndWhCdXQ2R1VzQTNOWjZqclVpTk9CUHZDTVFZZmVWdlAtZmN1Tm9fVzJOS0VodVJDR1Y1cFYwYUxaXzIwVkpIRFk1VVFKbTFtQXRXQTkweFlxUVVZTFFBRHN1ejVB?oc=5",
+      "summary": "\"음악 10분이 아이들의 따뜻한 겨울로\"…스트레스솔루션·한국사회공헌협회, '전국 루돌프 긴급소집'    복지TV부울경방송",
+      "source": "복지TV부울경방송",
+      "published": "Wed, 02 Dec 2026 19:57:49 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "충남대병원, 2001년부터 이어온 환자 후원…한국사회복지협의회장 표창 - 타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IamYyWTBSb1RvYzc3MTZ2RlN1SWJ4OGRzQnQ4bDU0Z0FCMUdtQkpFWTdYdWpNMjN3eGxsQ21HdmhrQlBlRHoxaF9mRDh4NHdTWVJrZA?oc=5",
+      "summary": "충남대병원, 2001년부터 이어온 환자 후원…한국사회복지협의회장 표창    타임뉴스",
+      "source": "타임뉴스",
+      "published": "Wed, 02 Dec 2026 07:37:40 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국사회보장정보원, 고립 위험 감지하는 심리케어 AI 3종 공개 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1FNQ2tWNlVfVWMyc0lqU1hXMVV0TVdsZmFxQktISE5JV0s1czY2ZEx3enpXaUo3UDJTTDhIS3NzTnFKcUlSbzQ4VWt1UDJmbDM5cy13OWZUb0hRcmdzREVCYWRYd1ZpOXFKOThwdzJIZjFOU2RaTEpmWVo2N29lcHhmX1FYemE3OGc?oc=5",
+      "summary": "한국사회보장정보원, 고립 위험 감지하는 심리케어 AI 3종 공개    글로벌이코노믹",
+      "source": "글로벌이코노믹",
+      "published": "Wed, 02 Dec 2026 04:25:01 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "바른세상병원 서동원 병원장, ‘한국 사회공헌 스포츠 대상’ 수상 - 헬스경향",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ock96YU15OGJ5YS16WWpSLTN2M0tER3U2UWQzb2xBRmVOcmdnUnREUjBjTnNYRlg4NzBESGkxRlJwMmZ5UzZubmNIYjk0OFNaWklRLVNGdFdwQjVDalJsakNLTHdpdXdpeWdv?oc=5",
+      "summary": "바른세상병원 서동원 병원장, ‘한국 사회공헌 스포츠 대상’ 수상    헬스경향",
+      "source": "헬스경향",
+      "published": "Wed, 02 Dec 2026 04:38:21 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국사회보장정보원, 외로움 달래는 '심리케어 AI 솔루션' 3종 선봬 - 1코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BS3dhT2hOdC14LW50Vnc2eDRINVh4YUJUMEsxNmZZZ3M5MEl5N0tXR25ZY2Jnb2hHVDVCbkNSN29PSnk1azkwemd3TzBJQVgtbURSclVqMW5mZ1ptMHRqWDBETHItbHVGamlWaXk5ZmY?oc=5",
+      "summary": "한국사회보장정보원, 외로움 달래는 '심리케어 AI 솔루션' 3종 선봬    1코노미뉴스",
+      "source": "1코노미뉴스",
+      "published": "Wed, 02 Dec 2026 01:07:57 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "고려아연 온산제련소, 장관상…지역사회공헌인정제 4년째 최우수 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiSDBlSTU5UkZpbS1UTUp2bkpjcWplM3lxS0tfQTZ1dHhSdXFMdFVIcTd5cnViU1NqMXkyVXlRYTF4UDJ3Z0VOWnN4U1N6dC0zbEE?oc=5",
+      "summary": "고려아연 온산제련소, 장관상…지역사회공헌인정제 4년째 최우수    매일경제 마켓",
+      "source": "매일경제 마켓",
+      "published": "Wed, 02 Dec 2026 07:53:13 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "주한 튀르키예대사 \"재한 튀르키예인 유대·한국 사회 통합 기여 기대\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pbE1HSldiMkFxWFhDckhabUVZdkxWaHcxVWJ1clhHMkdmS3F6WkFGcmNFTm9NRDZqR3NvZVpFS3JyRDFXaTVpdzZ2eTVLM1I3TGJHTlFLVnZsUmFpdDg4bNIBeEFVX3lxTE5TcndrUEZnUTRXT0RVajQ1Smt4bHN1YVR5TDlRS2FtZ3dRN2JGMUtvbXZHVm12RFR6WUo2VjZrV1lzTk9QRUFoekZhX3lLQmt6UkQyZ1Z6cGtYemNoY2c1elE1Qkl2b0FXQmdKZEpiRHBoWUF2OGJ2Tg?oc=5",
+      "summary": "주한 튀르키예대사 \"재한 튀르키예인 유대·한국 사회 통합 기여 기대\"    뉴시스",
+      "source": "뉴시스",
+      "published": "Wed, 02 Dec 2026 09:05:43 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국전력공사, 지역사회공헌 인정기관 4년 연속 선정 - 글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFVW9xbTFSTGlXTGhnZF9aVzJHVjJMRUVSWWpHZ3RWeXFVZmRMNm5OMzVZWTlwajB0Q2Rxd3J4Z3ZMazBieVJlRExPakxQVlFqYXBUYTZFa04yM3RzZWdvU0VvZ3lSOVJ6YmgtZE1tU1ZZSDl2?oc=5",
+      "summary": "한국전력공사, 지역사회공헌 인정기관 4년 연속 선정    글로벌뉴스통신GNA",
+      "source": "글로벌뉴스통신GNA",
+      "published": "Wed, 02 Dec 2026 11:24:05 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국사회책임투자포럼 \"국민연금, 기후 리스크 관리체계 내실화 필요\" - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhQkFRNGR2b0F2OXc3aDQyUWFBV2JSS0l2NTh5dS1WUXlfTWI2S1RmaHpuMWhjd0NDeWxuMWNrOEswby1KNFZRSVJZVWhBanBSZV9tYXZNSlllQVBjdXpvLQ?oc=5",
+      "summary": "한국사회책임투자포럼 \"국민연금, 기후 리스크 관리체계 내실화 필요\"    아시아경제",
+      "source": "아시아경제",
+      "published": "Wed, 02 Dec 2026 02:15:49 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "[사회공헌 Pick] 한국전력·에스피네이처, 지역사회공헌·11년째 장학금 기탁 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SeGlFSnFnNk5uSnB1MEl4cmVtMkVQRnVydi0xa3BRb250cXlvcjJTOFgzRGtPNlE4b1hyRklSMUJnQ1VrN3BqaVNZSS1USW02QzVwVEI4MmVYdEpmNE04NmktRGhkY1ZQUzhV?oc=5",
+      "summary": "[사회공헌 Pick] 한국전력·에스피네이처, 지역사회공헌·11년째 장학금 기탁    라이센스뉴스",
+      "source": "라이센스뉴스",
+      "published": "Wed, 02 Dec 2026 07:30:00 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "[美증시 특징주] '악전고투' 엔비디아, 트럼프 행정부 지분 인수 검토설에 급등 - 미디어펜",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51RGM3eFdCUmJqdGJ5QllDR1UzVFdvVHZBZTdDOXE3TXA3eHYtUDcwLXItNGN6dlo1R2ZDYTRsV2E2ZEJlaDVCc2haU3c3WGk4QXpVd9IBWEFVX3lxTE1JamNyc0hOQjhpTEZkUVZ4YTBTWG1Gb243cURqbkRiYnNxMXQyTFZuVmFFcmFoczUxUVFVSm5VQzFHZGNkYXlZcUZEaXFtUHJSdHlOWlpLMEU?oc=5",
-      "summary": "[美증시 특징주] '악전고투' 엔비디아, 트럼프 행정부 지분 인수 검토설에 급등    미디어펜",
-      "source": "미디어펜",
-      "published": "Tue, 01 Dec 2026 20:41:25 GMT"
+      "title": "울산시, '반구천의 암각화' 세계유산 등재 1주년 국제학술대회 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CMm15VjBSdk9WTWR2Q3NGQnF4MjZhWmF0bGNkaTM0RzVCckNLenZCTDFNSEtLcnROOW8yRmxWclp4czlQNGlDdFRpd2k5NXR5UlFocnNqV0ZoX2ZHbEwzN9IBYEFVX3lxTE9CMm15VjBSdk9WTWR2Q3NGQnF4MjZhWmF0bGNkaTM0RzVCckNLenZCTDFNSEtLcnROOW8yRmxWclp4czlQNGlDdFRpd2k5NXR5UlFocnNqV0ZoX2ZHbEwzNw?oc=5",
+      "summary": "울산시, '반구천의 암각화' 세계유산 등재 1주년 국제학술대회    연합뉴스",
+      "source": "연합뉴스",
+      "published": "Wed, 02 Dec 2026 05:52:07 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "트럼프 힘 빠지자 각국 대미 투자 늑장…한국만 발 묶이나 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFdWcmQ3WUZSVDY1Y04xRVVnb2dOUGZtNmM4NzU0MTRIQVNRSW9UbGlfY3lIVEZLbEtFX3djZjBFUmwxaTdnN2cyRjRkekNFdl96cGtUb3BxZUF3R1kwWXlUNFpqd1RWZTlCdF95aFVKOW5SSEI2Wm1POFJ4WElnOWFaQU5DazVIYW84Q2o0TUdwWUJ0c1lZODgxTURrQQ?oc=5",
-      "summary": "트럼프 힘 빠지자 각국 대미 투자 늑장…한국만 발 묶이나    조선일보",
-      "source": "조선일보",
-      "published": "Mon, 30 Nov 2026 22:33:42 GMT"
+      "title": "울산시, 반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최 - 글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRaWNvYWRqcFNuS2ZQTUtSOHhTTERfWW5nLTZiUjFXenJCLURGLTVoaG42TXpBSVQ1aGc0YWt0bGlieENNMnJ6YXc3aG9jNWp2UU9BcFNOR3hIWURHOUVQQ2hRRTBWMHZIRnV2QXFzRDBLaERu?oc=5",
+      "summary": "울산시, 반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최    글로벌뉴스통신GNA",
+      "source": "글로벌뉴스통신GNA",
+      "published": "Wed, 02 Dec 2026 15:13:41 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "유럽서 K-역직구 돌풍… 英·네덜란드, 中·日 제쳤다 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yMmx3QS1DNHAtR2hWMlA1RFl0M2YtOTdoVFhMemVQS0pjb2ZvNG9iT2pDdXFQb2JJcC1JaUJISTBiNzJEWllLWDNURUtoVHV4N3cweWdn?oc=5",
-      "summary": "유럽서 K-역직구 돌풍… 英·네덜란드, 中·日 제쳤다    매일경제",
-      "source": "매일경제",
-      "published": "Tue, 01 Dec 2026 05:26:50 GMT"
+      "title": "세계 인문학이 온다: ELLAK 2026 국제학술대회 공동 개최 - www.spressnews.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTblMyd1VndVRCWmFLZkFScWRLWnJ1VXJWVkRoOU9MVkdFTEJoTUI2SHdoLUtndlRqR0VPbXhGMHNHcjE3d0pPTWtyZng4ZFBGMjlqT2ZOTFNNOG5hbFctQjVwN0N6ampaRXg5NmlR?oc=5",
+      "summary": "세계 인문학이 온다: ELLAK 2026 국제학술대회 공동 개최    www.spressnews.com",
+      "source": "www.spressnews.com",
+      "published": "Wed, 02 Dec 2026 05:08:46 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "강찬수 전문기자, 한국ESG대상 생태취재 부문 대상 선정 - 기후에너지데이터뱅크",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQ0c0Wi1SdEJrRFlZcEE2NnpNZ1NqNXNQd2hVdS0xS0stOTVXNEhDR2N0MVlRdGQ2YXNCSGRXOEJvY1RSeDVFT0tiRFRrTTdRaGwwREhtUEEzWmhMOHc?oc=5",
-      "summary": "강찬수 전문기자, 한국ESG대상 생태취재 부문 대상 선정    기후에너지데이터뱅크",
-      "source": "기후에너지데이터뱅크",
-      "published": "Tue, 01 Dec 2026 03:10:03 GMT"
+      "title": "울산시, 반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최 - BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IOE1DU2RfRk1IQlZwdVJqYThKSGdka2piRnRKdWMtdWZkWFVRMEZKTkVSclM1cFppOFluc1BjZnNRQmZKeUl0VDBXdko4ZEU4bjNfYnNvTEM3bTFsVUg2NU9IMndCcWV5dF9B?oc=5",
+      "summary": "울산시, 반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최    BBS불교방송",
+      "source": "BBS불교방송",
+      "published": "Wed, 02 Dec 2026 07:18:03 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "정부, UNEP와 '글로벌 환경 AI' 국제표준 선도 나섰다 - 넷제로뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuNTRmTWpBd0cwUGRwcGIxRGEtQ2thaFNlTEd6YU9QMVc1SjFEV0ZtbDZOLXIxS1FUa3dNYWNqMEtxeWxRVUVvUlhnSElmN0MyUUpRa0RteWptckM0cHpQYzJCekthUUl2MkxN0gFuQVVfeXFMTlhnOTRmcEdOQ1R0RzJLTm1LSDdybkZMS2tWUGNPQWd0TktYeDBFRkt2LUhBUmRkVEJONWtmSHl5X3AwZThlaHUxZHB4SEI5SEV5WDV5VTJyMkdrTi00b1U5bmYwejVZWVRTT29mX2c?oc=5",
-      "summary": "정부, UNEP와 '글로벌 환경 AI' 국제표준 선도 나섰다    넷제로뉴스",
+      "title": "울산시, 반구천의 암각화 국제학술대회…세계유산 가치 확산·세계적 활용 방안 모색 - 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OWk9RV0dUVjZnYWJfdGMzN0JBTk5XQlNuS01tdXZoTmlXTjBJRTJzU2JDZnR0STY1aFVkUFRGXzAyVTIzNFI0NjlKSHpPbnVt?oc=5",
+      "summary": "울산시, 반구천의 암각화 국제학술대회…세계유산 가치 확산·세계적 활용 방안 모색    문화일보",
+      "source": "문화일보",
+      "published": "Wed, 02 Dec 2026 05:22:56 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최 - 국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nWFRZSDFvbGRCdE9lQzJPeVVMNE1iUGZXT2dUOUpnamlOUHlGQ1EzaTZ1cnREbE1wcWJRQ2R1QUozYUxUc1ZyV24zZk9ZYU9Vb0ZPXy1nSno?oc=5",
+      "summary": "반구천의 암각화 세계유산 등재 1주년 국제학술대회 개최    국민일보",
+      "source": "국민일보",
+      "published": "Wed, 02 Dec 2026 04:34:13 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "제22회 강원국제아트페어 개막윤지영 위원장, “강원의 미술, 세계로” - 시사줌뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kcld2M3I0M1l3YkRWZGNyUGdnQmJWcEpXQXJKclFZeXVKbGxoSlVRRnBTTV9fT0tiR1BETDcxVzRJZURnX0hv?oc=5",
+      "summary": "제22회 강원국제아트페어 개막윤지영 위원장, “강원의 미술, 세계로”    시사줌뉴스",
+      "source": "시사줌뉴스",
+      "published": "Wed, 02 Dec 2026 09:51:00 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "[쏙쏙 키워드] 세계태권도연맹과 국제태권도연맹 - 관광레저신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuc1RSQVB0aEIzbEZ1c00xNFcwRnREcTRWclgxNm5YVnJ0NUlYUzY4bkhSY2VLQjZPcVhwOXFsdnJMOTZuM1hiQU9XRDZQUzVjOWxvLUVUQmlnbHFXbEhOeFk0TnVLVzN0MGc?oc=5",
+      "summary": "[쏙쏙 키워드] 세계태권도연맹과 국제태권도연맹    관광레저신문",
+      "source": "관광레저신문",
+      "published": "Wed, 02 Dec 2026 02:30:00 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "상하이 콩코디아 국제학교 생명공학 학생들, 졸업생들과 함께 세계 엑스포에 참가 - 코리아이글뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YYXlVcXFnNHNXSzJIUlFtWjRENXFBemQxZXIxS0xwaUxFT2tTSjNuT0RIbHZzT2FPVU9iYkpxSWQyTk9xaHlXXzByQWhzbWhhYmNDcVpJaUhKWnNENDJNbkhhRnVfVmJFOFo0T1ZfaktBY1k?oc=5",
+      "summary": "상하이 콩코디아 국제학교 생명공학 학생들, 졸업생들과 함께 세계 엑스포에 참가    코리아이글뉴스",
+      "source": "코리아이글뉴스",
+      "published": "Wed, 02 Dec 2026 02:43:00 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "19세기 말과 19세기 초 산업화와 미국 행정부 - VOA 한국어 홈페이지",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sa2s3STRubDNBMlJ2di14eVF6akNwSWx2R05nZkNBRTJiQ1F1M0Q3MU9qcjN0ZmpsbkhTYVBIRE00aDlYSzRfa0Vyc0hfeUFERzQ1bGxGUFlsN05OQmMzanVXMjFEcGxKU2VveWtn0gFuQVVfeXFMTVJrazdJNG5sM0EyUnZ2LXh5UXpqQ3BJbHZHTmdmQ0FFMmJDUXUzRDcxT2pyM3RmamxuSFNhUEhETTRoOVhLNF9rRXJzSF95QURHNDVsbEZQWWw3Tk5CYzNqdVcyMURwbEpTZW95a2c?oc=5",
+      "summary": "19세기 말과 19세기 초 산업화와 미국 행정부    VOA 한국어 홈페이지",
+      "source": "VOA 한국어 홈페이지",
+      "published": "Wed, 02 Dec 2026 15:41:45 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "\"EU의 중국 전기차 규제로 한국·일본 완성차에 '불똥'\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45VjM0ZW1PR1hMX2ZGT29DYkR3TE9BRktqU2lQNFlDejhONGhUOS12RG1JN3V6NThfUnNGcUNGUmxGTy1OcGZMSmRWN1lnVl9tOVRYRGxXRjJqU2lFRlZyUNIBYEFVX3lxTE45VjM0ZW1PR1hMX2ZGT29DYkR3TE9BRktqU2lQNFlDejhONGhUOS12RG1JN3V6NThfUnNGcUNGUmxGTy1OcGZMSmRWN1lnVl9tOVRYRGxXRjJqU2lFRlZyUA?oc=5",
+      "summary": "\"EU의 중국 전기차 규제로 한국·일본 완성차에 '불똥'\"    연합뉴스",
+      "source": "연합뉴스",
+      "published": "Wed, 02 Dec 2026 01:15:01 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "세계 전기차 4대 중 약 3대는 중국산…EU 생산량의 5배 - 인터내셔널포커스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DWTF4cXA3Z1VtWUtvenBBbFhEMFRBOTVXRWNRX0o2cmRiSWtURENZZVNHd2NadTVad0JaNFlKdDZMU1hldER0RUR3Szc2dUxkMldoWm1R?oc=5",
+      "summary": "세계 전기차 4대 중 약 3대는 중국산…EU 생산량의 5배    인터내셔널포커스",
+      "source": "인터내셔널포커스",
+      "published": "Wed, 02 Dec 2026 09:12:11 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "이란군 “역내 에너지 시설 모두 파괴”…석유전쟁 확전 경고 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JblFVVlJlY3NWaUdNU3JVbWlzN0lIQ1lxLUQ0c1U5WkZKLUJMejEzWUxERDA5YXZYdjNmNU5QQnRpUXlPbkZzMm5PR0JHMWl1c1R2c2NMbXJxVHFXOGEzUXo3c2FXa0JrZWc?oc=5",
+      "summary": "이란군 “역내 에너지 시설 모두 파괴”…석유전쟁 확전 경고    OBC 뉴스",
+      "source": "OBC 뉴스",
+      "published": "Wed, 02 Dec 2026 16:05:21 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "새로운 얄타가 한국 외교에 드리운 그림자 - 세상을 바꾸는 시민언론 민들레",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBS0NORlJIcDkwUDZPNkFfdTUzcWRJSVFPQnR4U0ZJdFkzemFpMTZtV1hTV3lMWVBnc0RIUURMT2FDYmZSZGc4c0luTmRXQ0lhN3lwMk0wNE1tR0d4bFU3UWVXbW0zOTloRmpXcA?oc=5",
+      "summary": "새로운 얄타가 한국 외교에 드리운 그림자    세상을 바꾸는 시민언론 민들레",
+      "source": "세상을 바꾸는 시민언론 민들레",
+      "published": "Wed, 02 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "category": "미국·세계",
+      "title": "세계 기후·에너지 전문가들 서울서 '탄소중립 난제' 해법 찾는다 - 넷제로뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJRjdQNXZDWUxMaFdrb2FtVk9EaTVfbUY3U0VnUU42alI4MnNCa2k3S0tRWFR3Qk5lRDl6NFFBZVZ3ZGFDVWNOU0JrcEtuNm91T0s0dGx1NHNrN3VrWEhGUWhuWGFNeEZ5cXfSAW5BVV95cUxOaUpqMzMzUzZyb3NFNFdlZTRrVnktNDRueXR6d2F6cUJKZTE5dVhaeUNDT2lZclZfZWM2d1d1RXh3azJTSVpYOVdiR2FzTTQtTWhJSTdYUWhndXNnVThBaWpLbDA0c25EbkNBZnF5UQ?oc=5",
+      "summary": "세계 기후·에너지 전문가들 서울서 '탄소중립 난제' 해법 찾는다    넷제로뉴스",
       "source": "넷제로뉴스",
-      "published": "Tue, 01 Dec 2026 06:19:17 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "토양환경보전법 시행 30년…'세계 토양의 날' 기념행사 - 데일리안",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQS1lmYlZZdi04ZW9ab3dRdW9GMWlKQTVHRWF0QXNSSVJmTUctX1l6QzFrczNJZENiMF94REtTbzRtNTBiRlVzZFhHcFgwVTBLNzlIUnJPY1dKbVRSc2huWWtIRzlaZnFRRUVPUmRjS1g0WDN1VGNYNlFWOUJOVFpFcS16NTJlRDE2bkN3TF9scXdDcmV3YUNYQ1RvcnhoSWlzOWVOc1NyMnN3SjZWdFY4Z1ZTVExfT0duQ181LURZS0MtaWtEUnJ1MlRaYkIzaVZDUVJQalFNN1U4QWlPT0NYU0pjaVFCT2J0ZnhQbmowaF9ydUgxV19HN0RFbTVBdUVKLVVaaC1iM3o2OHhn?oc=5",
-      "summary": "토양환경보전법 시행 30년…'세계 토양의 날' 기념행사    데일리안",
-      "source": "데일리안",
-      "published": "Tue, 01 Dec 2026 03:00:00 GMT"
+      "published": "Tue, 01 Dec 2026 23:10:42 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "[개장시황] 美 기술주 강세에 코스피·코스닥 상승 출발 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sMk9xXy1sSWZ4dTZJWjdGMVNTcEVfb1d6NlEzNTVzdnRxeklvME1uaWtpSDlSSG8zbjFJVTM2S09ha2phbFo3Nl9mSHFRb1BpdXpqZ0tleHhJV2J5?oc=5",
-      "summary": "[개장시황] 美 기술주 강세에 코스피·코스닥 상승 출발    뉴스핌",
+      "title": "[개장시황] 코스피 5400선 회복…반도체주 강세에 코스닥도 2%대 상승 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SYWR5bFp1WGE0YXhfWUwyUFlyTUt2bnphcE40R25wNmpSQks3RmFaYW1tb1BfWThMT25hYS1kQ1BHektEOGstNzRYRW1nM0hKcG12SDlfZGxoZ2do?oc=5",
+      "summary": "[개장시황] 코스피 5400선 회복…반도체주 강세에 코스닥도 2%대 상승    뉴스핌",
       "source": "뉴스핌",
-      "published": "Tue, 01 Dec 2026 00:36:00 GMT"
+      "published": "Wed, 02 Dec 2026 00:25:00 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피·코스닥 추가 반등 기대 - 뉴스퀘스트",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2RWd6Q2tleUE0Q0VIYjhFeld3WEdTeXlyNXdJSEcyU09GYmhqbGR3bXMwMXpUN0h5V3pWT3ZCcmVWZENQaWQxM0k5MHBrZzZmN1l2RUV0UjlpOThqWENPYUpTM1ZnMHBBcFEyclBUTQ?oc=5",
-      "summary": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피·코스닥 추가 반등 기대    뉴스퀘스트",
-      "source": "뉴스퀘스트",
-      "published": "Mon, 30 Nov 2026 23:13:38 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "상승 흐름 이어간 코스피, 코스닥은↓ - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WMDNqZDMtdFJGYS0taFRCeHczMEZuN1dwVzJrWVl2NElfbXpXUHVVbll3MWY4dlVubDNfX2czT3hCN2xlM3ZiWFlEMXZvQUxfbXZPUGpyTFI0cmkzMVVMTC1lSl9FRXBVM0xIRQ?oc=5",
-      "summary": "상승 흐름 이어간 코스피, 코스닥은↓    KB Think",
-      "source": "KB Think",
-      "published": "Tue, 01 Dec 2026 07:04:29 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRzFHNVRFSDdrdGJ3WW4wWGRFTEZiRnZldFFlcUpVd0VLUXMyYmdhWkpsY2RUUUM4cjJrUDdMMjZDRm44aGJVeXA2UWNhd0szNTU2NG9aNkk0NVhy?oc=5",
-      "summary": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락    뉴스핌",
+      "title": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6ckZLRVE0OUphTVphUF9XUFV0LWRyejF4T0tydEdCd1FiQ1JZT3FaQWZMaVNKZlMwLUI1THdRel8zcGRhZnp5ZUI0LW9ld0RnZmwwMDVPVk55ZHha?oc=5",
+      "summary": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복    뉴스핌",
       "source": "뉴스핌",
-      "published": "Tue, 01 Dec 2026 06:55:00 GMT"
+      "published": "Wed, 02 Dec 2026 08:52:00 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "[굿모닝! 글로벌 뉴욕증시] 월가 '바닥론'에 AI주 이틀째 반등…나스닥 1.45% 상승 - 뉴스퀘스트",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Db25lU3RLQ1NxN1RtYjlVb24tTEdTcl9NWTNvSE04bFE3ZDF0WDkwbzJlOVhuTENMT1VPc2RLVGtBM0VkekVBR2Z1N1RQbnhTVWhoVy1td1o2WV9PaFZPZGpkblBpdGZXdXFqU2NCQQ?oc=5",
-      "summary": "[굿모닝! 글로벌 뉴욕증시] 월가 '바닥론'에 AI주 이틀째 반등…나스닥 1.45% 상승    뉴스퀘스트",
-      "source": "뉴스퀘스트",
-      "published": "Mon, 30 Nov 2026 23:13:41 GMT"
+      "title": "삼성증권 \"내년 국내 증시, 잃어버린 멀티플의 정상화 핵심\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SRmRDTThlVXp4YmtrQmNGU28xNDUybWgxLXF0QUg3TnktTjQ1VEdodV9BdzFKZjM0QVZxb0JpY0dRN1pud0VFc3loTU9Jc2dqTVdGOE5wQnlmR3PSAWBBVV95cUxNSXV3ejBSdmItNll5aE94T01KcHBaZExBblUyTjdteGlUZXBmMkNXYjI1dGdXVlBoSzB6RHJxYUUzQVBEc0xnZUVuOU1fYnFxQmhadjQ1OWdxSkFmWEhvcmo?oc=5",
+      "summary": "삼성증권 \"내년 국내 증시, 잃어버린 멀티플의 정상화 핵심\"    연합뉴스",
+      "source": "연합뉴스",
+      "published": "Tue, 01 Dec 2026 23:50:54 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "뉴욕증시, AI 기술주 강세에 일제히 상승…나스닥 1.45%↑ - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ta2dqMW4zTHFlUlpYZnB2S1dyekI1R05ndzI4TGhOcldPTTl0SHdfSF9wS1Y1eURBRVRhY2FBUjBTbGVaaGVrMnlUSkxzMFlKd3RZZ0JDWVJmTGtpd01CNFJkYUhLMDZDZmlnV0FEb2LSAXRBVV95cUxOYjFPdV9LSmRRaUpJSWlmY201aFVYcVUzNnJXTTRyVTg5Wm1TWi1EbGV2bVFjdkx4b2dFTVNBZk1GZi1LOG9GWFM0QU5Qc2lPMlpITVVxcDlxVGxzU1lsbjN1NmptX1VfUkNSU0loN1lqUG4tWA?oc=5",
-      "summary": "뉴욕증시, AI 기술주 강세에 일제히 상승…나스닥 1.45%↑    산경투데이",
-      "source": "산경투데이",
-      "published": "Mon, 30 Nov 2026 21:39:26 GMT"
+      "title": "‘24시 뉴욕증시 시대’ 개막…서학개미 잡아라 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMjZnOVdBc3ByX2J0RU5ZdGZsRE4xQVR5NzVPVS1yLXlFUFFJYWxrb1hDWlRTdDhYeGI4UFp0STlpMF9GLXJjQjFsdTJaNUMxOWFyU0JVMUhFR0sydExmRGFueUc?oc=5",
+      "summary": "‘24시 뉴욕증시 시대’ 개막…서학개미 잡아라    포쓰저널",
+      "source": "포쓰저널",
+      "published": "Wed, 02 Dec 2026 08:49:46 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "뉴욕증시, AI주 강세에 상승...나스닥 1.45%↑ - 여성신문",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKdWhZSjBYVnBnd3k4YXBHcWpYbldxa0xKR3l2bXpBdkRGMXl5V2VIR09pVk96UDdXWnFXMThBa1NDdXNmeDl5UHJ6RlNYaXAzMWJRU0hONnk2cjZIYW1GbXN4YlAxMWpmby1PeFNfZ9IBc0FVX3lxTE9aeHU4ZWhvSE5FS2p6SzJQU1pDeGotcGZfQ2lxZWRTcFM2YmNrdW9ESEtGQzhwR1J0MWhnenBENVV3VDFtdkc2dVZvU3J5LVV2WnlhUkt6eEowV1NNa18wZEFJbUh3SVFyY3A2NXlGcEZ0UjQ?oc=5",
-      "summary": "뉴욕증시, AI주 강세에 상승...나스닥 1.45%↑    여성신문",
+      "title": "하나증권 \"앤트로픽 이달 나스닥100 편입시 수급 블랙홀 우려\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52S3FIeFN1VGlZbVV1czFXUFB5ZjZzSHBxWTNtVnIyN0xpMzM5clpnV21kQXMtNzhtMWh0cWhNMVlNZDVVeXFCdTdzRVBybTlLaXNOMEs0eFVoN0lkM3U4TtIBYEFVX3lxTE52S3FIeFN1VGlZbVV1czFXUFB5ZjZzSHBxWTNtVnIyN0xpMzM5clpnV21kQXMtNzhtMWh0cWhNMVlNZDVVeXFCdTdzRVBybTlLaXNOMEs0eFVoN0lkM3U4Tg?oc=5",
+      "summary": "하나증권 \"앤트로픽 이달 나스닥100 편입시 수급 블랙홀 우려\"    연합뉴스",
+      "source": "연합뉴스",
+      "published": "Wed, 02 Dec 2026 00:07:59 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "뉴욕증시, AI 기술주 강세에 3거래일 연속 상승…나스닥 1.3%↑ - 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ucEkxV1l1OTY4U3B0dEhITXg5cmJyQUJ2Y2h1VHVVNTlPaFNLaldTeFM0SEJDMWlUR2JvS1VvQ0pxWUJSQVJITHNUS2piMnh5MkhlU0MtanMwUURTYjNxMEp2TUs?oc=5",
+      "summary": "뉴욕증시, AI 기술주 강세에 3거래일 연속 상승…나스닥 1.3%↑    서울경제TV",
+      "source": "서울경제TV",
+      "published": "Tue, 01 Dec 2026 23:48:09 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "뉴욕증시, AI주 매수 유입에 상승...나스닥 1.3%↑ - 여성신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wZUhMS293UXJrTWhCLUk0S0c1MXVfZHg1Q09RM2xRbUd6MkplWlpJb3ZMN1MzRnNLdkoyOGxZSy1ydGJnYkhvd0ZfNlg0QTl3NTd1WVg4dHBOa0Qyc1RicGExeW03Qm5kZHc1cUxyc9IBc0FVX3lxTFBvU1JRYjR6Y2l2dm10S0JuRm4ySlhSNGNiY2RaQUJudWZVWk1uVEU1RHBjd3hrM0hjOXBtOE5RXzhYZG9zT3h1cld5aWJYWFh2cUdtMmY5TURNSVFEQ1lPUFlwZGN5Zl9IUURVR1h4OWRjcDA?oc=5",
+      "summary": "뉴욕증시, AI주 매수 유입에 상승...나스닥 1.3%↑    여성신문",
       "source": "여성신문",
-      "published": "Mon, 30 Nov 2026 21:34:31 GMT"
+      "published": "Tue, 01 Dec 2026 21:32:39 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "[미국증시] 모건스탠리 매수 신호…도이치는 AI 과열 경고 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xMjRDSDdJNnZBNEY1UWJ0MzlsOWtoVVpFT2xINlhaYkJ3aTlQc0JHVWczMklRZTdtVnlOUDBQdGxWbTVNdjlzWGNOSUV5cW9nWVdybHlrV1ZERnJMQktoU2RUcjZOUm8?oc=5",
-      "summary": "[미국증시] 모건스탠리 매수 신호…도이치는 AI 과열 경고    자본시장뉴스",
+      "title": "[뉴욕증시] 국채금리 5% 돌파에도 반도체주 강세…나스닥 1.31%↑ - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rTjFaWFR5YWw5M0hHcHpGN1FBX3cxRnByWnNjdUhHWjA1eDlWUTZvSU1seFV3WWVaRkx0U29oc1d4Z3UyenhiTzhmZEhSWjhEM28wcUMtSnBXejhNTDhOTnZVdkZtWEVkNUNIUmxlTTk?oc=5",
+      "summary": "[뉴욕증시] 국채금리 5% 돌파에도 반도체주 강세…나스닥 1.31%↑    신아일보",
+      "source": "신아일보",
+      "published": "Tue, 01 Dec 2026 23:44:49 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "뉴욕증시, AI·반도체주 강세에 동반 상승…나스닥 1.31%↑ - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NnlfeW9jUExVTGtGWGVRU3d3UmExRFpZSmt6VVU3UUhiaVIxVHcwMF9xNTZoVFhYd0h0clp0bU5ocXZ4eksxM3hXd01fQzZJZDJVb1pZZkwyQ3NFYjlMcDdfX1RvTlBEcU43NUkzeHTSAXRBVV95cUxQdlgySURFS0JOMGNaWWs1UHBncjRqdjcydVViYlNXVklseWNNY1JGSE5PU3A5dW5vbENfZTNzOUttV1VxT2toNzRTTmQ1dEgyTW1tT0tabG1fUHJjR1VHU0ZsV2xFUUdBQ2pvT1hOaE5YNG5vRw?oc=5",
+      "summary": "뉴욕증시, AI·반도체주 강세에 동반 상승…나스닥 1.31%↑    산경투데이",
+      "source": "산경투데이",
+      "published": "Tue, 01 Dec 2026 22:32:47 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "ESG 공시 확대 요구한 국민연금…정작 투자 활용 기준은 불투명 - ESG경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EamYxbzZDT0paNElXWDd0M1lJalg5X2tpU01sREpqaU0wTERsTWpQS2xUQ2VxSFlVeml1UDJqWUhMVjFWN2R5Y0NkQVFfbG0zV09MUEt5TlRYYTQ5TlUyZjVCdVZnODViWGZxTg?oc=5",
+      "summary": "ESG 공시 확대 요구한 국민연금…정작 투자 활용 기준은 불투명    ESG경제",
+      "source": "ESG경제",
+      "published": "Wed, 02 Dec 2026 02:31:10 GMT"
+    },
+    {
+      "category": "주식·기업",
+      "title": "주가 흔들려도 美 기업이익 증가…대신증권 상반기 강세 전망 - 자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zc1pJOFM3MHlCUl9sN0RnNnNNeUZrTGVQR01nZVplNUJTWW9rYzAzT0pPbjhmdl9YZWVhZmJtR1p4b01fYjRXQWRMUy1LQnFkZU9lR0QzbGdCbTFVMmIzcmdKcWFhR3c?oc=5",
+      "summary": "주가 흔들려도 美 기업이익 증가…대신증권 상반기 강세 전망    자본시장뉴스",
       "source": "자본시장뉴스",
-      "published": "Mon, 30 Nov 2026 23:34:47 GMT"
+      "published": "Wed, 02 Dec 2026 05:45:00 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "뉴욕증시, AI·반도체 강세에 일제히 상승 마감…나스닥 1.45%↑ - nbn 시사경제",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50WmtSclZtajBiU3c0cEF5RnBNLXo2THNFMUhaQ0xqUVJGaE5OcEQ3VVNhNC1paDcyZTJvOWtCVnQ0ZlEzOVA4ZHM1dHB6T2xYdl9FR1gwaHY2eHltQ1hLWVpxTF9yM3Z1bnc?oc=5",
-      "summary": "뉴욕증시, AI·반도체 강세에 일제히 상승 마감…나스닥 1.45%↑    nbn 시사경제",
-      "source": "nbn 시사경제",
-      "published": "Tue, 01 Dec 2026 00:24:22 GMT"
+      "title": "세계 최대 운용사 블랙록, 美 주식 ‘비중확대’ 상향…7주 만에 선회 - 뉴스톱",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UcURTcGpaSXk3N0ctWW9BamRCV25qOUZGMWUtaHZTYVlEb2ktcWRlMGNramN4Z3lOVlcxaDJMTHZWOEM1cmVVVHlscUFaSUlIakFSZGN1Q3VCMzhpSFE?oc=5",
+      "summary": "세계 최대 운용사 블랙록, 美 주식 ‘비중확대’ 상향…7주 만에 선회    뉴스톱",
+      "source": "뉴스톱",
+      "published": "Wed, 02 Dec 2026 06:18:58 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "미국 증시 3대 지수 일제히 상승 마감…나스닥 끌어올린 핵심 업종은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RHNGblJqRUxXb3NaZGdHOTR4YjY3eHZZSkp1Nl84bWdHemJWd0o3dlBCVXRWb1BUWEQ5c1VyaElOMzFtN21RM0RpdTMxamFHM0ozQk1B?oc=5",
-      "summary": "미국 증시 3대 지수 일제히 상승 마감…나스닥 끌어올린 핵심 업종은?    위키트리",
-      "source": "위키트리",
-      "published": "Mon, 30 Nov 2026 23:38:00 GMT"
+      "title": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미] - MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xaGd6VVhhQ1JhN3c4M3FLazcwVE9OUUNlUF93TmpoWmQwdE5VcjZuQmQ1MWdtM0pId09rUnBkTzRSMnRNSWNwR1EwN1VGejFDSHczRVdVVWdGcXpCallR?oc=5",
+      "summary": "주가 부진 깊은 JYP Ent., 美 투자사는 왜 추가 베팅했나 [엔터코노미]    MTN 머니투데이방송",
+      "source": "MTN 머니투데이방송",
+      "published": "Wed, 02 Dec 2026 05:52:58 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "[ESG특집] 기후공시에서 '적응'으로: 해외 논의가 한국 기업·정책·자본에 던지는 과제 - 데일리연합",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QWHlPa1FSeVJKV1lyZXZzYWJlc0hZcGFxaEE3c2hmbnZSNFVUZXdmbmlHV2wyVzNTUTVkaXZkcHl5eU5Xb0tBTW8yWWRtQ1d3NEhhWFBPZFZWa2c?oc=5",
-      "summary": "[ESG특집] 기후공시에서 '적응'으로: 해외 논의가 한국 기업·정책·자본에 던지는 과제    데일리연합",
-      "source": "데일리연합",
-      "published": "Tue, 01 Dec 2026 05:10:03 GMT"
+      "title": "AI·반도체·항공까지…허물어지는 자동차 산업의 ‘경계’ - 뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55aHhMRXpQeEhGQklsdFoxYm8tNzlqZkNCR0lLc0R5VmNVX21yV1lZTVhUMm05dEtVZ0ZqWG53N2kwTGs5VV9xYU5aaDhBQmpXMkZOOHdMRFhoWmRZZHFPdQ?oc=5",
+      "summary": "AI·반도체·항공까지…허물어지는 자동차 산업의 ‘경계’    뉴스토마토",
+      "source": "뉴스토마토",
+      "published": "Wed, 02 Dec 2026 06:41:09 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "3분기 기관 해외투자 5706억달러⋯미 기업실적 호조 속 '역대 최대' - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2SkI0SlhIRmVGVFpxOUk0c2VMbTdHT0NQeHB0ekZQMEppYmFudkRKMF94a253ZU9nOU1ETGRRcFpHSVJ3YTNCQXFzeHRPR1hXcFdfRw?oc=5",
-      "summary": "3분기 기관 해외투자 5706억달러⋯미 기업실적 호조 속 '역대 최대'    이투데이",
-      "source": "이투데이",
-      "published": "Tue, 01 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "스트라텀 홀딩스, 3분기 순손실 284만 달러로 축소…계속기업 불확실성 경고 - 데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50TEVnQm5BUG5wR3NIbnRsd0NqMGNHUUlFb0dpRE5TOW5RRnliUTJlOGdPOFZhSUhseGdCUm1rX0dGY1NmMEFsdjZDb2NCYm1rTEsweFBhbDVubXJCbUVlZHVhaVJBWEswMWZ5ZHVvNzBGTXc?oc=5",
-      "summary": "스트라텀 홀딩스, 3분기 순손실 284만 달러로 축소…계속기업 불확실성 경고    데이터투자",
-      "source": "데이터투자",
-      "published": "Tue, 01 Dec 2026 11:10:17 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "엔버릭 바이오사이언시스, 4분기 투자자 설명회 자료 공개 - 데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjNXd4R01xNXhPWUJ5MlY0UVRHVUN4cnVkLWEta1ZlTHV1RENTa3dKX0RaSzlvWl9YUlBQa2xvRWNvbFI0YzVXRkZsX25CSlAxSWlURk1ZdWd1NHhzdFBONEJIRFV4eFpCRHVUNG5ORm5MWms?oc=5",
-      "summary": "엔버릭 바이오사이언시스, 4분기 투자자 설명회 자료 공개    데이터투자",
-      "source": "데이터투자",
-      "published": "Tue, 01 Dec 2026 13:03:51 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "팩토리얼 에너지, 애널리스트 미팅서 무음극 배터리 '페어로'·드론 사업 전략 공개 - 데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWVVLd0ROVDU4ZTV5NkRTV0xmVXRSTFBiSmdmRzBSTnNjNTMtUVpuY0tqUW1OMlZZbE92X09lNlhpeGlUWElKVlNyc3RjcHpaa3IycUY3WS1LejVhdUlJb3NxREhrM0RFSDVnMWE4NlcwbEE?oc=5",
-      "summary": "팩토리얼 에너지, 애널리스트 미팅서 무음극 배터리 '페어로'·드론 사업 전략 공개    데이터투자",
-      "source": "데이터투자",
-      "published": "Tue, 01 Dec 2026 12:32:21 GMT"
+      "title": "[기획]AI 호황 속 양극화…\"제조 생태계 사수해야\" - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NUHE0eHB2bF9XMVhXUUZiX1pGMk9vQlkxMUh4cGpvZG5zeXdKa3hTcmFJdkw5Skd6VGJBNWdQSlZUVVNzTXFMNms0UlNIb0ZlWmctaWRRcVcyeWJXRklZLW1zejY?oc=5",
+      "summary": "[기획]AI 호황 속 양극화…\"제조 생태계 사수해야\"    매일일보",
+      "source": "매일일보",
+      "published": "Wed, 02 Dec 2026 05:49:02 GMT"
     }
   ],
   "category_counts": {
@@ -633,8 +633,8 @@
   },
   "watch_candidates": [
     {
-      "company": "엔비디아",
-      "symbol": "NVDA",
+      "company": "SK하이닉스",
+      "symbol": "000660.KS",
       "reason": "오늘 수집된 기사 제목에 기업명이 포함됐습니다. 기사 내용과 실적·공시를 추가 확인하세요."
     }
   ]
