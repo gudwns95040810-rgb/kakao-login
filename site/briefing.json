@@ -1,9 +1,9 @@
 {
-  "date": "2026년 12월 13일",
-  "coverage_start": "2026-12-12 06:30",
-  "coverage_end": "2026-12-13 06:30",
-  "title": "오늘의 뉴스·시장 브리핑 | 12월 13일",
-  "description": "전날 오전 6시 30분부터 오늘 오전 6시 30분까지 공개된 정치·경제·사회·미국·세계·주식·기업 이슈를 분야별 10건 이상, 기사 많은 날 최대 15건까지 정리합니다. 오늘 수집량: 정치 7건 · 사회 2건 · 미국·세계 8건 · 주식·기업 4건 (최근 공개 기사 부족 시 줄어들 수 있음).",
+  "date": "2026년 12월 14일",
+  "coverage_start": "2026-12-13 06:30",
+  "coverage_end": "2026-12-14 06:30",
+  "title": "오늘의 뉴스·시장 브리핑 | 12월 14일",
+  "description": "전날 오전 6시 30분부터 오늘 오전 6시 30분까지 공개된 정치·경제·사회·미국·세계·주식·기업 이슈를 분야별 10건 이상, 기사 많은 날 최대 15건까지 정리합니다. 오늘 수집량: 정치 5건 · 사회 8건 · 미국·세계 5건 · 주식·기업 1건 (최근 공개 기사 부족 시 줄어들 수 있음).",
   "markets": [
     {
       "label": "코스피",
@@ -25,310 +25,283 @@
   "news": [
     {
       "category": "정치",
-      "title": "경북대 엄기홍 교수, 2027년 한국정치학회 회장 취임…학회 중심 가치 \"AI 시대의 민주주의와 협치\" - 대구MBC",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oMVVGQTNCdjRRRDVzY2d4RlcxVUZHUUNDNEEwTmpvMmlCS3R3SXN3UnctX1p4d2dQQ2ROM282SEdRLVNhR2JndFQydG8?oc=5",
-      "summary": "경북대 엄기홍 교수, 2027년 한국정치학회 회장 취임…학회 중심 가치 \"AI 시대의 민주주의와 협치\"    대구MBC",
-      "source": "대구MBC",
-      "published": "Sat, 12 Dec 2026 07:07:19 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "조희대 탄핵 후폭풍…여야가 말하는 ‘독재’는 달랐다 - 시사저널",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLLTNtRXVxNUxJQ3pFS091Z1hITUpXektJeVZaYy1wOFN2YzNONDE1MnMtU0xKOGZPWE9xM3R6eXlxdUxSczFnNURSMEttbDczMDFpVmZjSzFKUm82YVJlZENRRTVwcTVMSEtQQ0otRdIBc0FVX3lxTE50R0lDcWZhN0E5RjFVbUs0Z1pVcVJoVi1Vc1lpeWVSTGRhZFZVNDBQQ0h5anRON1g5bVUtTUJSUmdXM3JDaEQySERYWDJLM2M0VGtwMnczT21XaU0tR25NMmZrODJrdDhGZXg2NnZ4bzdRMUk?oc=5",
-      "summary": "조희대 탄핵 후폭풍…여야가 말하는 ‘독재’는 달랐다    시사저널",
-      "source": "시사저널",
-      "published": "Sat, 12 Dec 2026 03:10:58 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "대법원장 탄핵 파장 국제 여론전 비화…여야 헌정질서 공방 격화 - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zNEZNc0ttZUwycGw2eFFWN0RWZjR1RmlZMVdmUEhGV3lnbklBMWtRTVlMV0pTam1PM25BMENFUXNDT1FtamphbllIZGdxZzYtakZpT214c1lBRXlpYTFuRm90SEJIcHVWT19WVmpDVdIBc0FVX3lxTE10bDM4MGtZZUxvRHZVQ1F5cVBZd3V0bEZNM1FueDRFV28ycjM1aFdaRU1HSjB0ZWxVdi0zVDBteDZ4NDgtdU82OUszTXRHeW9KM0tqYjRfUElCWlJuOVU4WXoyZGxJYUgxYWxKb0NqMzNicEk?oc=5",
-      "summary": "대법원장 탄핵 파장 국제 여론전 비화…여야 헌정질서 공방 격화    뉴스웍스",
-      "source": "뉴스웍스",
-      "published": "Sat, 12 Dec 2026 01:41:36 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "[한반도브리핑] 美국방 차관보 비공개 방한…전작권 전환 속도내나 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXTEExa29qMUwtdkZMaHpLUEpWUEM5Ulhvc0xlM3F0LXR4NmVIb3BueFhoYmw0aUwwby1NaHIzbjN6eHE0QjMybFJEekM2LTQ1Ml9RUnVQVlpNZ1pJNXJJNtIBYEFVX3lxTFBXTEExa29qMUwtdkZMaHpLUEpWUEM5Ulhvc0xlM3F0LXR4NmVIb3BueFhoYmw0aUwwby1NaHIzbjN6eHE0QjMybFJEekM2LTQ1Ml9RUnVQVlpNZ1pJNXJJNg?oc=5",
-      "summary": "[한반도브리핑] 美국방 차관보 비공개 방한…전작권 전환 속도내나    연합뉴스",
-      "source": "연합뉴스",
-      "published": "Sat, 12 Dec 2026 08:57:44 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "한미 국방 고위급 잇단 접촉…전작권 지휘구조 조율 가속 - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iQ3N3WW5rNm13ZjAyYnloOEp5WEM5NlB3VmEwbDV1cHZ0MFNROHAyb29UX0lsTkNVUXFrTkRVbDZNODRHdS1NU3NKR09NckJBaGUwRTg1eW8yU3k5YlY2M3JDcWVTbmhQaW5ORXpPWdIBc0FVX3lxTE05cDdmOWJZbmtoQmItN1FfdW5MNnIzc3MxTnRtU2NtRXZsUkZCaHNDdmhqbHNKVko2ZjJzTElrSUNzYVlUTDJuX0NvMXptMGZIdHhoSmZrZk1qcHFzbnk2dHFBbFRmZ3Rzbi1lZUdNNjM3VlE?oc=5",
-      "summary": "한미 국방 고위급 잇단 접촉…전작권 지휘구조 조율 가속    뉴스웍스",
-      "source": "뉴스웍스",
-      "published": "Sat, 12 Dec 2026 01:33:33 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "존 노 美 국방차관보 비공개 방한, 장관회담 앞두고 전작권 쟁점 조율 관측 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JOTjNUVl9IU2o5OWsxSVpOLWhWWDYyQXdMUWxOd3Z6NnFlNnBVNkNTdnNrc2UzczZxcVJyRDNRUzZoakdDMEQ0RU9JTFByV0ZsV0JXNDVHQQ?oc=5",
-      "summary": "존 노 美 국방차관보 비공개 방한, 장관회담 앞두고 전작권 쟁점 조율 관측    파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "published": "Sat, 12 Dec 2026 00:53:51 GMT"
-    },
-    {
-      "category": "정치",
-      "title": "[K-방산, AX 패권을 둘러싼 경쟁 ⑩] 폴란드 수출의 성공과 그 이후…한국의 방산외교는 진화하고 있는가 - https://www.climatepol.com/",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbU9ldjdFclJXTDJOYjdzY1pWeXgxSUticHpjcjZJZDBvbXl4VS1BalQ1MWZ0R2FWY0hoY1BEVm1jY0p0Nm9TUy1wNmVNcjJmRTlqRW0zQlBNUFJmNWJMaFRYT1F5S1N3bFBLZg?oc=5",
-      "summary": "[K-방산, AX 패권을 둘러싼 경쟁 ⑩] 폴란드 수출의 성공과 그 이후…한국의 방산외교는 진화하고 있는가    https://www.climatepol.com/",
-      "source": "https://www.climatepol.com/",
-      "published": "Sat, 12 Dec 2026 11:20:29 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "\"원전주 충분히 떨어졌다\"…투자전략 다시 짜보니 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNU9zbmdmZGozMFJDUXljdThURzZfNGlaS20yTV9GbUluakVZUlo0Rk8tUlNFdDlQUzR4V2ptZE9aZW92VUlNR0FDLVNVUUhuMWdVOGx5UkpHdw?oc=5",
-      "summary": "\"원전주 충분히 떨어졌다\"…투자전략 다시 짜보니    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 11 Dec 2026 22:00:12 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LT0M2R2tqeXpCdXFHUEF1SW5iRVE1azhQNDBMZmlGcWVCd2MtYU05cU5CMGtkUm1DdUE5cnZLN0VYV01NV1YtVDVhUlE2Z3Brb19GTUZjV3FiUQ?oc=5",
-      "summary": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 03:57:34 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiYjFfekV0UUliWHNOVFY3UVB3Umc5aGV1N2VNUWRWS3U4Y0VNV1d0d1FqSmQzeGtlb3dzRk9zcFRFR0Jfd19GZGZHdlBJSzBXZDJNcUtSakJmUQ?oc=5",
-      "summary": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 11 Dec 2026 22:53:10 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "한국경제신문 2026년 12월 12일 A001면 - 모바일한경",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1Z6T2s5M2RRTnZwM2hXb093NnVxS2gwWWhsQU9WMmpaT1JiYnFZU1pGUEl3LWhROEI5NWhXOXRONUloMVlXZzYwcFJaNVdBeTY2cEhSdjVHUHlBS3NCWWdGWURzYnU0NTdVejV6R2h4anRBOU5Jc0hFcFFBbnRvS2RsSQ?oc=5",
-      "summary": "한국경제신문 2026년 12월 12일 A001면    모바일한경",
-      "source": "모바일한경",
-      "published": "Sat, 12 Dec 2026 00:23:03 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "판교 간다고 다들 부러워했는데…\"삼전 계속 다닐걸\" 피눈물 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mTHVPNnJpZG1LZ0tOQmhlY1djR0l4bWdlOFpZZHVQV3lLNXNvN3hkeXBRY1JPeXNGanZFZGUyVUJZOGVGcEJaM0ZUbHdFUUJqUzBYNy0tOEUtUQ?oc=5",
-      "summary": "판교 간다고 다들 부러워했는데…\"삼전 계속 다닐걸\" 피눈물    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 11 Dec 2026 22:00:09 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "국고처 5부 - 한국경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmJGMTJVNTFQZDhqRlNUa0hwUDJ4ajYwYTM2S3F0aTQ1TkZ3eEp1X2lnVDFOVVJheEtLVWNIQlRwZTRCSkc3TENiQzdyT0FQd21vU3VuWDQwei1SRGdvUlZtZFExQUxNdy1oUWV4Vms4SGhpdG40Mk5uT0J4Z1NmMEtqVFp6ZFc3R1ExdHk3MDNFcDZYRUxSTUVQQ3RMenZTUkhJ?oc=5",
-      "summary": "국고처 5부    한국경제TV",
-      "source": "한국경제TV",
-      "published": "Sat, 12 Dec 2026 13:03:39 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "[한국경제의 미래] 신현송·최태원, AI 시대 한국경제의 성장과 혁신 방향 모색 - 코리아포스트 한글판",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtRHc4cGNucDQ0bmdtX0Jrb2lJOEt0TTgtMGoxbVFfdF9lNWs5VkJ4cjQtc1FQTUh4UVB6VGJldkpTcG92UVd5MjcyNjh6SFZ2R0IyZU4xMzk5bVltNGFPUHh6aklGdGdqbl83RWFB?oc=5",
-      "summary": "[한국경제의 미래] 신현송·최태원, AI 시대 한국경제의 성장과 혁신 방향 모색    코리아포스트 한글판",
-      "source": "코리아포스트 한글판",
-      "published": "Sat, 12 Dec 2026 05:15:00 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "\"AI도 공장에서 찍어낸다\"…75개 공정 돌리는 中 AI 공장 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BSzNwUnZ5cUxaQUFpQTlwX0V6dGMyOVNkU1JzemdKSVdjUEFtN3pkeEpfVHJDVGxxZ0p3YzlFWmxrWG85cFJSd25qb1FUTFN3UTN0N0l4Q09odw?oc=5",
-      "summary": "\"AI도 공장에서 찍어낸다\"…75개 공정 돌리는 中 AI 공장    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 00:00:03 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "'돈 안 넣은 지 10년 됐는데'…청약통장을 절대 깨면 안 되는 이유 | 집코노미 클래스 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94cmFiVnVyQTVhWVhXc3BBX1VZd1BhU1dITnJYdV9ibXJOck8yeVpmSXFZdkNkZ3h2UGxDOHM4b2Z0bWhaM2NqbHdBVVhLQzkxUm1hMl9HYi16UQ?oc=5",
-      "summary": "'돈 안 넣은 지 10년 됐는데'…청약통장을 절대 깨면 안 되는 이유 | 집코노미 클래스    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 09:00:06 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "“ESG 법정공시 시대…데이터 신뢰성·검증이 관건” - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NZXVCdmhmN25OOS1Oczl3Mi0tVGNGZjNNU3luOGdJX3RKeGpkdnZFaGQzZmFjRzBEbEhVd1dRYTFPTFUzWXhES21XQVotck1DX0Y0TF9jVXZMdw?oc=5",
-      "summary": "“ESG 법정공시 시대…데이터 신뢰성·검증이 관건”    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 11 Dec 2026 23:07:59 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GWnd2eloyalVXUVFHVFJoMmxtdXB6cGFINEtUbVV0X09md1UwbHZnd0lJSUpVdktvNlBpTUpjVGUtanpEV0ZrMVhnVEh6NDc4UDFVVXlRTHMyZw?oc=5",
-      "summary": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 00:02:03 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UTzRIS0QyVWREMW1aa1pfN1ZCVUdTNUF4bkdTYV9KX2tOeURaMzd5alUybnFvX0Z5ZW90RXlzMDFrc0R5LWFZdmQwY3ViS2ZlejlrSXpCcm1qdw?oc=5",
-      "summary": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]    한국경제",
-      "source": "한국경제",
-      "published": "Fri, 11 Dec 2026 23:00:01 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92SGY2ZlBIS2hqMjdlTGo1SlpDeTJBb2kzemRtQzBXZnFzVFZ1ZUE4NlRXVnZ0WXlMNWg0U3VMdnVwY01Vb0MzcG9oRHRWY05EUVNtdzY4amFNdw?oc=5",
-      "summary": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 11:00:02 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bVhMY2RralFtVVUxd3d0dGtMNWJTR1U1aXYxOEI2LWx6Q285NlpCNXpvdEpzUHp0Z2g5ZGlRT3pNX2oyNkRURjN0WHAwTDJxcWE5OFVCMy1zUQ?oc=5",
-      "summary": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학]    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 13:00:03 GMT"
-    },
-    {
-      "category": "경제",
-      "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jRG5jZi1PTEM0VVg4QllrckdpdnVObDBKbHppaVdXcW11YUtyTTBranBGekZZdFV2OHc3MzduSlRGbjVHNDRXWnhTVnRLbjZ4elYzQVQwZUhkUQ?oc=5",
-      "summary": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무    한국경제",
-      "source": "한국경제",
-      "published": "Sat, 12 Dec 2026 01:58:13 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "한국마사회 제주지역본부, 나눔의 가치 빛났다…6년 연속 지역사회공헌 인정기관 선정 - 뉴스N제주",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwcTdweDFLbTExTVE1aTBjeHEzQ3ZwV1hLR3JTemVyVG1aUTFNcWROLTlNVUFYaXpJR21SMW0yWG5YazFsRUZNcmlmeTRlbWNpS2JiOE1RQnNabEJfNnJvWHdvTXJpRTg0Rk04Zg?oc=5",
-      "summary": "한국마사회 제주지역본부, 나눔의 가치 빛났다…6년 연속 지역사회공헌 인정기관 선정    뉴스N제주",
-      "source": "뉴스N제주",
-      "published": "Sat, 12 Dec 2026 17:14:03 GMT"
-    },
-    {
-      "category": "사회",
-      "title": "[오늘(12일)의 사건·사고] 부천서 대형트럭에 치여 80대 사망.. 공주 국도 역주행 차량 충돌로 2명 사상 - 한국재난안전뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XTFFEbC1zbmhmYm50bndHVDQwUWVvS1hFajhia1d0Q1dldVRlVHJpTFZneS1VN1lxR3dqYUZaanJFME42SEdsZDZkU3JWaWdjbVpNS3FpM2ZnallUb3c?oc=5",
-      "summary": "[오늘(12일)의 사건·사고] 부천서 대형트럭에 치여 80대 사망.. 공주 국도 역주행 차량 충돌로 2명 사상    한국재난안전뉴스",
-      "source": "한국재난안전뉴스",
-      "published": "Sat, 12 Dec 2026 13:35:02 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "[국제포토] 전 세계의 이목은 서울윈터페스티벌로 - 국제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hSUxDVGRNaUpPSy1EUkNKMGV3VXFsZk1SRnphMkZ3ZG13S3JrTV9CTXFJQnF2UV9GNXBaWTNZRkNVamw4aVdvS2M4VjJILUhSTUZQVW9pSEliY0tqZlhaMUlOelJrcXdPTWtCdHd3?oc=5",
-      "summary": "[국제포토] 전 세계의 이목은 서울윈터페스티벌로    국제뉴스",
-      "source": "국제뉴스",
-      "published": "Sat, 12 Dec 2026 15:28:35 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "고려인의 춤, 세계 무용학계서 주목…양민아 연구교수 국제 무용연구자상 수상 - 시사의창",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92MDd5TFZobm9WWEtNeEpYTGhzcFE2eGRnbGg3b1RFdnh2dkJFdmgxTmJaN1RyNk1lUktublFDRE9xRTJxVXUyVXV4a2k1RkFicEVSag?oc=5",
-      "summary": "고려인의 춤, 세계 무용학계서 주목…양민아 연구교수 국제 무용연구자상 수상    시사의창",
-      "source": "시사의창",
-      "published": "Sat, 12 Dec 2026 07:24:14 GMT"
-    },
-    {
-      "category": "미국·세계",
-      "title": "“유럽 안보에 美 중요”하다는 독·영·프…리더십은 “美보다 中이 나아” - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVGQxLV9JQVpEVlF6WVFrVldOaWl3aC1fYXo1MGlKUElDRmtIU2w2bl95bkVQZWZjYVdUaTdzdVFpcDNJM3hUVGFXUmUySWFIcVM2TlZ3c1fSAVRBVV95cUxQN1psOGtoaDJ2UXBrRlhReEtUYXpyREJPcHpxX2RSTVc5TEZ6VmNBTzlhWUxuRV9zTURRZk0tNkM5RGUycWxhM2F4bGlTUlNWc05nWUM?oc=5",
-      "summary": "“유럽 안보에 美 중요”하다는 독·영·프…리더십은 “美보다 中이 나아”    세계일보",
+      "title": "링컨 없는 한국 정치의 비극 [김태훈의 의미 또는 재미] - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRjdzdTdackNndlBUOVdqdDFKZXliZGVaVDNvR255WXhXN2ZfVjZwUUlINWdTcDE1dnI3QWctcE9KU0I2SF9fT1dyeWtPd2c4QklHRGI4Rl_SAVRBVV95cUxObEhycThvTmY5ckE4OWU0TWZKZ1hoeWVwTE9fWTlzYldIY2dQMlNwNFJyOEdIbHV3TGpFM0QtejZtUkxqUU9MUmljeWJVbXBKRHpUUlU?oc=5",
+      "summary": "링컨 없는 한국 정치의 비극 [김태훈의 의미 또는 재미]    세계일보",
       "source": "세계일보",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT"
+      "published": "Sun, 13 Dec 2026 20:17:05 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색” - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSXU1YW9zRDVMWHVkdFh0R1BYbXpUWkRScnZ1NHVXZTJPc3RIMlFnNHR4SUN2VTc5YUE0c1g4SkZRanNzSEZBYXd4dGZZRTVzZXZyNy0zejNzdw?oc=5",
+      "summary": "엄기홍 경북대 교수, 한국정치학회 회장 취임…“AI 시대 민주주의와 협치 모색”    브릿지경제",
+      "source": "브릿지경제",
+      "published": "Sun, 13 Dec 2026 01:35:00 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "[헌정사 초유 대법원장 탄핵]\"최후의 수단이 최초의 수단으로\"…대화와 타협 잃은 한국 정치 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWM1NMdTlFNldiSjBhZkY2WEpCRHFvbmVkOTRVZVFadHRqM0M4TkpWdzhMaDlDRUhKeGhRZlVmVUhEU3F0UjBjaENwdk9sRmdCTldQMGZKS1BPUHhpOEM0RHZR?oc=5",
+      "summary": "[헌정사 초유 대법원장 탄핵]\"최후의 수단이 최초의 수단으로\"…대화와 타협 잃은 한국 정치    매일신문",
+      "source": "매일신문",
+      "published": "Sun, 13 Dec 2026 05:40:02 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "조희대 탄핵 후폭풍…연말 국회 ‘강 대 강’ 대치 - 일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04S1R0R011el80UjlXdEJ0Q3NnaGhOUFUzbWZ0S3hHelhmcXpxUjQ5RlBmQWR5b1lBTXJKOEw4djJNd3p2ZncyemhOQmN0U0E4WktvUDM0ZFhvRHRVeW5wQXJySlhzYjNhaFFv?oc=5",
+      "summary": "조희대 탄핵 후폭풍…연말 국회 ‘강 대 강’ 대치    일간투데이",
+      "source": "일간투데이",
+      "published": "Sun, 13 Dec 2026 04:50:14 GMT"
+    },
+    {
+      "category": "정치",
+      "title": "외교안보라인 재편 막바지…한미 고위 접촉 ’활발’ - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZaGhXd1Q1MFY0OWhzWGMxZDhoTEx2akZsT0dVR1Y0a2ljRnVTQ1U4aHI1VmtBenFMalBqaFV0dHVEOVd4dVZ1WWdtUHlGSWNXa2VFbk45Mmo0Q1FjU05mN1hrRnRqbjA?oc=5",
+      "summary": "외교안보라인 재편 막바지…한미 고위 접촉 ’활발’    연합뉴스TV",
+      "source": "연합뉴스TV",
+      "published": "Sun, 13 Dec 2026 00:07:00 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wNDY5eG5sQjRLNXFfRTNkMWc2SEZfSFhfOERIbFd3LWZvZ0tNTlZrLU1IN25nbGE0eXRSMklZOXp0WEQ0VHowUzd2Y05DTDBhUm8zZncyQjZPUQ?oc=5",
+      "summary": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주'    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 09:12:48 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKeDFtWi1Dbno1ZlE3QkIycmhOS2FIdWV5QmRIZWQ0NkVFNjFwV2xjdUxIZFJOb3RxWWdTLTAwdmNLYjRmdW13cmFsLVhxWHA3Nm5uMF9PXzUzQQ?oc=5",
+      "summary": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 11:00:01 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10eEdOMHRJY3FaSktFNUpRenE2OURFaXcwMGxFNUg0Zmw3VnFiMmFhRGVXS2R2UTdibHZfUU5TM1VwVkw3ajA1ZEU4TXdlVmFFU1B0M3NOX1F0dw?oc=5",
+      "summary": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 06:38:09 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKM3ZHWGNKOWtBMWd4TVNwOWdEWHJnLVZ6YVpvM1dZVlJKRGhDVHJCd1Y4a20zTFFxa1o4bi1XT25jS1h3V2NXbEJQYWNMdnFJdFFoR1g2RF9ydw?oc=5",
+      "summary": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 05:06:09 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목' - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3WFBhcV90LWVuaW5JRms0MkxubzJoYkUxZ2JNSGRXMXZEeDZlLVdHZlpBbkhPbGV3bmM4V0ZzcXZ6NGdFb1F5MVloMEpSaE1nLW9pQnduY19Gdw?oc=5",
+      "summary": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목'    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 08:48:12 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "불안 증폭 vs 실시간 정보…'주간 집값 통계' 수술대 오르나 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VEZPbUJqZks0X0NjT2RRVEhpT3NfQzRGNXJiTjV1VVNwdE9YUXZJS29EcjhDcHV2YTlYOEI4S29HSENQQmFLX3F2ZUxoVHd4Q1RGaGJEdGI2dw?oc=5",
+      "summary": "불안 증폭 vs 실시간 정보…'주간 집값 통계' 수술대 오르나    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 09:03:47 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "비싸서 먹기 망설였는데…광어보다도 싸진 '겨울 별미' [프라이스&] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pOE9uLWlUakxDNWlya29ZNm9pVXloa3ptdEp3Q0tKMzVfOWFIM2dNbElFOV9nYzlzZVlhNHpQMi1tTHNzd09OU3JDUWwxRXNNWFRaeUZwa3RBQQ?oc=5",
+      "summary": "비싸서 먹기 망설였는데…광어보다도 싸진 '겨울 별미' [프라이스&]    한국경제",
+      "source": "한국경제",
+      "published": "Sat, 12 Dec 2026 23:00:04 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "한공회 '올해의 기자상'에 한경 최석철 기자 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01c2hFTnFyZ1c3UWZsNXYzVEVrd285emU2bG5MR2hDUDZ3cnRBNGdaVmJPWEdCRW03V0JiU0k2bFM0bFFSZmp4SjlJMjdYNmxnbkMtN1RSWElGdw?oc=5",
+      "summary": "한공회 '올해의 기자상'에 한경 최석철 기자    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 08:17:04 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "굿모닝 한경 글로벌마켓 - 한국경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjFoaG1VS0R5THc3Ty1Na2hUb0U4R3ZLcmQ3UG9kYjhrOGE5RW45dVhvV3UzSXp3YTRtbE1UZE9BdTNCM09wVVAtQXN1SmFxR2FIVFFwejI1Qi1kX29EY0FFYWREQTRjNXNpVGp0Ym55SDRVYVFBTTAyMk5DWlpxV05VX1FEazJSUlpLbGNsUV9DSmZrb1I1ZUloeTlGNTlNN1Vn?oc=5",
+      "summary": "굿모닝 한경 글로벌마켓    한국경제TV",
+      "source": "한국경제TV",
+      "published": "Sun, 13 Dec 2026 20:57:30 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "'로또' 맞은 한국 경제, 해가 날 때 지붕 고쳐야 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zVnhhcXBHUU8tZHVub05qZ0sySXdzdTB3NU1jVlVpT0stNzJnY1RTcjZRQ1NDQUM0SzlfbWxpbmEyNVBpQVJTWVAzSmJZeVY5cXNITVcyUHNiUURYM050M2VWQmlSdmZOUVZLWFliZ2FWY0k?oc=5",
+      "summary": "'로또' 맞은 한국 경제, 해가 날 때 지붕 고쳐야    마켓인",
+      "source": "마켓인",
+      "published": "Sun, 13 Dec 2026 19:00:03 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "수출은 사상 최대인데 원화는 왜 약한가…한국 경제의 두 얼굴 - 지이코노미",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40a3JGMUhNWDZISnpudlBvVVZNWm1JOENlbWxoN19JMjhkXzRoQUlfVWpkVU1tZkJZMVc2QW9uZ3g3T3lkcmFpZ29HX1Nydl8wMklBMXZOdGw3UFo0Wjluejl5YWw?oc=5",
+      "summary": "수출은 사상 최대인데 원화는 왜 약한가…한국 경제의 두 얼굴    지이코노미",
+      "source": "지이코노미",
+      "published": "Sun, 13 Dec 2026 21:18:42 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBQkNHZW1UX1czaGI0Rnd6NUsyaUlCaFp6ZzRfblU4YnM0NlZzYms3UWVvNmp1bWJTXzNNbkFocTEtbFBDWlBzRl9kTHNwOHFFcE5kY0MwVFhqZw?oc=5",
+      "summary": "국회 묶인 '국부펀드'…투자 골든타임 놓친다    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 09:18:30 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KemxNUUJxQ0Zmbmw5ci1JNGRHR19oT2ltbW1aWFlkT2paNmNka3prZThoZzBpVE5NZHhJdmlWYUUyaXRTcWtmekQtbkRTTnBMQ3JBdzBycVptdw?oc=5",
+      "summary": "SI 웃고 제약 울었다…지주사는 '희비 교차' [한경우의 돈 되는 데이터]    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 16:30:02 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "[한경에세이] 안목 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcmxnRFlOV0pJRU1LQkZoeHdMNVBOVEoxRURDeXNMOU1yMGhyV0g1SWE0Mi1ITmVXclB0WDNVcHNKU3dHUTR3dXpIbFpsQjhfVzZuSjB3Z3JXZw?oc=5",
+      "summary": "[한경에세이] 안목    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 08:16:44 GMT"
+    },
+    {
+      "category": "경제",
+      "title": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\" - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR3BnLVoyTDZBWlVSeUZCWUtidGczeDNJWEd2V0pOZEdzUE9FazRyOWN6SG5ZRm1jWG42MmpHV1lJSkk3SkRSR3pDNVJIRmczYVFFYVlsZzlhQQ?oc=5",
+      "summary": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\"    한국경제",
+      "source": "한국경제",
+      "published": "Sun, 13 Dec 2026 08:49:06 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "AI 고속도로는 누구의 희생 위에 깔리나…‘인터넷 한국의 사회문화사’가 비판한 디지털 질주 40년 - 교수신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcG9OZ0pwTGNLa2pscnRHN0J1dTFBRG5CQ21TNFl3ZXpWS0tXUTUtVzJFU0VHR1NuYnIxXzVDeHNiR2ZmMk5KcTloSmtYV3lMdHRJM3o1eW5GNEQ1bk9PZVFySW9LTnM?oc=5",
+      "summary": "AI 고속도로는 누구의 희생 위에 깔리나…‘인터넷 한국의 사회문화사’가 비판한 디지털 질주 40년    교수신문",
+      "source": "교수신문",
+      "published": "Sun, 13 Dec 2026 13:13:26 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "거짓말에 무뎌진 한국… 들켜도 당당하고, 분노 대신 냉소만 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVpFOGRPMVQ0MXQxcHBjbTBLMEdDaS1EQ2JzTjE4VmlvQmFBekhQVXZkcF9VN3U0bW5CbDVMMVBzTXA5U3hNenBKQVhtbUg1QkNqeHhpVWhRXzg5Z0NHRDk4QXlxaF9RcVJuek90elZ5ZEh3UGExb3kwZk0zSjIyVk15bkpYVjBXalZaWWQtSFA?oc=5",
+      "summary": "거짓말에 무뎌진 한국… 들켜도 당당하고, 분노 대신 냉소만    조선일보",
+      "source": "조선일보",
+      "published": "Sun, 13 Dec 2026 15:46:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "‘한국사회복지협의회’ K-ESG 경영대상 국회 보건복지위원장 표창 - 시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Jb29QMzJwTnN1S2NlOU8zOTl1OC1wYlEyZ0xDSkhCQzRULW5mU1V4aWZYWFBVM2wxRHFfSXpCdVliUEFzUjVJUG5GSzUzS0Q5aGlqeHpwN1pMT1lMbnBuVlBOTXhYbzBDcW5KOGFyUdIBc0FVX3lxTE1qajBoX0tXSXZGY05MTTdxTW1rVHc5bWhSWFFYejFOZ1o0OEZHTFdRMVowR2hBajAzTGJMUGtMdVowRkM5UV8tU3RuM0ZKWW1oeXJ2Q0RjdWxaU0d4SnhwWlhWU2tYOUtlQXdrU0I4S09PSk0?oc=5",
+      "summary": "‘한국사회복지협의회’ K-ESG 경영대상 국회 보건복지위원장 표창    시사저널",
+      "source": "시사저널",
+      "published": "Sun, 13 Dec 2026 05:40:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "한국교육시설안전원, 4년 연속 지역사회공헌 인정기관 선정 - 영남신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TWXFZck1WWXlQOVBfYVRPMDRvcXFoTk9KV3FPWHhXVjBkZ1ZwRjZZcTh2OXhhSXdtd05sX0ZiOHRncFEySFBQbEhnT2s0X1N3VGdYY0lLMkZ4RWpmUjFaV1RmR3FIdHBkV0xiWmJn?oc=5",
+      "summary": "한국교육시설안전원, 4년 연속 지역사회공헌 인정기관 선정    영남신문",
+      "source": "영남신문",
+      "published": "Sun, 13 Dec 2026 05:17:26 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "[오늘(13일)의 사건·사고] 광주 술자리 흉기난동으로 3명 사상.. 서울 구로 빌라 화재로 50대 중상 - 한국재난안전뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01QXVfc0kxLTN0dEpJMnVBOHAtWEhtYXViUHNfcjlLUFN6SmFLTS1nWkRXVlVLQTk2UzFCZ0MzMEVZRlppUU04azBOTjlqcUlpX19oVU1RVWE4a1loQ0E?oc=5",
+      "summary": "[오늘(13일)의 사건·사고] 광주 술자리 흉기난동으로 3명 사상.. 서울 구로 빌라 화재로 50대 중상    한국재난안전뉴스",
+      "source": "한국재난안전뉴스",
+      "published": "Sun, 13 Dec 2026 11:54:32 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "강원대학교 김경년 교수, 한국교육사회학회 제29대 회장 선출…2027년부터 2년간 임기 - 한국강사신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5TEdtc0trWmoxMTh2dTRlcFR0LVNIYURTaGttRlo1TmJ5LUtHcDhoenhBV3BER3l1c0ZZNzBxbWRERTJicnpnZHJqLTNUWHZocDNXM2dEbFFwTEpBMldZNkhFcDFkZUJLZHgtSVUzMzU?oc=5",
+      "summary": "강원대학교 김경년 교수, 한국교육사회학회 제29대 회장 선출…2027년부터 2년간 임기    한국강사신문",
+      "source": "한국강사신문",
+      "published": "Sat, 12 Dec 2026 21:55:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "작은 학교 통폐합의 역설…대학 진학률 오르고 청년인구 줄고 - 전북도민일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kX2hHb2txSmNnNWZ2c2o4RktMRzRPVFlWUncwVXN2UVpLWG5acGl3T195WVd6b252VXR5Uy1ZUGlwYXg3RkxPaDREVFJUUGcyR3dUbTdMRlVKSWNwTnJVbzFqQ2w2YlhBX25V?oc=5",
+      "summary": "작은 학교 통폐합의 역설…대학 진학률 오르고 청년인구 줄고    전북도민일보",
+      "source": "전북도민일보",
+      "published": "Sun, 13 Dec 2026 01:45:00 GMT"
+    },
+    {
+      "category": "사회",
+      "title": "외국인 주민 3배 늘어난 울산 동구…사회통합 행정은 역행 - 울산저널i",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yYmNYTWVNajJTWE1BVTktWEFaX3JPaHhOTzEyV19obDJ6eTFsbFNlaWpoczNCbzZWVnJ1a0lsc2Fwci1vdkNBTzI1NjlZd3Y1ZWpmRF9oOUZQSzdBdlRpblN3eHJZVWdhbzUzdmdNSjRheUE?oc=5",
+      "summary": "외국인 주민 3배 늘어난 울산 동구…사회통합 행정은 역행    울산저널i",
+      "source": "울산저널i",
+      "published": "Sun, 13 Dec 2026 11:00:33 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "[뉴시스 선정 2026 국제 10대뉴스④] 美대법원 제동 뚫은 트럼프 관세 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3X1Q0ZkZuUEdjUzdCbTEwVDBwaHBxRnF1SWxtbUdaZjVhSXBPTEl6WWxjMVBSM2tHT1MxMDNSa01zZllrY2RBUWdtb25MN0NSaWJ1MFVPV2hFTllPNy1EdtIBeEFVX3lxTFBwcFZOZXUxOVlYekdwSVRjLTV4S3pFRktrVDJtZUtjRTNyZnA2ZzBXNHNXajdGaHJxdWFlODgybUFoUmZGYmx4RHNwZXdxNEpSOXhjeC1mLTVYSHlNRjZaeFpFdG5NTXppWUpCaVVqVnJxSGgySXVpNw?oc=5",
-      "summary": "[뉴시스 선정 2026 국제 10대뉴스④] 美대법원 제동 뚫은 트럼프 관세    뉴시스",
-      "source": "뉴시스",
-      "published": "Sat, 12 Dec 2026 21:03:00 GMT"
+      "title": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 10대뉴스] - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSW5vQlBIblJ1VVNwV2FRekFidDhuckRxWHJPclZORHYtNkJsakQ1MjMtOWRNeHBZR1lZVVBKZDJHQlQ3TWIyM0NEZVNGdnN5bnBlNV9GcXBDcVk5?oc=5",
+      "summary": "세계 짓누른 이란전쟁…트럼프는 대가로 의회 잃었다[뉴스1 선정 국제 10대뉴스]    뉴스1",
+      "source": "뉴스1",
+      "published": "Sun, 13 Dec 2026 21:00:00 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도 - 한겨레",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
-      "summary": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도    한겨레",
-      "source": "한겨레",
-      "published": "Sat, 12 Dec 2026 03:47:00 GMT"
+      "title": "SKT, 세계 3대 AI 학회 등 국제학회 4곳서 추천 기술 인정 - 이로운넷",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JR2dDb2xveG9iekN3czRoVjdGWE5aak5GYUNyWm1ROGs1Tkt3aGNHQ3VXZ3h1RHJuWTRyb252bWtaTG9sc19zdW9pRlVaRFNPeXdXUzY2TFZDbnFuZW45X1J0N084dw?oc=5",
+      "summary": "SKT, 세계 3대 AI 학회 등 국제학회 4곳서 추천 기술 인정    이로운넷",
+      "source": "이로운넷",
+      "published": "Sun, 13 Dec 2026 02:20:49 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "2026년 세계 10대 뉴스…이란 전쟁·미중 무역전쟁·트럼프 중간선거 패배 - 강릉뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tSENJeXN0akE2a1ZvQThoT3VmeFBERmFZQjVLU1ZnUzNSQzFIRWljSW1ubnR4a0xuakxHanpZbHd6RVlVbGp3dThnWWJOaTRfVzNxTnI2Tjgta2dMcVFPWWNMaDd0NG1uQUtMa0NXbw?oc=5",
-      "summary": "2026년 세계 10대 뉴스…이란 전쟁·미중 무역전쟁·트럼프 중간선거 패배    강릉뉴스",
-      "source": "강릉뉴스",
-      "published": "Sat, 12 Dec 2026 10:49:45 GMT"
+      "title": "“세계 무대에 알리는 화성형 먹거리 정책”... 화성특례시, MUFPP 국제 교류 성료 > 뉴스 - 더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2Sm01T0lHX09fLUw4QkVhNHl6ZUtOUkNvUVB2Mzl6LXZSWXpka0NsOGJ4VFJXa0dSVHhIV2dDcW95aXAzSFp2WjV0VQ?oc=5",
+      "summary": "“세계 무대에 알리는 화성형 먹거리 정책”... 화성특례시, MUFPP 국제 교류 성료 > 뉴스    더코리아",
+      "source": "더코리아",
+      "published": "Sun, 13 Dec 2026 00:43:20 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "中 왕이, 英 안보보좌관과 회동…외교·안보 협력 강화 - 아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zaW82UE5TN2NIZXItMlZXVi1IX2FGYml0NlFqN3MwSjFnSWwta1d3aEpCNUNKNjJHcnpOdGdGLS1pZDJvRGFvcjJJTnEya3pUa1RNaHc0RDc1M1BHMkxrUERkMWRuTXlqa09wR1VB?oc=5",
-      "summary": "中 왕이, 英 안보보좌관과 회동…외교·안보 협력 강화    아시아투데이",
-      "source": "아시아투데이",
-      "published": "Sat, 12 Dec 2026 09:34:53 GMT"
+      "title": "이 대통령, G20 참석차 미국·페루 순방길 올라 - 애드뉴스인천",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fcks1Ylk5ekphMmJIUlhoSDBlVVhKT216a3pfUmNkOXVPcUR0UFh0YmxZVzZNa1ZJMWV2VGhtaE5BMzI2VlVkaEVfOFNhRXV1Q3ZneXZfeDdLaVVLcWxkLTg0Q2IwTXJRcXpF?oc=5",
+      "summary": "이 대통령, G20 참석차 미국·페루 순방길 올라    애드뉴스인천",
+      "source": "애드뉴스인천",
+      "published": "Sun, 13 Dec 2026 08:21:00 GMT"
     },
     {
       "category": "미국·세계",
-      "title": "왕이·파월 회동…중·영, 다극화·안보 협력 논의 - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96d2I4TEVwck9tWm5TR2w1Rk9GNXZjRVl3eXJWbGZiZ0I3VUt1SzVGSWRMM3k3c1pvdFczaGxDdFY5VS1aMERBU2dMNA?oc=5",
-      "summary": "왕이·파월 회동…중·영, 다극화·안보 협력 논의    재경일보",
-      "source": "재경일보",
-      "published": "Sat, 12 Dec 2026 08:41:07 GMT"
+      "title": "“원전 역량 갖춘 韓, 핵융합 상용화도 유리” - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOWRuZDJQUllOYVgzUW5FbE5mRWVNdHVYWXBVRHNsdGhVYnBBVG5DaVhJbkdsSEM4MjJqbXZVQ2d3Q3ROVUxPNldQQ0U4RWRwU2fSAVNBVV95cUxNSzk3VGhqcHFqbVRWU1E5aURfNXhTUGdUSERLLTFPZzRGYWxyTFhBQVhuSDlqdjFFNG9UbmRsWGNuMjdQTHJ0ZG4zVFVfN1kxNmp2MA?oc=5",
+      "summary": "“원전 역량 갖춘 韓, 핵융합 상용화도 유리”    서울경제",
+      "source": "서울경제",
+      "published": "Sun, 13 Dec 2026 07:08:40 GMT"
     },
     {
       "category": "주식·기업",
-      "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
-      "summary": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑    산경투데이",
-      "source": "산경투데이",
-      "published": "Sat, 12 Dec 2026 00:54:37 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "뉴욕증시, 기술주 반발매수 유입 혼조마감…나스닥 1.1%↑ - 여성신문",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84NnRPWmJBVVFZTXo2c29jV3k3NlFPYnpab0Nla3pmQkwzNUl4Y2laZGdzNnBFemRsbVRNWDl2UWhQU2didlduc2l4aC15bXpWZ3VyN1lOUXN0ZEo1ejh1OGZhcnFaRkUzVG5NaHVsa9IBc0FVX3lxTE5Yb1JmS0JiUHIwc0Mxd3FxRGZyNER4eTRIcy1YelUwRzNVWDd2SmJNS0hPUGFHS1hoaURXbUxKUEUwR0I1Mnp6Um1iNzU2cjZSSDI5QzVCOVFwc0ZJbWVmR2w2ZkJVZkt6MGlPaDFfS1VtOXc?oc=5",
-      "summary": "뉴욕증시, 기술주 반발매수 유입 혼조마감…나스닥 1.1%↑    여성신문",
-      "source": "여성신문",
-      "published": "Fri, 11 Dec 2026 22:11:49 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "뉴욕증시 혼조 마감, 다우 주간 3.5% 급락·유가 5.8% 폭락 - 데일리바이트(DAILY BYTE)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazZzbkdZLUdPR2g2Q3dTUk9feVJlRGtXVlhtSndZWFRUa3RXVWtJS21ITmY5dExvUW4yakdRS3BiV2JiOWk4OG1ydGNvby10Q1ZvSTZpMHc4bGZhNVBnSndISHFzNGNtQTR0ME5KR01Ob3BRcXNKOWJMX0R0TmVEMzgtX1dFVlIxTExjc253eUZPczBGclRNcg?oc=5",
-      "summary": "뉴욕증시 혼조 마감, 다우 주간 3.5% 급락·유가 5.8% 폭락    데일리바이트(DAILY BYTE)",
-      "source": "데일리바이트(DAILY BYTE)",
-      "published": "Fri, 11 Dec 2026 22:09:00 GMT"
-    },
-    {
-      "category": "주식·기업",
-      "title": "[차이나 위클리(CHINA WEEKLY)] 무역흑자 1조 1,600억 달러…중국의 수출 제국과 시진핑의 딜레마 - https://www.climatepol.com/",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlY092R2NqZ25mREVGWW5JWmlsNk1TUHpxeGp3VDBXb0RBVG1sLS1IbF9SeVZrbzVoLVZnaWFnRkRIXzdKbTRYdlltY0hJU3ktLUJjM29sOFBIaTFqM1dzck1XNExBV0VZTC00Xw?oc=5",
-      "summary": "[차이나 위클리(CHINA WEEKLY)] 무역흑자 1조 1,600억 달러…중국의 수출 제국과 시진핑의 딜레마    https://www.climatepol.com/",
-      "source": "https://www.climatepol.com/",
-      "published": "Sat, 12 Dec 2026 02:14:11 GMT"
+      "title": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상 - 월요신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzREFVVnlkdjJxbWo2akZqaUMwVk9PR19EODY5VTNWUjRUZmlFSDE4WGp3N1JCV3lubmxWWHBzYklEN2lPVlRfd2tsanV5UC1jVFZmdkJma1NaeGROME5TeG4wWGxTbE0tZWc?oc=5",
+      "summary": "[글로벌 주간 브리핑] AI가 빨아들인 반도체, 이젠 자동차가 비상    월요신문",
+      "source": "월요신문",
+      "published": "Sun, 13 Dec 2026 18:30:59 GMT"
     }
   ],
   "category_counts": {
-    "정치": 7,
+    "정치": 5,
     "경제": 15,
-    "사회": 2,
-    "미국·세계": 8,
-    "주식·기업": 4
+    "사회": 8,
+    "미국·세계": 5,
+    "주식·기업": 1
   },
-  "watch_candidates": [
-    {
-      "company": "네이버",
-      "symbol": "035420.KS",
-      "reason": "오늘 수집된 기사 제목에 기업명이 포함됐습니다. 기사 내용과 실적·공시를 추가 확인하세요."
-    },
-    {
-      "company": "구글",
-      "symbol": "GOOGL",
-      "reason": "오늘 수집된 기사 제목에 기업명이 포함됐습니다. 기사 내용과 실적·공시를 추가 확인하세요."
-    }
-  ]
+  "watch_candidates": []
 }
